@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://modelcraft.dev/data/schemas/v1/models.schema.json",
+  "title": "ModelCraft Models Catalog v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "providers", "models", "orchestrator_recipes"],
+  "additionalProperties": false,
+  "$defs": {
+    "channelModelState": {
+      "type": "object",
+      "required": ["available", "lifecycle"],
+      "additionalProperties": false,
+      "properties": {
+        "available": { "type": "boolean" },
+        "lifecycle": {
+          "type": "string",
+          "enum": ["active", "preview", "deprecated", "removed"]
+        },
+        "billing_mode": { "type": "string" },
+        "vertex_model_id": { "type": ["string", "null"] },
+        "channel_model_id": { "type": ["string", "null"] },
+        "endpoint": { "type": ["string", "null"] },
+        "locations": { "type": "array", "items": { "type": "string" } },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "missing_streak": { "type": "integer", "minimum": 0 },
+        "last_seen_at": { "type": ["string", "null"], "format": "date-time" },
+        "notes": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "catalog_revision": { "type": "integer", "minimum": 0 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "normalization_rules": {
+      "type": "object",
+      "properties": {
+        "rules_version": { "type": "integer", "minimum": 1 },
+        "placeholder_prefixes": { "type": "array", "items": { "type": "string" } },
+        "enum_mappings": { "type": "object" },
+        "prefix_strip_patterns": { "type": "array", "items": { "type": "string" } },
+        "suffix_strip_patterns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["pattern"],
+            "properties": {
+              "pattern": { "type": "string" },
+              "capture_thinking_tier_group": { "type": "integer", "minimum": 1 }
+            }
+          }
+        },
+        "version_format_rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["pattern", "replace"],
+            "properties": {
+              "pattern": { "type": "string" },
+              "replace": { "type": "string" }
+            }
+          }
+        },
+        "fallback_pricing": {
+          "type": "object",
+          "required": ["default", "rules"],
+          "properties": {
+            "default": { "type": "object" },
+            "rules": { "type": "array", "items": { "type": "object" } }
+          }
+        }
+      }
+    },
+    "providers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "docs_url"],
+        "properties": {
+          "id": { "type": "string", "enum": ["google", "antigravity", "anthropic"] },
+          "name": { "type": "string" },
+          "docs_url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "models": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "provider",
+          "api_model_id",
+          "display_name",
+          "family",
+          "codename",
+          "lifecycle",
+          "summary",
+          "specs",
+          "pricing",
+          "quota_profile",
+          "availability",
+          "task_fit",
+          "best_for",
+          "not_recommended_for",
+          "orchestrator_pairings",
+          "history",
+          "official_source_urls",
+          "verified_at"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
+          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic"] },
+          "api_model_id": { "type": "string" },
+          "aliases": { "type": "array", "items": { "type": "string" } },
+          "display_name": { "type": "string" },
+          "family": { "type": "string" },
+          "codename": { "type": ["string", "null"] },
+          "lifecycle": {
+            "type": "string",
+            "enum": ["active", "preview", "deprecated", "removed"]
+          },
+          "deprecated_date": { "type": ["string", "null"] },
+          "removed_date": { "type": ["string", "null"] },
+          "replacement_model_id": { "type": ["string", "null"] },
+          "missing_streak": { "type": "integer", "minimum": 0 },
+          "first_seen_at": { "type": "string", "format": "date-time" },
+          "last_seen_in_api_at": { "type": "string", "format": "date-time" },
+          "needs_review": { "type": "boolean" },
+          "pricing_source": { "type": "string", "enum": ["official", "estimated"] },
+          "featured": { "type": "boolean" },
+          "summary": { "type": "string" },
+          "summary_zh": { "type": "string" },
+          "specs": {
+            "type": "object",
+            "required": [
+              "context_window_tokens",
+              "max_output_tokens",
+              "supports_thinking",
+              "thinking_levels",
+              "implicit_cache_min_tokens",
+              "speed_tier",
+              "reasoning_tier",
+              "modalities_in",
+              "modalities_out"
+            ],
+            "properties": {
+              "context_window_tokens": { "type": "integer", "minimum": 1 },
+              "max_output_tokens": { "type": "integer", "minimum": 1 },
+              "supports_thinking": { "type": "boolean" },
+              "thinking_levels": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "implicit_cache_min_tokens": { "type": "integer", "minimum": 0 },
+              "speed_tier": { "type": "string", "enum": ["ultra-fast", "fast", "balanced", "deliberate"] },
+              "reasoning_tier": { "type": "string", "enum": ["frontier", "high", "standard", "lightweight"] },
+              "modalities_in": { "type": "array", "items": { "type": "string" } },
+              "modalities_out": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "pricing": {
+            "type": "object",
+            "required": [
+              "input_per_1m_usd",
+              "output_per_1m_usd",
+              "cached_input_per_1m_usd",
+              "thinking_billed_as_output",
+              "currency",
+              "notes"
+            ],
+            "properties": {
+              "input_per_1m_usd": { "type": ["number", "null"], "minimum": 0 },
+              "output_per_1m_usd": { "type": ["number", "null"], "minimum": 0 },
+              "cached_input_per_1m_usd": { "type": ["number", "null"], "minimum": 0 },
+              "thinking_billed_as_output": { "type": "boolean" },
+              "currency": { "type": "string", "const": "USD" },
+              "pricing_source": { "type": "string", "enum": ["official", "estimated"] },
+              "notes": { "type": "string" },
+              "notes_zh": { "type": "string" }
+            }
+          },
+          "quota_profile": {
+            "type": "object",
+            "required": ["shared_bucket_cost_tier", "relative_weight", "bucket_name", "notes"],
+            "properties": {
+              "shared_bucket_cost_tier": { "type": "string", "enum": ["very-high", "high", "medium", "low", "minimal"] },
+              "relative_weight": { "type": "number", "minimum": 0.1 },
+              "bucket_name": { "type": "string" },
+              "notes": { "type": "string" },
+              "notes_zh": { "type": "string" }
+            }
+          },
+          "availability": {
+            "type": "object",
+            "required": ["products", "plans"],
+            "properties": {
+              "products": {
+                "type": "array",
+                "items": { "type": "string", "enum": ["agy", "gemini-cli", "gemini-web", "ai-studio", "vertex-ai"] }
+              },
+              "plans": {
+                "type": "array",
+                "items": { "type": "string", "enum": ["free", "pro", "ultra", "api"] }
+              }
+            }
+          },
+          "task_fit": {
+            "type": "object",
+            "required": ["architecture", "multi_file_execution", "long_context", "batch_api", "quick_qa"],
+            "properties": {
+              "architecture": { "type": "integer", "minimum": 1, "maximum": 5 },
+              "multi_file_execution": { "type": "integer", "minimum": 1, "maximum": 5 },
+              "long_context": { "type": "integer", "minimum": 1, "maximum": 5 },
+              "batch_api": { "type": "integer", "minimum": 1, "maximum": 5 },
+              "quick_qa": { "type": "integer", "minimum": 1, "maximum": 5 }
+            }
+          },
+          "best_for": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "best_for_zh": { "type": "array", "items": { "type": "string" } },
+          "not_recommended_for": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "not_recommended_for_zh": { "type": "array", "items": { "type": "string" } },
+          "orchestrator_pairings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["role", "partner_model_id", "partner_role", "why"],
+              "properties": {
+                "role": { "type": "string" },
+                "partner_model_id": { "type": "string" },
+                "partner_role": { "type": "string" },
+                "why": { "type": "string" }
+              }
+            }
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["date", "change_type", "summary", "official_source_url"],
+              "properties": {
+                "date": { "type": "string" },
+                "change_type": { "type": "string", "enum": ["added", "changed", "removed", "deprecated", "fixed"] },
+                "summary": { "type": "string" },
+                "chronicle_id": { "type": ["string", "null"] },
+                "official_source_url": { "type": "string", "format": "uri" }
+              }
+            }
+          },
+          "official_source_urls": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "format": "uri" }
+          },
+          "channels": {
+            "type": "object",
+            "additionalProperties": false,
+            "patternProperties": {
+              "^[a-z0-9_]+$": { "$ref": "#/$defs/channelModelState" }
+            }
+          },
+          "verified_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "orchestrator_recipes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "provider", "planner_model_id", "executor_model_id", "tasks", "plans", "priority", "quota_saving_pct_est", "rationale"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic"] },
+          "planner_model_id": { "type": "string" },
+          "executor_model_id": { "type": "string" },
+          "tasks": { "type": "array", "items": { "type": "string" } },
+          "plans": { "type": "array", "items": { "type": "string" } },
+          "priority": { "type": "string", "enum": ["save-quota", "max-quality", "max-speed"] },
+          "quota_saving_pct_est": { "type": "integer", "minimum": 0, "maximum": 100 },
+          "rationale": { "type": "string" },
+          "rationale_zh": { "type": "string" }
+        }
+      }
+    }
+  }
+}

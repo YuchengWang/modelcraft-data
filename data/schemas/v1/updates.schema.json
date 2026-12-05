@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://modelcraft.dev/data/schemas/v1/updates.schema.json",
+  "title": "ModelCraft Official Updates Stream v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "total_count", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "total_count": { "type": "integer", "minimum": 0 },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "provider",
+          "product",
+          "category",
+          "severity",
+          "trust_level",
+          "title",
+          "summary",
+          "url",
+          "published_at",
+          "source"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "product": {
+            "type": "string",
+            "enum": ["agy", "gemini-cli", "gemini-api", "gemini-web", "vertex-ai", "sdk", "ecosystem"]
+          },
+          "category": {
+            "type": "string",
+            "enum": ["incident", "release", "model", "blog", "forum", "quota"]
+          },
+          "severity": { "type": "string", "enum": ["critical", "high", "normal", "info"] },
+          "trust_level": { "type": "string", "enum": ["official", "official-staff", "community", "observed"] },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "published_at": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    }
+  }
+}

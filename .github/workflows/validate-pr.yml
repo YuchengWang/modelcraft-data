@@ -1,0 +1,33 @@
+name: Validate Curated Data PR
+
+on:
+  pull_request:
+    paths:
+      - "data/**"
+      - "scripts/ingest/**"
+      - "data/v1/**"
+      - "feed.atom"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate curated JSON against v1 schemas
+        run: node scripts/ingest/validate.mjs --curated
+
+      - name: Rebuild public snapshots offline & validate outputs
+        run: |
+          node scripts/ingest/run.mjs --offline
+          node scripts/ingest/validate.mjs

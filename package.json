@@ -1,0 +1,11 @@
+{
+  "name": "modelcraft-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node scripts/ingest/run.mjs",
+    "validate": "node scripts/ingest/validate.mjs",
+    "validate:curated": "node scripts/ingest/validate.mjs --curated"
+  }
+}

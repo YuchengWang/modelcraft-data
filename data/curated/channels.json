@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-02T00:00:00.000Z",
+  "updated_at": "2026-12-02T00:00:00.000Z",
+  "auth_channels": [
+    {
+      "channel_id": "google_oauth",
+      "aliases": ["oauth", "agy_oauth"],
+      "display_name": "Google Account OAuth (Consumer / Workspace)",
+      "display_name_zh": "Google 账号 OAuth（个人订阅 / Workspace）",
+      "category": "subscription",
+      "billing_model": "shared_bucket",
+      "priority": 30,
+      "detection": {
+        "endpoint_regexes": [
+          "daily-cloudcode-pa\\.googleapis\\.com",
+          "cloudaicompanion\\.googleapis\\.com",
+          "antigravity-unleash\\.goog"
+        ],
+        "log_auth_method_values": ["google_oauth", "oauth", "login_with_google", "agy_oauth"],
+        "env_presence_keys": [],
+        "env_conflict_keys": [
+          "GEMINI_API_KEY",
+          "GOOGLE_API_KEY",
+          "GOOGLE_CLOUD_PROJECT",
+          "GOOGLE_GENAI_USE_VERTEXAI",
+          "GOOGLE_APPLICATION_CREDENTIALS",
+          "GOOGLE_CLOUD_API_KEY"
+        ],
+        "local_config_files": [
+          "~/.gemini/oauth_creds.json",
+          "~/.gemini/antigravity-cli/antigravity-oauth-token"
+        ]
+      },
+      "error_signature_regexes": [
+        "WEEKLY_LIMIT_EXCEEDED",
+        "Reset Onboarding",
+        "5-hour|rolling 5h|weekly limit",
+        "AI Pro|AI Ultra|AI Credits",
+        "daily-cloudcode-pa\\.googleapis\\.com",
+        "antigravity-unleash\\.goog",
+        "oauth_creds\\.json"
+      ],
+      "quota_reset_policy": {
+        "window_type": "rolling_5h_7d",
+        "reset_timezone": "America/Los_Angeles",
+        "reset_clock": "00:00",
+        "supports_kv_cache_discount": false,
+        "kv_cache_discount_rate": null,
+        "background_call_billed": false,
+        "thinking_bucket_multiplier": "4x-8x"
+      },
+      "recommended_behaviors": {
+        "thinking_guidance": "Thinking consumes the 5h/7d shared quota bucket at a 4x-8x input multiplier; downgrade to Medium/Low for routine coding.",
+        "thinking_guidance_zh": "Thinking 按 4x–8x 输入倍率消耗 5h/7d 共享配额桶，常规编码建议降级为 Medium/Low。",
+        "kv_cache_guidance": "Avoid frequent /compact calls when cache hit rate is high (>=85%) so the prefix stays intact and the shared quota bucket lasts longer.",
+        "kv_cache_guidance_zh": "高缓存命中（>=85%）时避免频繁 /compact 破坏前缀，以延长共享配额桶续航。",
+        "throttling_guidance": "Stagger heavy batch workloads across 5h rolling windows and align with PT midnight (America/Los_Angeles 00:00) quota resets.",
+        "throttling_guidance_zh": "错峰安排重型批处理至 5h 滚动窗口，并对齐 PT 午夜（America/Los_Angeles 00:00）配额重置。",
+        "model_routing_guidance": "Use Orchestrator routing (Neon for planning -> Hydrogen/Flash for execution) to maximize 5h/7d bucket endurance.",
+        "model_routing_guidance_zh": "采用 Orchestrator 路由（Neon 规划 → Hydrogen/Flash 执行）以最大化 5h/7d 桶续航。",
+        "isolation_commands": [
+          "unset GEMINI_API_KEY GOOGLE_API_KEY GOOGLE_CLOUD_PROJECT GOOGLE_APPLICATION_CREDENTIALS CLAUDE_CODE_USE_VERTEX GOOGLE_GENAI_USE_VERTEXAI GOOGLE_CLOUD_API_KEY"
+        ],
+        "verify_command": "npx agycraft-mcp doctor --auth-mode google_oauth"
+      }
+    },
+    {
+      "channel_id": "gcp_vertex_adc",
+      "aliases": ["gcp_adc", "vertex_adc"],
+      "display_name": "GCP Vertex AI (ADC / Service Account)",
+      "display_name_zh": "GCP Vertex AI（ADC / 服务账号）",
+      "category": "cloud_payg",
+      "billing_model": "payg_credit",
+      "priority": 20,
+      "detection": {
+        "endpoint_regexes": ["([a-z0-9-]+-)?aiplatform\\.googleapis\\.com"],
+        "log_auth_method_values": ["gcp_adc", "gcp_vertex_adc", "vertex_adc", "vertex_ai", "service_account"],
+        "env_presence_keys": [
+          "GOOGLE_GENAI_USE_VERTEXAI",
+          "GOOGLE_CLOUD_PROJECT",
+          "GOOGLE_APPLICATION_CREDENTIALS",
+          "CLAUDE_CODE_USE_VERTEX"
+        ],
+        "env_conflict_keys": ["GEMINI_API_KEY", "GOOGLE_API_KEY", "GOOGLE_CLOUD_API_KEY"],
+        "local_config_files": ["~/.config/gcloud/application_default_credentials.json"]
+      },
+      "error_signature_regexes": [
+        "aiplatform\\.googleapis\\.com",
+        "projects/[^/]+/locations/",
+        "SERVICE_DISABLED",
+        "roles/aiplatform\\.user",
+        "aiplatform\\.endpoints\\.predict",
+        "not found in location",
+        "VPC Service Controls|vpcServiceControlsUniqueIdentifier",
+        "invalid_grant|reauth related error|Refreshing credentials failed",
+        "GOOGLE_APPLICATION_CREDENTIALS|GOOGLE_GENAI_USE_VERTEXAI"
+      ],
+      "quota_reset_policy": {
+        "window_type": "rpm_tpm_regional",
+        "reset_timezone": "UTC",
+        "reset_clock": null,
+        "supports_kv_cache_discount": true,
+        "kv_cache_discount_rate": "10%",
+        "background_call_billed": true,
+        "thinking_bucket_multiplier": null
+      },
+      "recommended_behaviors": {
+        "thinking_guidance": "Billed in real USD/Credit at actual Vertex AI output token rates (no 5h/7d bucket); enable High Thinking only for complex multi-file reasoning.",
+        "thinking_guidance_zh": "按 Vertex AI 实际输出单价实时扣除美元/Credit（无 5h/7d 桶），仅在复杂多文件推理时开启 High Thinking。",
+        "kv_cache_guidance": "Keeping the prefix stable triggers implicit KV Cache (10% rate discount; requires >=4,096 base tokens + >=2,050 new tokens per turn), directly lowering your USD bill.",
+        "kv_cache_guidance_zh": "保持前缀稳定可触发隐式 KV Cache（10% 费率省钱效应，需满足 >=4,096 base tokens + 每轮 >=2,050 new tokens），直接降低真实美元账单。",
+        "throttling_guidance": "Burst 429s stem from project-level regional RPM/TPM limits or DSQ congestion; set GOOGLE_CLOUD_LOCATION=global, spread concurrency, or request a regional quota increase.",
+        "throttling_guidance_zh": "突发 429 源于项目级区域 RPM/TPM 或 DSQ 拥堵；建议设置 GOOGLE_CLOUD_LOCATION=global、分散并发或申请提升区域配额。",
+        "background_spend_guidance": "Background monitoring (MODEL_TIER_FLASH_LITE) and frequent CHECKPOINT calls incur real PAYG billing on Vertex AI; avoid idle polling.",
+        "background_spend_guidance_zh": "后台监控（MODEL_TIER_FLASH_LITE）与高频 CHECKPOINT 在 Vertex AI 下均会产生真实按量计费，请避免无意义空转。",
+        "model_routing_guidance": "Orchestrator routing (Neon for planning -> Hydrogen/Flash for execution) directly reduces real USD/Credit spend per request.",
+        "model_routing_guidance_zh": "Orchestrator 路由（Neon 规划 → Hydrogen/Flash 执行）可直接降低单次请求真实美元/Credit 支出。",
+        "isolation_commands": [
+          "unset GEMINI_API_KEY GOOGLE_API_KEY GOOGLE_CLOUD_API_KEY",
+          "export GOOGLE_GENAI_USE_VERTEXAI=true"
+        ],
+        "verify_command": "gcloud config get-value project && gcloud auth application-default print-access-token >/dev/null && echo OK"
+      }
+    },
+    {
+      "channel_id": "gemini_api_key",
+      "aliases": ["api_key", "ai_studio"],
+      "display_name": "Gemini Developer API (AI Studio API Key)",
+      "display_name_zh": "Gemini Developer API（AI Studio API Key）",
+      "category": "developer_api",
+      "billing_model": "tiered_api_key",
+      "priority": 10,
+      "detection": {
+        "endpoint_regexes": ["generativelanguage\\.googleapis\\.com"],
+        "log_auth_method_values": ["api_key", "gemini_api_key", "ai_studio"],
+        "env_presence_keys": ["GEMINI_API_KEY", "GOOGLE_API_KEY"],
+        "env_conflict_keys": ["GOOGLE_GENAI_USE_VERTEXAI", "GOOGLE_APPLICATION_CREDENTIALS", "GOOGLE_CLOUD_API_KEY"],
+        "local_config_files": []
+      },
+      "error_signature_regexes": [
+        "generativelanguage\\.googleapis\\.com",
+        "API_KEY_INVALID",
+        "x-goog-api-key",
+        "AI Studio|Free Tier|Tier 1.*spend cap"
+      ],
+      "quota_reset_policy": {
+        "window_type": "rpm_tpm_rpd_tiered",
+        "reset_timezone": "America/Los_Angeles",
+        "reset_clock": "00:00",
+        "supports_kv_cache_discount": true,
+        "kv_cache_discount_rate": "10%-25%",
+        "background_call_billed": true,
+        "thinking_bucket_multiplier": null
+      },
+      "recommended_behaviors": {
+        "thinking_guidance": "AI Studio Paid Tier bills by actual output tokens (Free Tier enforces strict RPD/RPM limits); budget Thinking usage accordingly.",
+        "thinking_guidance_zh": "AI Studio Paid Tier 按实际输出 Token 计费（Free Tier 受严格 RPD/RPM 限制），请按需控制 Thinking 预算。",
+        "kv_cache_guidance": "Use implicit/explicit Context Caching to cut repeated-prefix costs; note that Free Tier prompts may be subject to different data retention policies.",
+        "kv_cache_guidance_zh": "利用隐式/显式 Context Caching 降低重复前缀成本；注意 Free Tier 提示词可能受限于不同的数据留存政策。",
+        "throttling_guidance": "429s stem from your AI Studio Tier's RPM/TPM/RPD limits or 10-minute Spend Cap; check aistudio.google.com quotas or upgrade to a paid Tier (gcloud region switching does not apply).",
+        "throttling_guidance_zh": "429 源于 AI Studio 所属 Tier 的 RPM/TPM/RPD 或 10 分钟 Spend Cap 上限；检查 aistudio.google.com 配额页或升级付费 Tier（不支持 gcloud 区域切换）。",
+        "background_spend_guidance": "Exposing GEMINI_API_KEY in the AGY/CLI shell both hijacks OAuth/ADC channels and causes background calls to consume your personal API key quota.",
+        "background_spend_guidance_zh": "若将 GEMINI_API_KEY 暴露在 AGY/CLI Shell 中，不仅会劫持 OAuth/ADC 通道，还会导致后台调用消耗个人 API Key 额度。",
+        "model_routing_guidance": "Route lightweight tasks to Flash/Flash-Lite to conserve RPD and paid Tier spend.",
+        "model_routing_guidance_zh": "轻量任务路由至 Flash/Flash-Lite 以节省 RPD 与付费 Tier 费用。",
+        "isolation_commands": [
+          "unset GOOGLE_GENAI_USE_VERTEXAI GOOGLE_APPLICATION_CREDENTIALS GOOGLE_CLOUD_PROJECT GOOGLE_CLOUD_API_KEY"
+        ],
+        "verify_command": "npx agycraft-mcp doctor --auth-mode gemini_api_key"
+      }
+    },
+    {
+      "channel_id": "vertex_express_key",
+      "aliases": ["vertex_express", "express_mode"],
+      "display_name": "Vertex AI Express Mode (90-Day Trial API Key)",
+      "display_name_zh": "Vertex AI Express Mode（90 天免绑卡试用 Key）",
+      "category": "cloud_payg",
+      "billing_model": "express_trial_90d",
+      "priority": 15,
+      "detection": {
+        "endpoint_regexes": ["aiplatform\\.googleapis\\.com/.*\\?key="],
+        "log_auth_method_values": ["vertex_express", "vertex_express_key", "express_mode"],
+        "env_presence_keys": ["GOOGLE_CLOUD_API_KEY"],
+        "env_conflict_keys": ["GEMINI_API_KEY"],
+        "local_config_files": []
+      },
+      "error_signature_regexes": [
+        "Express Mode|90-day.*trial|GOOGLE_CLOUD_API_KEY"
+      ],
+      "quota_reset_policy": {
+        "window_type": "rpm_tpm_regional",
+        "reset_timezone": "UTC",
+        "reset_clock": null,
+        "supports_kv_cache_discount": true,
+        "kv_cache_discount_rate": "10%",
+        "background_call_billed": true,
+        "thinking_bucket_multiplier": null
+      },
+      "recommended_behaviors": {
+        "thinking_guidance": "Vertex Express Mode enforces strict project-level prototype RPM/TPM limits; use Flash or Medium Thinking for routine testing.",
+        "thinking_guidance_zh": "Vertex Express Mode 拥有严格的项目级原型 RPM/TPM 限制，建议常规测试使用 Flash/Medium Thinking。",
+        "kv_cache_guidance": "Supports Vertex AI implicit caching; after the 90-day free trial expires, link Cloud Billing to transition to standard PAYG.",
+        "kv_cache_guidance_zh": "支持 Vertex AI 隐式缓存，注意 90 天免费试用期到期后需绑定 Cloud Billing 转入标准按量模式。",
+        "throttling_guidance": "429 usually indicates hitting the Express free quota cap or 90-day trial expiration; link a billing account in GCP Console to lift the limit.",
+        "throttling_guidance_zh": "429 通常意味着触发 Express 免费额度上限或 90 天试用期届满，请在 GCP Console 绑定结算账号解除限制。",
+        "background_spend_guidance": "Lightweight background calls under Vertex Express Mode still consume your limited 90-day trial RPM/TPM and free credit allowance.",
+        "background_spend_guidance_zh": "Vertex Express Mode 后台轻量调用会消耗有限的 90 天试用 RPM/TPM 与免费额度。",
+        "model_routing_guidance": "Prefer Flash/Flash-Lite during prototyping to avoid rapidly exhausting the Express free allowance.",
+        "model_routing_guidance_zh": "原型验证阶段优先使用 Flash/Flash-Lite，避免快速耗尽 Express 免费额度。",
+        "isolation_commands": [
+          "unset GEMINI_API_KEY"
+        ],
+        "verify_command": "npx agycraft-mcp doctor --auth-mode vertex_express_key"
+      }
+    }
+  ]
+}

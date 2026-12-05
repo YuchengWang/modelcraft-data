@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://modelcraft.dev/data/schemas/v1/status.schema.json",
+  "title": "ModelCraft Live Ecosystem Status v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "overall_status", "surfaces", "active_incidents", "latest_versions", "sources_checked"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "overall_status": {
+      "type": "string",
+      "enum": ["operational", "degraded", "outage", "unknown"]
+    },
+    "surfaces": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "provider", "name", "status", "summary", "source_url", "trust_level", "updated_at"],
+        "properties": {
+          "id": { "type": "string", "enum": ["gemini-web", "gemini-cli", "agy", "gemini-api"] },
+          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["operational", "degraded", "outage", "unknown"] },
+          "summary": { "type": "string" },
+          "source_url": { "type": "string", "format": "uri" },
+          "trust_level": { "type": "string", "enum": ["official", "official-staff", "community", "observed"] },
+          "updated_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "active_incidents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "provider", "title", "severity", "status", "started_at", "updated_at", "source_url", "trust_level"],
+        "properties": {
+          "id": { "type": "string" },
+          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "title": { "type": "string" },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
+          "status": { "type": "string" },
+          "started_at": { "type": "string" },
+          "updated_at": { "type": "string" },
+          "source_url": { "type": "string", "format": "uri" },
+          "trust_level": { "type": "string", "enum": ["official", "official-staff", "community", "observed"] }
+        }
+      }
+    },
+    "latest_versions": {
+      "type": "object",
+      "required": ["gemini_cli", "google_genai_pypi", "agy_cli_script"],
+      "properties": {
+        "gemini_cli": {
+          "type": "object",
+          "properties": {
+            "latest": { "type": ["string", "null"] },
+            "preview": { "type": ["string", "null"] },
+            "nightly": { "type": ["string", "null"] },
+            "source_url": { "type": "string", "format": "uri" }
+          }
+        },
+        "google_genai_pypi": {
+          "type": "object",
+          "properties": {
+            "latest": { "type": ["string", "null"] },
+            "published_at": { "type": ["string", "null"] },
+            "source_url": { "type": "string", "format": "uri" }
+          }
+        },
+        "agy_cli_script": {
+          "type": "object",
+          "properties": {
+            "etag": { "type": ["string", "null"] },
+            "last_modified": { "type": ["string", "null"] },
+            "version_hint": { "type": ["string", "null"] },
+            "source_url": { "type": "string", "format": "uri" }
+          }
+        },
+        "agycraft_mcp": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "sources_checked": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "url", "ok", "http_status", "not_modified", "checked_at"],
+        "properties": {
+          "id": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "ok": { "type": "boolean" },
+          "http_status": { "type": ["integer", "null"] },
+          "not_modified": { "type": "boolean" },
+          "checked_at": { "type": "string", "format": "date-time" },
+          "error": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

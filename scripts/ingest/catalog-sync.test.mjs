@@ -1,0 +1,223 @@
+import assert from "node:assert/strict";
+import { mkdtemp, readFile, rm } from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import {
+  formatTelegramCatalogSummary,
+  loadCatalogState,
+  saveCatalogState,
+  syncCatalog
+} from "./catalog-sync.mjs";
+import { validateAgainstSchema } from "./validate.mjs";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const REPO_ROOT = path.resolve(__dirname, "../..");
+
+async function loadFixtures() {
+  const [rawCurated, rawSchema] = await Promise.all([
+    readFile(path.join(REPO_ROOT, "data/curated/models.json"), "utf8"),
+    readFile(path.join(REPO_ROOT, "data/schemas/v1/models.schema.json"), "utf8")
+  ]);
+  return {
+    curated: JSON.parse(rawCurated),
+    schema: JSON.parse(rawSchema)
+  };
+}
+
+function buildHealthyGoogleCatalog(curated, omitIds = new Set()) {
+  const list = curated.models
+    .filter((m) => m.provider === "google" && m.availability?.products?.includes("ai-studio"))
+    .filter((m) => !omitIds.has(m.id))
+    .map((m) => ({
+      api_model_id: m.api_model_id,
+      display_name: m.display_name,
+      input_token_limit: m.specs.context_window_tokens,
+      output_token_limit: m.specs.max_output_tokens
+    }));
+
+  // Ensure >= 10 models so health check passes
+  let pad = 1;
+  while (list.length < 10) {
+    const base = curated.models[0];
+    list.push({
+      api_model_id: `${base.api_model_id}`,
+      display_name: `${base.display_name} (${pad++})`,
+      input_token_limit: 1048576,
+      output_token_limit: 65536
+    });
+  }
+  return list;
+}
+
+test("auto-discovers new Google & Anthropic models with heuristic pricing and passes schema", async () => {
+  const { curated, schema } = await loadFixtures();
+  const apiModelsDiff = [
+    ...buildHealthyGoogleCatalog(curated),
+    {
+      api_model_id: "gemini-4.2-flash-preview",
+      display_name: "Gemini 4.2 Flash Preview",
+      input_token_limit: 1048576,
+      output_token_limit: 65536
+    }
+  ];
+  const anthropicApiModels = [
+    {
+      api_model_id: "claude-sonnet-6.0",
+      display_name: "Claude Sonnet 6.0"
+    }
+  ];
+
+  const res = syncCatalog({
+    curatedModels: curated,
+    catalogState: { version: 1, updated_at: null, models: {} },
+    apiModelsDiff,
+    anthropicApiModels,
+    apiCatalogHealth: {
+      google: { ok: true, status: 200, totalCount: apiModelsDiff.length, chatCount: apiModelsDiff.length },
+      anthropic: { ok: true, status: 200, count: 1 }
+    },
+    now: "2026-12-02T05:00:00.000Z"
+  });
+
+  assert.equal(res.curatedChanged, true);
+  assert.equal(res.changes.added.length, 2);
+
+  const newGoogle = res.curatedModels.models.find((m) => m.id === "gemini-4.2-flash-preview");
+  assert.ok(newGoogle);
+  assert.equal(newGoogle.lifecycle, "preview");
+  assert.equal(newGoogle.needs_review, true);
+  assert.equal(newGoogle.pricing_source, "estimated");
+  assert.equal(newGoogle.pricing.pricing_source, "estimated");
+  assert.equal(newGoogle.pricing.input_per_1m_usd, 0.3); // matched fallback_pricing rule for flash
+  assert.ok(newGoogle.aliases.includes("gemini-4-2-flash-preview"));
+
+  const newClaude = res.curatedModels.models.find((m) => m.id === "claude-sonnet-6-0");
+  assert.ok(newClaude);
+  assert.equal(newClaude.provider, "anthropic");
+  assert.equal(newClaude.lifecycle, "active");
+  assert.equal(newClaude.pricing_source, "estimated");
+  assert.equal(newClaude.pricing.input_per_1m_usd, 3);
+
+  const schemaErrors = validateAgainstSchema(res.curatedModels, schema);
+  assert.deepEqual(schemaErrors, []);
+
+  const tgText = formatTelegramCatalogSummary(res.changes, res.curatedModels.catalog_revision);
+  assert.match(tgText, /Added \(2\)/);
+});
+
+test("debounces missing models (streak 1-2 no curated change, streak >=3 transitions & preserves pricing)", async () => {
+  const { curated, schema } = await loadFixtures();
+  const tmpDir = await mkdtemp(path.join(os.tmpdir(), "modelcraft-sync-test-"));
+
+  try {
+    const stateFile = path.join(tmpDir, "catalog-state.json");
+    const targetId = "gemini-3.6-flash";
+    const originalModel = curated.models.find((m) => m.id === targetId);
+    assert.ok(originalModel);
+    const originalPricing = JSON.parse(JSON.stringify(originalModel.pricing));
+
+    const catalogWithoutTarget = buildHealthyGoogleCatalog(curated, new Set([targetId]));
+
+    // Unhealthy response (< 10 models) must NOT increment missing_streak
+    const unhealthyRes = syncCatalog({
+      curatedModels: curated,
+      catalogState: await loadCatalogState(stateFile),
+      apiModelsDiff: catalogWithoutTarget.slice(0, 3),
+      apiCatalogHealth: { google: { ok: true, status: 200, totalCount: 3, chatCount: 3 } },
+      now: "2026-12-02T05:00:00.000Z"
+    });
+    assert.equal(unhealthyRes.curatedChanged, false);
+    assert.equal(unhealthyRes.catalogState.models[targetId], undefined);
+
+    // Streak 1 & 2: only updates state cache, curatedChanged remains false
+    let state = await loadCatalogState(stateFile);
+    for (const step of [1, 2]) {
+      const r = syncCatalog({
+        curatedModels: curated,
+        catalogState: state,
+        apiModelsDiff: catalogWithoutTarget,
+        apiCatalogHealth: { google: { ok: true, status: 200, totalCount: catalogWithoutTarget.length, chatCount: catalogWithoutTarget.length } },
+        now: `2026-12-02T05:${step}0:00.000Z`
+      });
+      assert.equal(r.curatedChanged, false);
+      assert.equal(r.catalogState.models[targetId].missing_streak, step);
+      await saveCatalogState(stateFile, r.catalogState);
+      state = await loadCatalogState(stateFile);
+    }
+
+    // Streak 3: transitions lifecycle to deprecated & preserves pricing
+    const r3 = syncCatalog({
+      curatedModels: curated,
+      catalogState: state,
+      apiModelsDiff: catalogWithoutTarget,
+      apiCatalogHealth: { google: { ok: true, status: 200, totalCount: catalogWithoutTarget.length, chatCount: catalogWithoutTarget.length } },
+      now: "2026-12-02T05:30:00.000Z"
+    });
+    assert.equal(r3.curatedChanged, true);
+    assert.equal(r3.changes.deprecated.length, 1);
+    assert.equal(r3.changes.deprecated[0].id, targetId);
+
+    const updatedModel = r3.curatedModels.models.find((m) => m.id === targetId);
+    assert.equal(updatedModel.lifecycle, "deprecated");
+    assert.equal(updatedModel.deprecated_date, "2026-12-02");
+    assert.deepEqual(updatedModel.pricing, originalPricing);
+
+    const schemaErrors = validateAgainstSchema(r3.curatedModels, schema);
+    assert.deepEqual(schemaErrors, []);
+
+    // Recovery when model reappears in API
+    const fullCatalog = buildHealthyGoogleCatalog(curated);
+    const recoveredRes = syncCatalog({
+      curatedModels: r3.curatedModels,
+      catalogState: r3.catalogState,
+      apiModelsDiff: fullCatalog,
+      apiCatalogHealth: { google: { ok: true, status: 200, totalCount: fullCatalog.length, chatCount: fullCatalog.length } },
+      now: "2026-12-02T06:00:00.000Z"
+    });
+    assert.equal(recoveredRes.catalogState.models[targetId].missing_streak, 0);
+    assert.equal(recoveredRes.catalogState.models[targetId].last_seen_in_api_at, "2026-12-02T06:00:00.000Z");
+  } finally {
+    await rm(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test("isolates /v1beta/models missing_streak to gemini_api_key without degrading gcp_vertex_adc", async () => {
+  const { curated, schema } = await loadFixtures();
+  const targetId = "gemini-4-hydrogen";
+  const catalogWithoutTarget = buildHealthyGoogleCatalog(curated, new Set([targetId]));
+
+  let state = { version: 1, updated_at: null, models: {} };
+  let res;
+  for (const step of [1, 2, 3]) {
+    res = syncCatalog({
+      curatedModels: curated,
+      catalogState: state,
+      apiModelsDiff: catalogWithoutTarget,
+      apiCatalogHealth: {
+        google: {
+          ok: true,
+          status: 200,
+          totalCount: catalogWithoutTarget.length,
+          chatCount: catalogWithoutTarget.length
+        }
+      },
+      now: `2026-12-02T07:${step}0:00.000Z`
+    });
+    state = res.catalogState;
+  }
+
+  assert.equal(res.curatedChanged, true);
+  assert.equal(res.catalogState.models[targetId].channels.gemini_api_key.missing_streak, 3);
+
+  const updatedModel = res.curatedModels.models.find((m) => m.id === targetId);
+  assert.equal(updatedModel.channels.gemini_api_key.lifecycle, "deprecated");
+  assert.equal(updatedModel.channels.gemini_api_key.missing_streak, 3);
+  assert.equal(updatedModel.channels.gcp_vertex_adc.lifecycle, "active");
+  assert.equal(updatedModel.channels.gcp_vertex_adc.available, true);
+  assert.equal(updatedModel.lifecycle, "active");
+
+  const schemaErrors = validateAgainstSchema(res.curatedModels, schema);
+  assert.deepEqual(schemaErrors, []);
+});

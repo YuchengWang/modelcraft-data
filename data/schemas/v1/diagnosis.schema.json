@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://modelcraft.dev/data/schemas/v1/diagnosis.schema.json",
+  "title": "ModelCraft Error Diagnosis Playbook v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "domains", "entries"],
+  "additionalProperties": false,
+  "$defs": {
+    "channelVariant": {
+      "type": "object",
+      "required": ["root_cause", "fix_commands", "dont_dos"],
+      "additionalProperties": false,
+      "properties": {
+        "root_cause": { "type": "string" },
+        "root_cause_zh": { "type": "string" },
+        "steps": { "type": "array", "items": { "type": "string" } },
+        "steps_zh": { "type": "array", "items": { "type": "string" } },
+        "fix_commands": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["label", "os", "command"],
+            "properties": {
+              "label": { "type": "string" },
+              "os": { "type": "string", "enum": ["all", "macos", "linux", "windows", "unix"] },
+              "command": { "type": "string" }
+            }
+          }
+        },
+        "verify_command": { "type": "string" },
+        "dont_dos": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "dont_dos_zh": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "domains": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": ["quota", "auth", "capacity", "mcp", "network", "protocol"]
+          },
+          "name": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "provider",
+          "route_provider",
+          "domain",
+          "title",
+          "severity",
+          "products",
+          "error_codes",
+          "error_patterns",
+          "symptoms",
+          "root_cause",
+          "steps",
+          "commands",
+          "verify_command",
+          "dont_dos",
+          "verified_at",
+          "verified_version",
+          "resolved_in_version",
+          "deep_link",
+          "official_source_url",
+          "history"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "route_provider": { "type": "string", "enum": ["google", "agy"] },
+          "domain": {
+            "type": "string",
+            "enum": ["quota", "auth", "capacity", "mcp", "network", "protocol"]
+          },
+          "title": { "type": "string" },
+          "title_zh": { "type": "string" },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
+          "products": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "enum": ["agy", "gemini-cli", "gemini-api", "gemini-web"] }
+          },
+          "error_codes": { "type": "array", "items": { "type": "string" } },
+          "error_patterns": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "symptoms": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "root_cause": { "type": "string" },
+          "root_cause_zh": { "type": "string" },
+          "steps": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "steps_zh": { "type": "array", "items": { "type": "string" } },
+          "commands": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["label", "os", "command"],
+              "properties": {
+                "label": { "type": "string" },
+                "os": { "type": "string", "enum": ["all", "macos", "linux", "windows", "unix"] },
+                "command": { "type": "string" }
+              }
+            }
+          },
+          "verify_command": { "type": "string" },
+          "dont_dos": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "dont_dos_zh": { "type": "array", "items": { "type": "string" } },
+          "verified_at": { "type": "string", "format": "date-time" },
+          "verified_version": { "type": "string" },
+          "resolved_in_version": { "type": ["string", "null"] },
+          "deep_link": { "type": "string" },
+          "official_source_url": { "type": "string", "format": "uri" },
+          "applicable_auth_modes": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z0-9_]+$" }
+          },
+          "channel_variants": {
+            "type": "object",
+            "additionalProperties": false,
+            "patternProperties": {
+              "^[a-z0-9_]+$": { "$ref": "#/$defs/channelVariant" }
+            }
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["date", "note"],
+              "properties": {
+                "date": { "type": "string" },
+                "note": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

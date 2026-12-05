@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://modelcraft.dev/data/schemas/v1/channels.schema.json",
+  "title": "ModelCraft Auth Channels Registry v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "auth_channels"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "auth_channels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "channel_id",
+          "display_name",
+          "billing_model",
+          "detection",
+          "error_signature_regexes",
+          "quota_reset_policy",
+          "recommended_behaviors"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "channel_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "aliases": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z0-9_]+$" }
+          },
+          "display_name": { "type": "string" },
+          "display_name_zh": { "type": "string" },
+          "category": { "type": "string" },
+          "billing_model": { "type": "string" },
+          "priority": { "type": "integer", "minimum": 0 },
+          "detection": {
+            "type": "object",
+            "required": [
+              "endpoint_regexes",
+              "log_auth_method_values",
+              "env_presence_keys",
+              "env_conflict_keys",
+              "local_config_files"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "endpoint_regexes": { "type": "array", "items": { "type": "string" } },
+              "log_auth_method_values": { "type": "array", "items": { "type": "string" } },
+              "env_presence_keys": { "type": "array", "items": { "type": "string" } },
+              "env_conflict_keys": { "type": "array", "items": { "type": "string" } },
+              "local_config_files": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "error_signature_regexes": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "quota_reset_policy": {
+            "type": "object",
+            "required": [
+              "window_type",
+              "reset_timezone",
+              "reset_clock",
+              "supports_kv_cache_discount",
+              "background_call_billed"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "window_type": { "type": "string" },
+              "reset_timezone": { "type": "string" },
+              "reset_clock": { "type": ["string", "null"] },
+              "supports_kv_cache_discount": { "type": "boolean" },
+              "kv_cache_discount_rate": { "type": ["string", "null"] },
+              "background_call_billed": { "type": "boolean" },
+              "thinking_bucket_multiplier": { "type": ["string", "null"] }
+            }
+          },
+          "recommended_behaviors": {
+            "type": "object",
+            "required": [
+              "thinking_guidance",
+              "kv_cache_guidance",
+              "throttling_guidance",
+              "isolation_commands",
+              "verify_command"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "thinking_guidance": { "type": "string" },
+              "thinking_guidance_zh": { "type": "string" },
+              "kv_cache_guidance": { "type": "string" },
+              "kv_cache_guidance_zh": { "type": "string" },
+              "throttling_guidance": { "type": "string" },
+              "throttling_guidance_zh": { "type": "string" },
+              "background_spend_guidance": { "type": "string" },
+              "background_spend_guidance_zh": { "type": "string" },
+              "model_routing_guidance": { "type": "string" },
+              "model_routing_guidance_zh": { "type": "string" },
+              "isolation_commands": { "type": "array", "items": { "type": "string" } },
+              "verify_command": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

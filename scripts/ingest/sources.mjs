@@ -1,0 +1,581 @@
+import { createHash } from "node:crypto";
+import { fetchWithCache } from "./http.mjs";
+import { parseFeedXml, stripHtml } from "./xml.mjs";
+
+const AI_KEYWORDS = /\b(gemini|vertex|antigravity|agy|ai studio|generative|genai|flash|neon|hydrogen|carbon|argon|mcp|cli)\b/i;
+
+function stableId(prefix, key) {
+  const hash = createHash("sha256").update(String(key)).digest("hex").slice(0, 12);
+  return `${prefix}-${hash}`;
+}
+
+export async function collectOfficialSources(cache, options = {}) {
+  const offline = Boolean(options.offline);
+  const sourcesChecked = [];
+  const updateItems = [];
+  const activeIncidents = [];
+
+  const latestVersions = {
+    gemini_cli: {
+      latest: null,
+      preview: null,
+      nightly: null,
+      source_url: "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags"
+    },
+    google_genai_pypi: {
+      latest: null,
+      published_at: null,
+      source_url: "https://pypi.org/rss/project/google-genai/releases.xml"
+    },
+    agy_cli_script: {
+      etag: null,
+      last_modified: null,
+      version_hint: null,
+      source_url: "https://antigravity.google/cli/install.sh"
+    },
+    agycraft_mcp: null
+  };
+
+  if (offline) {
+    return {
+      sourcesChecked,
+      updateItems,
+      activeIncidents,
+      latestVersions,
+      apiModelsDiff: [],
+      anthropicApiModels: [],
+      apiCatalogHealth: {
+        google: { ok: false, status: 0, totalCount: 0, chatCount: 0 },
+        anthropic: { ok: false, status: 0, count: 0 }
+      }
+    };
+  }
+
+  const recordCheck = (id, url, res) => {
+    sourcesChecked.push({
+      id,
+      url,
+      ok: res.ok,
+      http_status: res.status,
+      not_modified: res.notModified,
+      checked_at: res.checkedAt,
+      error: res.error
+    });
+  };
+
+  const tasks = [
+    // 1. Google Cloud Service Health incidents.json
+    (async () => {
+      const url = "https://status.cloud.google.com/incidents.json";
+      const res = await fetchWithCache(url, cache, { accept: "application/json" });
+      recordCheck("cloud-status", url, res);
+      if (!res.body) return;
+      try {
+        const incidents = JSON.parse(res.body);
+        if (!Array.isArray(incidents)) return;
+        const relevant = incidents.filter((inc) => {
+          const text = [
+            inc.external_desc,
+            inc.service_name,
+            ...(inc.affected_products ?? []).map((p) => p.title)
+          ].join(" ");
+          return AI_KEYWORDS.test(text);
+        });
+
+        for (const inc of relevant.slice(0, 8)) {
+          const isOpen = !inc.end;
+          const incUrl = inc.uri ? `https://status.cloud.google.com/${String(inc.uri).replace(/^\//, "")}` : "https://status.cloud.google.com/";
+          const severity = inc.severity === "high" ? "critical" : inc.severity === "medium" ? "high" : "normal";
+          if (isOpen) {
+            activeIncidents.push({
+              id: String(inc.id ?? stableId("gcp", incUrl)),
+              provider: "google",
+              title: stripHtml(inc.external_desc || inc.service_name || "Google Cloud AI Incident", 160),
+              severity: severity === "normal" ? "medium" : severity,
+              status: String(inc.status_impact ?? "investigating"),
+              started_at: inc.begin ?? res.checkedAt,
+              updated_at: inc.modified ?? res.checkedAt,
+              source_url: incUrl,
+              trust_level: "official"
+            });
+          }
+          updateItems.push({
+            id: stableId("gcp-inc", inc.id ?? incUrl),
+            provider: "google",
+            product: "vertex-ai",
+            category: "incident",
+            severity,
+            trust_level: "official",
+            title: stripHtml(inc.external_desc || inc.service_name || "Google Cloud Status Update", 160),
+            summary: stripHtml(inc.most_recent_update?.text || inc.external_desc || "Official Google Cloud Service Health update.", 220),
+            url: incUrl,
+            published_at: inc.modified || inc.begin || res.checkedAt,
+            source: "Google Cloud Service Health"
+          });
+        }
+      } catch {
+        // Ignore malformed upstream JSON
+      }
+    })(),
+
+    // 2. npm @google/gemini-cli dist-tags
+    (async () => {
+      const url = "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags";
+      const res = await fetchWithCache(url, cache, { accept: "application/json" });
+      recordCheck("npm-gemini-cli", url, res);
+      if (!res.body) return;
+      try {
+        const tags = JSON.parse(res.body);
+        latestVersions.gemini_cli.latest = tags.latest ?? null;
+        latestVersions.gemini_cli.preview = tags.preview ?? null;
+        latestVersions.gemini_cli.nightly = tags.nightly ?? null;
+
+        if (tags.latest) {
+          updateItems.push({
+            id: stableId("npm-cli", `latest-${tags.latest}`),
+            provider: "google",
+            product: "gemini-cli",
+            category: "release",
+            severity: "normal",
+            trust_level: "official",
+            title: `@google/gemini-cli v${tags.latest} (npm latest)`,
+            summary: `Current npm dist-tags: latest=${tags.latest}${tags.preview ? `, preview=${tags.preview}` : ""}${tags.nightly ? `, nightly=${tags.nightly}` : ""}.`,
+            url: `https://www.npmjs.com/package/@google/gemini-cli/v/${tags.latest}`,
+            published_at: res.checkedAt,
+            source: "npm Registry"
+          });
+        }
+      } catch {
+        // Ignore parse error
+      }
+    })(),
+
+    // 2b. npm agycraft-mcp dist-tags
+    (async () => {
+      const url = "https://registry.npmjs.org/-/package/agycraft-mcp/dist-tags";
+      const res = await fetchWithCache(url, cache, { accept: "application/json" });
+      recordCheck("npm-agycraft-mcp", url, res);
+      if (!res.body) return;
+      try {
+        const tags = JSON.parse(res.body);
+        latestVersions.agycraft_mcp = tags.latest ?? null;
+      } catch {
+        // Ignore parse error
+      }
+    })(),
+
+    // 3. PyPI google-genai RSS
+    (async () => {
+      const url = "https://pypi.org/rss/project/google-genai/releases.xml";
+      const res = await fetchWithCache(url, cache, { accept: "application/rss+xml, application/xml" });
+      recordCheck("pypi-google-genai", url, res);
+      if (!res.body) return;
+      const entries = parseFeedXml(res.body, 4);
+      if (entries[0]) {
+        latestVersions.google_genai_pypi.latest = entries[0].title;
+        latestVersions.google_genai_pypi.published_at = entries[0].publishedAt;
+      }
+      for (const e of entries) {
+        updateItems.push({
+          id: stableId("pypi", e.url),
+          provider: "google",
+          product: "sdk",
+          category: "release",
+          severity: "info",
+          trust_level: "official",
+          title: `google-genai Python SDK ${e.title}`,
+          summary: e.summary,
+          url: e.url,
+          published_at: e.publishedAt,
+          source: "PyPI"
+        });
+      }
+    })(),
+
+    // 4. Vertex AI Release Notes XML
+    (async () => {
+      const url = "https://docs.cloud.google.com/feeds/vertex-ai-product-group-release-notes.xml";
+      const res = await fetchWithCache(url, cache, { accept: "application/atom+xml, application/xml" });
+      recordCheck("vertex-ai-xml", url, res);
+      if (!res.body) return;
+      for (const e of parseFeedXml(res.body, 5)) {
+        updateItems.push({
+          id: stableId("vertex", e.url + e.title),
+          provider: "google",
+          product: "vertex-ai",
+          category: "model",
+          severity: "normal",
+          trust_level: "official",
+          title: e.title,
+          summary: e.summary,
+          url: e.url,
+          published_at: e.publishedAt,
+          source: "Vertex AI Release Notes"
+        });
+      }
+    })(),
+
+    // 5. Gemini Enterprise Release Notes XML
+    (async () => {
+      const url = "https://docs.cloud.google.com/feeds/gemini-enterprise-release-notes.xml";
+      const res = await fetchWithCache(url, cache, { accept: "application/atom+xml, application/xml" });
+      recordCheck("gemini-enterprise-xml", url, res);
+      if (!res.body) return;
+      for (const e of parseFeedXml(res.body, 4)) {
+        updateItems.push({
+          id: stableId("gem-ent", e.url + e.title),
+          provider: "google",
+          product: "ecosystem",
+          category: "release",
+          severity: "info",
+          trust_level: "official",
+          title: e.title,
+          summary: e.summary,
+          url: e.url,
+          published_at: e.publishedAt,
+          source: "Gemini Enterprise Release Notes"
+        });
+      }
+    })(),
+
+    // 6. Google Developers Blog RSS
+    (async () => {
+      const url = "https://developers.googleblog.com/feeds/posts/default?alt=rss";
+      const res = await fetchWithCache(url, cache, { accept: "application/rss+xml, application/xml" });
+      recordCheck("google-devs-blog", url, res);
+      if (!res.body) return;
+      const entries = parseFeedXml(res.body, 12).filter((e) => AI_KEYWORDS.test(`${e.title} ${e.summary}`));
+      for (const e of entries.slice(0, 5)) {
+        updateItems.push({
+          id: stableId("devblog", e.url),
+          provider: "google",
+          product: "gemini-api",
+          category: "blog",
+          severity: "info",
+          trust_level: "official",
+          title: e.title,
+          summary: e.summary,
+          url: e.url,
+          published_at: e.publishedAt,
+          source: "Google Developers Blog"
+        });
+      }
+    })(),
+
+    // 7. Google AI Blog RSS
+    (async () => {
+      const url = "https://blog.google/technology/ai/rss/";
+      const res = await fetchWithCache(url, cache, { accept: "application/rss+xml, application/xml" });
+      recordCheck("google-ai-blog", url, res);
+      if (!res.body) return;
+      const entries = parseFeedXml(res.body, 10).filter((e) => AI_KEYWORDS.test(`${e.title} ${e.summary}`));
+      for (const e of entries.slice(0, 5)) {
+        updateItems.push({
+          id: stableId("aiblog", e.url),
+          provider: "google",
+          product: "ecosystem",
+          category: "blog",
+          severity: "info",
+          trust_level: "official",
+          title: e.title,
+          summary: e.summary,
+          url: e.url,
+          published_at: e.publishedAt,
+          source: "Google AI Blog"
+        });
+      }
+    })(),
+
+    // 8. Official Discourse Antigravity Forum RSS
+    (async () => {
+      const url = "https://discuss.ai.google.dev/c/antigravity.rss";
+      const res = await fetchWithCache(url, cache, { accept: "application/rss+xml, application/xml" });
+      recordCheck("discourse-antigravity", url, res);
+      if (!res.body) return;
+      for (const e of parseFeedXml(res.body, 6)) {
+        updateItems.push({
+          id: stableId("forum-agy", e.url),
+          provider: "antigravity",
+          product: "agy",
+          category: "forum",
+          severity: "info",
+          trust_level: "community",
+          title: e.title,
+          summary: e.summary,
+          url: e.url,
+          published_at: e.publishedAt,
+          source: "Google AI Developers Forum (Antigravity)"
+        });
+      }
+    })(),
+
+    // 9. Antigravity CLI install script ETag/version check
+    (async () => {
+      const url = "https://antigravity.google/cli/install.sh";
+      const res = await fetchWithCache(url, cache, { accept: "text/plain" });
+      recordCheck("agy-cli-install", url, res);
+      latestVersions.agy_cli_script.etag = res.etag;
+      latestVersions.agy_cli_script.last_modified = res.lastModified;
+      if (res.body) {
+        const versionMatch = res.body.match(/\b(?:VERSION|AGY_VERSION|RELEASE)[=:\s"']+([0-9]+\.[0-9]+\.[0-9a-zA-Z.-]+)/);
+        if (versionMatch) {
+          latestVersions.agy_cli_script.version_hint = versionMatch[1];
+        }
+      }
+    })()
+  ];
+
+  // 10. GitHub google-gemini/gemini-cli releases.atom
+  tasks.push(
+    (async () => {
+      const url = "https://github.com/google-gemini/gemini-cli/releases.atom";
+      const res = await fetchWithCache(url, cache, { accept: "application/atom+xml, application/xml" });
+      recordCheck("github-gemini-cli", url, res);
+      if (!res.body) return;
+      for (const e of parseFeedXml(res.body, 5)) {
+        updateItems.push({
+          id: stableId("gh-cli", e.url),
+          provider: "google",
+          product: "gemini-cli",
+          category: "release",
+          severity: /preview|nightly/i.test(e.title) ? "info" : "normal",
+          trust_level: "official",
+          title: `gemini-cli ${e.title}`,
+          summary: e.summary,
+          url: e.url,
+          published_at: e.publishedAt,
+          source: "GitHub Releases (google-gemini/gemini-cli)"
+        });
+      }
+    })(),
+
+    // 11. Antigravity official changelog (extract latest App/model versions + hash diff)
+    (async () => {
+      const url = "https://antigravity.google/docs/changelog";
+      const res = await fetchWithCache(url, cache, { accept: "text/html" });
+      recordCheck("agy-changelog", url, res);
+      if (!res.body) return;
+      const anchorMatches = Array.from(
+        res.body.matchAll(/href="#(rel-hub-[0-9.]+)"[^>]*><span[^>]*>(v[0-9.]+)<\/span>/gi)
+      );
+      const seenAnchors = new Set();
+      for (const m of anchorMatches) {
+        const anchor = m[1];
+        const ver = m[2];
+        if (seenAnchors.has(anchor)) continue;
+        seenAnchors.add(anchor);
+        if (seenAnchors.size > 4) break;
+        updateItems.push({
+          id: stableId("agy-changelog", anchor),
+          provider: "antigravity",
+          product: "agy",
+          category: "release",
+          severity: "normal",
+          trust_level: "official",
+          title: `Antigravity App ${ver} official release`,
+          summary: `Official Antigravity changelog entry for ${ver}. See full release notes at antigravity.google/docs/changelog.`,
+          url: `https://antigravity.google/docs/changelog#${anchor}`,
+          published_at: res.checkedAt,
+          source: "Google Antigravity Changelog"
+        });
+      }
+    })(),
+
+    // 12. AI Studio / Gemini API changelog (text/markdown native!)
+    (async () => {
+      const url = "https://aistudio.google.com/docs/changelog";
+      const res = await fetchWithCache(url, cache, { accept: "text/markdown, text/plain, */*" });
+      recordCheck("aistudio-changelog", url, res);
+      if (!res.body) return;
+      const sections = res.body.split(/^##\s+/m).slice(1, 5);
+      for (const sec of sections) {
+        const headerMatch = sec.match(/^([A-Za-z]+\s+\d+,\s+\d{4})(?:\s*\{%\s*id="([^"]+)"\s*%\})?/);
+        if (!headerMatch) continue;
+        const dateStr = headerMatch[1];
+        const anchorId = headerMatch[2] || "";
+        const parsedTime = Date.parse(dateStr);
+        const publishedAt = Number.isNaN(parsedTime) ? res.checkedAt : new Date(parsedTime).toISOString();
+        const bulletMatch = sec.match(/^\*\s+\*\*([^*]+)\*\*[:\s]*([^\n]+)/m);
+        const headline = bulletMatch ? stripHtml(bulletMatch[1], 120) : `Gemini API Changelog (${dateStr})`;
+        const summary = bulletMatch
+          ? stripHtml(bulletMatch[2], 220)
+          : stripHtml(sec.replace(/^[^\n]+\n/, ""), 220);
+        const targetUrl = anchorId
+          ? `https://aistudio.google.com/docs/changelog#${anchorId}`
+          : "https://aistudio.google.com/docs/changelog";
+        updateItems.push({
+          id: stableId("aistudio-cl", `${dateStr}-${headline}`),
+          provider: "google",
+          product: "gemini-api",
+          category: "model",
+          severity: "normal",
+          trust_level: "official",
+          title: `${headline} (${dateStr})`,
+          summary,
+          url: targetUrl,
+          published_at: publishedAt,
+          source: "Google AI Studio Changelog"
+        });
+      }
+    })(),
+
+    // 13. Google Workspace Status incidents.json (Gemini consumer web/app)
+    (async () => {
+      const url = "https://www.google.com/appsstatus/dashboard/incidents.json";
+      const res = await fetchWithCache(url, cache, { accept: "application/json" });
+      recordCheck("workspace-status", url, res);
+      if (!res.body) return;
+      try {
+        const incidents = JSON.parse(res.body);
+        if (!Array.isArray(incidents)) return;
+        const geminiIncs = incidents.filter((inc) =>
+          AI_KEYWORDS.test(`${inc.service_name ?? ""} ${inc.external_desc ?? ""}`)
+        );
+        for (const inc of geminiIncs.slice(-5)) {
+          const isOpen = !inc.end;
+          const incUrl = inc.uri
+            ? `https://www.google.com/appsstatus/dashboard/${String(inc.uri).replace(/^\//, "")}`
+            : "https://www.google.com/appsstatus/dashboard/";
+          if (isOpen) {
+            activeIncidents.push({
+              id: String(inc.id ?? stableId("gws", incUrl)),
+              provider: "google",
+              title: stripHtml(inc.external_desc || inc.service_name || "Google Workspace Gemini Incident", 160),
+              severity: inc.severity === "high" ? "critical" : "medium",
+              status: String(inc.status_impact ?? "investigating"),
+              started_at: inc.begin ?? res.checkedAt,
+              updated_at: inc.modified ?? res.checkedAt,
+              source_url: incUrl,
+              trust_level: "official"
+            });
+          }
+          updateItems.push({
+            id: stableId("gws-inc", inc.id ?? incUrl),
+            provider: "google",
+            product: "gemini-web",
+            category: "incident",
+            severity: inc.severity === "high" ? "critical" : "normal",
+            trust_level: "official",
+            title: stripHtml(inc.external_desc || inc.service_name || "Google Workspace Status", 160),
+            summary: stripHtml(inc.most_recent_update?.text || inc.external_desc || "Google Workspace Status update.", 220),
+            url: incUrl,
+            published_at: inc.modified || inc.begin || res.checkedAt,
+            source: "Google Workspace Status"
+          });
+        }
+      } catch {
+        // Ignore parse error
+      }
+    })()
+  );
+
+  // 14. Optional GEMINI_API_KEY v1beta/models catalog check
+  const apiModelsDiff = [];
+  const anthropicApiModels = [];
+  const apiCatalogHealth = {
+    google: { ok: false, status: 0, totalCount: 0, chatCount: 0 },
+    anthropic: { ok: false, status: 0, count: 0 }
+  };
+  const AUXILIARY_MODEL_RE = /(?:embedding|aqa|imagen|veo|chirp|tts|robotics|lyria|bisociative)/i;
+
+  if (process.env.GEMINI_API_KEY) {
+    tasks.push(
+      (async () => {
+        const displayUrl = "https://generativelanguage.googleapis.com/v1beta/models";
+        const authUrl = `${displayUrl}?pageSize=100`;
+        const res = await fetchWithCache(authUrl, cache, {
+          accept: "application/json",
+          headers: { "x-goog-api-key": process.env.GEMINI_API_KEY },
+          cacheBody: false
+        });
+        recordCheck("gemini-api-models", displayUrl, res);
+        apiCatalogHealth.google.ok = res.ok;
+        apiCatalogHealth.google.status = res.status;
+        if (!res.ok || !res.body) return;
+        try {
+          const payload = JSON.parse(res.body);
+          const rawModels = payload.models ?? [];
+          apiCatalogHealth.google.totalCount = rawModels.length;
+          for (const m of rawModels) {
+            const cleanId = String(m.name ?? "").replace(/^models\//, "");
+            if (!cleanId) continue;
+            const methods = Array.isArray(m.supportedGenerationMethods) ? m.supportedGenerationMethods : [];
+            const supportsChat = methods.length === 0 || methods.includes("generateContent");
+            if (!supportsChat || AUXILIARY_MODEL_RE.test(cleanId)) continue;
+            apiModelsDiff.push({
+              api_model_id: cleanId,
+              display_name: m.displayName ?? cleanId,
+              version: m.version ?? null,
+              supported_generation_methods: methods,
+              input_token_limit: m.inputTokenLimit ?? null,
+              output_token_limit: m.outputTokenLimit ?? null,
+              description: m.description ?? null
+            });
+          }
+          apiCatalogHealth.google.chatCount = apiModelsDiff.length;
+        } catch {
+          // Ignore parse errors
+        }
+      })()
+    );
+  }
+
+  // 15. Optional ANTHROPIC_API_KEY /v1/models catalog check
+  if (process.env.ANTHROPIC_API_KEY) {
+    tasks.push(
+      (async () => {
+        const url = "https://api.anthropic.com/v1/models";
+        const res = await fetchWithCache(url, cache, {
+          accept: "application/json",
+          headers: {
+            "x-api-key": process.env.ANTHROPIC_API_KEY,
+            "anthropic-version": "2023-06-01"
+          },
+          cacheBody: false
+        });
+        recordCheck("anthropic-api-models", url, res);
+        apiCatalogHealth.anthropic.ok = res.ok;
+        apiCatalogHealth.anthropic.status = res.status;
+        if (!res.ok || !res.body) return;
+        try {
+          const payload = JSON.parse(res.body);
+          const rawModels = Array.isArray(payload.data) ? payload.data : [];
+          for (const m of rawModels) {
+            const cleanId = String(m.id ?? "").trim();
+            if (!cleanId) continue;
+            anthropicApiModels.push({
+              api_model_id: cleanId,
+              display_name: m.display_name ?? cleanId,
+              created_at: m.created_at ?? null
+            });
+          }
+          apiCatalogHealth.anthropic.count = anthropicApiModels.length;
+        } catch {
+          // Ignore parse errors
+        }
+      })()
+    );
+  }
+
+  await Promise.all(tasks);
+
+  // Deduplicate by id and sort newest first
+  const seen = new Set();
+  const deduped = [];
+  for (const item of updateItems) {
+    if (seen.has(item.id)) continue;
+    seen.add(item.id);
+    deduped.push(item);
+  }
+  deduped.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+
+  return {
+    sourcesChecked,
+    updateItems: deduped,
+    activeIncidents,
+    latestVersions,
+    apiModelsDiff,
+    anthropicApiModels,
+    apiCatalogHealth
+  };
+}

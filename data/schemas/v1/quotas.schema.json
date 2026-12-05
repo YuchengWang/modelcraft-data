@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://modelcraft.dev/data/schemas/v1/quotas.schema.json",
+  "title": "ModelCraft Quota & Window Rules v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "reset_rules", "plans", "saving_tips", "official_source_urls"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "reset_rules": {
+      "type": "object",
+      "required": ["pt_midnight_timezone", "rolling_window_hours", "weekly_cap_days", "implicit_cache_min_tokens", "notes"],
+      "properties": {
+        "pt_midnight_timezone": { "type": "string", "const": "America/Los_Angeles" },
+        "rolling_window_hours": { "type": "integer", "const": 5 },
+        "weekly_cap_days": { "type": "integer", "const": 7 },
+        "implicit_cache_min_tokens": { "type": "integer", "const": 4096 },
+        "multi_turn_cache_min_new_tokens": { "type": "integer" },
+        "notes": { "type": "string" },
+        "notes_zh": { "type": "string" }
+      }
+    },
+    "reset_rules_notes_zh": { "type": "string" },
+    "plans": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "provider",
+          "name",
+          "price_monthly_usd",
+          "products",
+          "rolling_5h_window",
+          "weekly_7d_cap",
+          "daily_pt_reset",
+          "shared_bucket",
+          "ai_credits",
+          "model_access",
+          "best_strategy",
+          "verified_at",
+          "official_source_url"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "name": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "price_monthly_usd": { "type": ["number", "null"] },
+          "products": { "type": "array", "items": { "type": "string" } },
+          "rolling_5h_window": { "type": "string" },
+          "rolling_5h_window_zh": { "type": "string" },
+          "weekly_7d_cap": { "type": "string" },
+          "weekly_7d_cap_zh": { "type": "string" },
+          "daily_pt_reset": { "type": "string" },
+          "daily_pt_reset_zh": { "type": "string" },
+          "shared_bucket": {
+            "type": "object",
+            "required": ["is_shared", "scope", "notes"],
+            "properties": {
+              "is_shared": { "type": "boolean" },
+              "scope": { "type": "string" },
+              "notes": { "type": "string" },
+              "notes_zh": { "type": "string" }
+            }
+          },
+          "ai_credits": { "type": "string" },
+          "ai_credits_zh": { "type": "string" },
+          "model_access": { "type": "array", "items": { "type": "string" } },
+          "best_strategy": { "type": "string" },
+          "best_strategy_zh": { "type": "string" },
+          "verified_at": { "type": "string", "format": "date-time" },
+          "official_source_url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "saving_tips": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "impact", "detail"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "title_zh": { "type": "string" },
+          "impact": { "type": "string" },
+          "impact_zh": { "type": "string" },
+          "detail": { "type": "string" },
+          "detail_zh": { "type": "string" }
+        }
+      }
+    },
+    "official_source_urls": {
+      "type": "array",
+      "items": { "type": "string", "format": "uri" }
+    }
+  }
+}
