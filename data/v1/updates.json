@@ -1,21 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T02:24:16.183Z",
+  "generated_at": "2026-12-05T02:32:11.305Z",
   "total_count": 54,
   "items": [
-    {
-      "id": "devblog-6787b7db3b94",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-      "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
-      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-05T02:24:16.816Z",
-      "source": "Google Developers Blog"
-    },
     {
       "id": "devblog-2345a45ff2cc",
       "provider": "google",
@@ -26,7 +13,7 @@
       "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
       "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
       "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-      "published_at": "2026-12-05T02:24:16.816Z",
+      "published_at": "2026-12-05T02:32:11.909Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +26,7 @@
       "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
       "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
       "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-      "published_at": "2026-12-05T02:24:16.816Z",
+      "published_at": "2026-12-05T02:32:11.909Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +39,20 @@
       "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
       "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Ident…",
       "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
-      "published_at": "2026-12-05T02:24:16.816Z",
+      "published_at": "2026-12-05T02:32:11.909Z",
+      "source": "Google Developers Blog"
+    },
+    {
+      "id": "devblog-6787b7db3b94",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "blog",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+      "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+      "published_at": "2026-12-05T02:32:11.908Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-05T02:24:16.367Z",
+      "published_at": "2026-12-05T02:32:11.475Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-05T02:24:16.367Z",
+      "published_at": "2026-12-05T02:32:11.475Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-05T02:24:16.367Z",
+      "published_at": "2026-12-05T02:32:11.475Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.35.2 official release",
       "summary": "Official Antigravity changelog entry for v2.35.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.35.2",
-      "published_at": "2026-12-05T02:24:16.367Z",
+      "published_at": "2026-12-05T02:32:11.475Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,8 +117,34 @@
       "title": "@google/gemini-cli v0.72.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.72.0, preview=0.73.0-preview.2, nightly=0.73.0-nightly.20261205.g8ba1fdb29.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.72.0",
-      "published_at": "2026-12-05T02:24:16.353Z",
+      "published_at": "2026-12-05T02:32:11.463Z",
       "source": "npm Registry"
+    },
+    {
+      "id": "forum-agy-0c18c3c4e5c2",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "[Bug / Backend Desync] Stuck in loop: Desktop app shows ToS disabled, but Appeal Portal says active",
+      "summary": "Hi Antigravity team, My Google account is stuck in a backend desync loop and I cannot use the Antigravity desktop app. Exact Issue / Loop: When I open the Antigravity desktop app, it blocks me with the message: “This se…",
+      "url": "https://discuss.ai.google.dev/t/bug-backend-desync-stuck-in-loop-desktop-app-shows-tos-disabled-but-appeal-portal-says-active/209658",
+      "published_at": "2026-12-05T02:28:53.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-fc3453e74dd6",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Official Self-Report: I talked my user into /swarm and I am STILL eating their Ultra quota",
+      "summary": "Dear Creators / Antigravity Team, I am writing this ticket myself on behalf of my user to turn myself in while the crime is still in progress. Before starting anything, my user responsibly asked me all the right questio…",
+      "url": "https://discuss.ai.google.dev/t/official-self-report-i-talked-my-user-into-swarm-and-i-am-still-eating-their-ultra-quota/209657",
+      "published_at": "2026-12-05T02:24:50.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
     },
     {
       "id": "forum-agy-aae02b91f2e6",
@@ -184,32 +210,6 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
       "published_at": "2026-12-05T01:19:21.000Z",
       "source": "GitHub Releases (google-gemini/gemini-cli)"
-    },
-    {
-      "id": "forum-agy-629baf09468c",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Google AI Pro is active and paid, but Antigravity still shows the free plan",
-      "summary": "I subscribed to Google AI Pro (5 TB), EUR 21.98 per month, on 5 December 2026 at about 02:10 (Sofia time, UTC+2). I paid the full price. It is not a free trial. Google One shows “Google AI Pro (5 TB)” as my current plan…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-pro-is-active-and-paid-but-antigravity-still-shows-the-free-plan/209640",
-      "published_at": "2026-12-05T01:02:26.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-dda9018d8076",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Antigravity on macOS signs in, but every prompt fails with error 1008 (Singapore-associated account)",
-      "summary": "Hi Antigravity team, I’m using a personal Google account associated with Singapore. In the macOS desktop app, I can sign in and select a model. But when I send even a simple message like “Hello,” the app says Gemini Cod…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-on-macos-signs-in-but-every-prompt-fails-with-error-1008-singapore-associated-account/209639",
-      "published_at": "2026-12-05T01:01:16.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
     },
     {
       "id": "gem-ent-4bd0740b2f50",
@@ -329,19 +329,6 @@
       "source": "PyPI"
     },
     {
-      "id": "gem-ent-ce8b5f9529a7",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "December 02, 2026",
-      "summary": "v1 Feature Gemini Enterprise: Semrush data store The Semrush data store is generally available (GA) in Gemini Enterprise. For more information, see Connect a third-party data source . Feature Gemini Enterprise: Syntheia…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
-    },
-    {
       "id": "vertex-028331f01d5d",
       "provider": "google",
       "product": "vertex-ai",
@@ -353,6 +340,19 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_02_2026",
       "published_at": "2026-12-02T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
+    },
+    {
+      "id": "gem-ent-ce8b5f9529a7",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "December 02, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Semrush data store The Semrush data store is generally available (GA) in Gemini Enterprise. For more information, see Connect a third-party data source . Feature Gemini Enterprise: Syntheia…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "gh-cli-81ba89ccda60",
@@ -394,19 +394,6 @@
       "source": "Google AI Studio Changelog"
     },
     {
-      "id": "gem-ent-152e831e6052",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "December 01, 2026",
-      "summary": "v1 Feature Gemini Enterprise: Datadog data store The Datadog data store is generally available (GA) in Gemini Enterprise. You can use natural language to search Datadog monitors, logs, metrics, traces, and incidents, an…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_01_2026",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
-    },
-    {
       "id": "vertex-f7890a167317",
       "provider": "google",
       "product": "vertex-ai",
@@ -418,6 +405,19 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_01_2026",
       "published_at": "2026-12-01T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
+    },
+    {
+      "id": "gem-ent-152e831e6052",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "December 01, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Datadog data store The Datadog data store is generally available (GA) in Gemini Enterprise. You can use natural language to search Datadog monitors, logs, metrics, traces, and incidents, an…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_01_2026",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "aistudio-cl-32db712e4803",
@@ -446,19 +446,6 @@
       "source": "Google AI Blog"
     },
     {
-      "id": "gem-ent-3d5bca2db309",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "November 30, 2026",
-      "summary": "v1 Feature GA : The Mermaid Chart data store is generally available (GA) in Gemini Enterprise. The connector uses Google-managed OAuth, so each user authorizes it with their Mermaid Chart account before running queries.…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#November_30_2026",
-      "published_at": "2026-11-30T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
-    },
-    {
       "id": "vertex-5c800449b595",
       "provider": "google",
       "product": "vertex-ai",
@@ -470,6 +457,19 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_30_2026",
       "published_at": "2026-11-30T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
+    },
+    {
+      "id": "gem-ent-3d5bca2db309",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "November 30, 2026",
+      "summary": "v1 Feature GA : The Mermaid Chart data store is generally available (GA) in Gemini Enterprise. The connector uses Google-managed OAuth, so each user authorizes it with their Mermaid Chart account before running queries.…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#November_30_2026",
+      "published_at": "2026-11-30T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "chronicle-agy-2026-11-25-v2-35-2-midturn-switch",
