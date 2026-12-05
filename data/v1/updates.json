@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T02:23:39.099Z",
+  "generated_at": "2026-12-05T02:24:16.183Z",
   "total_count": 54,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-05T02:23:40.194Z",
+      "published_at": "2026-12-05T02:24:16.816Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
       "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
       "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-      "published_at": "2026-12-05T02:23:40.194Z",
+      "published_at": "2026-12-05T02:24:16.816Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
       "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
       "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-      "published_at": "2026-12-05T02:23:40.194Z",
+      "published_at": "2026-12-05T02:24:16.816Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
       "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Ident…",
       "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
-      "published_at": "2026-12-05T02:23:40.194Z",
+      "published_at": "2026-12-05T02:24:16.816Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-05T02:23:39.122Z",
+      "published_at": "2026-12-05T02:24:16.367Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-05T02:23:39.122Z",
+      "published_at": "2026-12-05T02:24:16.367Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-05T02:23:39.122Z",
+      "published_at": "2026-12-05T02:24:16.367Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.35.2 official release",
       "summary": "Official Antigravity changelog entry for v2.35.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.35.2",
-      "published_at": "2026-12-05T02:23:39.122Z",
+      "published_at": "2026-12-05T02:24:16.367Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +117,7 @@
       "title": "@google/gemini-cli v0.72.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.72.0, preview=0.73.0-preview.2, nightly=0.73.0-nightly.20261205.g8ba1fdb29.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.72.0",
-      "published_at": "2026-12-05T02:23:39.117Z",
+      "published_at": "2026-12-05T02:24:16.353Z",
       "source": "npm Registry"
     },
     {
@@ -238,6 +238,19 @@
       "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
+      "id": "aistudio-cl-cdfbe033f001",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Durable implicit caching (SSD) for Gemini 4 models (December 4, 2026)",
+      "summary": "Gemini 4 models can",
+      "url": "https://aistudio.google.com/docs/changelog#12-04-2026",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "source": "Google AI Studio Changelog"
+    },
+    {
       "id": "aiblog-75e5dd0c4a7c",
       "provider": "google",
       "product": "ecosystem",
@@ -249,19 +262,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "published_at": "2026-12-03T18:00:00.000Z",
       "source": "Google AI Blog"
-    },
-    {
-      "id": "aistudio-cl-cdfbe033f001",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Durable implicit caching (SSD) for Gemini 4 models (December 4, 2026)",
-      "summary": "Gemini 4 models can",
-      "url": "https://aistudio.google.com/docs/changelog#12-04-2026",
-      "published_at": "2026-12-03T16:00:00.000Z",
-      "source": "Google AI Studio Changelog"
     },
     {
       "id": "aiblog-3a538bff3816",
@@ -303,6 +303,19 @@
       "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
+      "id": "aistudio-cl-dd695faef4d3",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Mid-conversation system instructions (Public Preview) (December 3, 2026)",
+      "summary": "The Interactions",
+      "url": "https://aistudio.google.com/docs/changelog#12-03-2026",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "source": "Google AI Studio Changelog"
+    },
+    {
       "id": "pypi-1b37e0e574b2",
       "provider": "google",
       "product": "sdk",
@@ -314,19 +327,6 @@
       "url": "https://pypi.org/project/google-genai/3.7.0/",
       "published_at": "2026-12-02T23:53:27.000Z",
       "source": "PyPI"
-    },
-    {
-      "id": "aistudio-cl-dd695faef4d3",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Mid-conversation system instructions (Public Preview) (December 3, 2026)",
-      "summary": "The Interactions",
-      "url": "https://aistudio.google.com/docs/changelog#12-03-2026",
-      "published_at": "2026-12-02T16:00:00.000Z",
-      "source": "Google AI Studio Changelog"
     },
     {
       "id": "gem-ent-ce8b5f9529a7",
@@ -390,7 +390,7 @@
       "title": "Gemini 4 Live (`gemini-4-live`) (December 2, 2026)",
       "summary": "Released",
       "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
-      "published_at": "2026-12-01T16:00:00.000Z",
+      "published_at": "2026-12-02T00:00:00.000Z",
       "source": "Google AI Studio Changelog"
     },
     {
@@ -420,6 +420,19 @@
       "source": "Vertex AI Release Notes"
     },
     {
+      "id": "aistudio-cl-32db712e4803",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini 4 Argon deprecation (December 1, 2026)",
+      "summary": "[`gemini-4-argon`](/docs/models/gemini-4-argon) is",
+      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "source": "Google AI Studio Changelog"
+    },
+    {
       "id": "aiblog-4fa80021a48c",
       "provider": "google",
       "product": "ecosystem",
@@ -431,19 +444,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "published_at": "2026-11-30T17:00:00.000Z",
       "source": "Google AI Blog"
-    },
-    {
-      "id": "aistudio-cl-32db712e4803",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Gemini 4 Argon deprecation (December 1, 2026)",
-      "summary": "[`gemini-4-argon`](/docs/models/gemini-4-argon) is",
-      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
-      "published_at": "2026-11-30T16:00:00.000Z",
-      "source": "Google AI Studio Changelog"
     },
     {
       "id": "gem-ent-3d5bca2db309",
