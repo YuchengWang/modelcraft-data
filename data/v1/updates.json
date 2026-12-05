@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T11:05:16.364Z",
+  "generated_at": "2026-12-05T19:28:05.492Z",
   "total_count": 54,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-05T11:05:16.977Z",
+      "published_at": "2026-12-05T19:28:06.059Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
       "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
       "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-      "published_at": "2026-12-05T11:05:16.977Z",
+      "published_at": "2026-12-05T19:28:06.059Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
       "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
       "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-      "published_at": "2026-12-05T11:05:16.977Z",
+      "published_at": "2026-12-05T19:28:06.059Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
       "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Ident…",
       "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
-      "published_at": "2026-12-05T11:05:16.977Z",
+      "published_at": "2026-12-05T19:28:06.059Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-05T11:05:16.500Z",
+      "published_at": "2026-12-05T19:28:05.552Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-05T11:05:16.500Z",
+      "published_at": "2026-12-05T19:28:05.552Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-05T11:05:16.500Z",
+      "published_at": "2026-12-05T19:28:05.552Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.35.2 official release",
       "summary": "Official Antigravity changelog entry for v2.35.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.35.2",
-      "published_at": "2026-12-05T11:05:16.500Z",
+      "published_at": "2026-12-05T19:28:05.552Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,85 +117,85 @@
       "title": "@google/gemini-cli v0.72.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.72.0, preview=0.73.0-preview.2, nightly=0.73.0-nightly.20261205.g8ba1fdb29.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.72.0",
-      "published_at": "2026-12-05T11:05:16.493Z",
+      "published_at": "2026-12-05T19:28:05.542Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-d9b03d167381",
+      "id": "forum-agy-0e85fc4964f7",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Paid Google AI Pro (Poland) active for 2 days, but Paid Pro models locked in Antigravity — requesting entitlement resync",
-      "summary": "Hi team, I have an active paid Google AI Pro subscription (region: Poland), which has been active for 2 days and works properly in Gemini web ( gemini.google.com ). However, in Google Antigravity IDE, all Paid Pro model…",
-      "url": "https://discuss.ai.google.dev/t/paid-google-ai-pro-poland-active-for-2-days-but-paid-pro-models-locked-in-antigravity-requesting-entitlement-resync/209786",
-      "published_at": "2026-12-05T11:02:44.000Z",
+      "title": "Report of abnormal and excessive usage quota consumption – Claude Sonnet and Claude Opus in Antigravity Windows This has happened to me before, but it was different; it sold out b…",
+      "summary": "I would like to report a potential issue with the usage quota management of Claude Sonnet and Claude Opus models in Google Antigravity. Environment Information: - Operating System: Windows 11. - Application: Google Anti…",
+      "url": "https://discuss.ai.google.dev/t/report-of-abnormal-and-excessive-usage-quota-consumption-claude-sonnet-and-claude-opus-in-antigravity-windows-this-has-happened-to-me-before-but-it-was-different-it-sold-out-by-50/209900",
+      "published_at": "2026-12-05T19:03:28.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-dce8c1732572",
+      "id": "forum-agy-e6103d605b6e",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "3 Days and no explanation on antigravity quota draining bugs",
-      "summary": "Within a 7,8 small requests are draining weeks quota 1 post - 1 participant Read full topic",
-      "url": "https://discuss.ai.google.dev/t/3-days-and-no-explanation-on-antigravity-quota-draining-bugs/209783",
-      "published_at": "2026-12-05T10:59:21.000Z",
+      "title": "[Bug] Google AI Ultra 20x ($199.99/mo) — Gemini Weekly Quota Wiped to 0% & Locked Until Dec 8 (agy CLI v1.5.25)",
+      "summary": "Environment & Subscription Details: Subscription Tier: Google AI Ultra ($199.99/mo, 20x tier, 30 TB) — verified active on one.google.com Client & OS: Antigravity CLI ( agy v1.5.25) + Antigravity Remote Control on macOS…",
+      "url": "https://discuss.ai.google.dev/t/bug-google-ai-ultra-20x-199-99-mo-gemini-weekly-quota-wiped-to-0-locked-until-dec-8-agy-cli-v1-5-25/209896",
+      "published_at": "2026-12-05T18:52:33.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-25f60d24bb71",
+      "id": "forum-agy-2a80f2dda59b",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Weekly quota drained unexpectedly fast via antigravity-acp (T3 Code), request to review/reset",
-      "summary": "Hello, My weekly quota ran out far faster than my usage should explain, and I’m now locked out until the reset. Plan: AI Pro Client: T3 Code 0.1.7 → antigravity-acp v1.4.5, MacOS Tahoe 26.2 Model group: Gemini Quota ful…",
-      "url": "https://discuss.ai.google.dev/t/weekly-quota-drained-unexpectedly-fast-via-antigravity-acp-t3-code-request-to-review-reset/209782",
-      "published_at": "2026-12-05T10:50:56.000Z",
+      "title": "Feature Request: Clickable file:// hyperlinks inside rendered Mermaid diagrams",
+      "summary": "Currently, Mermaid diagrams rendered in chat and markdown artifacts are static SVGs — Mermaid click nodeId \"file:///path/to/file#L10\" directives (or markdown links inside node labels) do not open workspace files in the…",
+      "url": "https://discuss.ai.google.dev/t/feature-request-clickable-file-hyperlinks-inside-rendered-mermaid-diagrams/209894",
+      "published_at": "2026-12-05T18:46:40.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-fc897ea5b14e",
+      "id": "forum-agy-763b1d7a82cc",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Ineligible loop on macOS 2.38.0 - US region, age verified, personal account (logs included)",
-      "summary": "Hi, After signing in with Google (personal @gmail.com ), Antigravity on macOS shows: “Further action is required to use Antigravity - Please verify your account, then sign in again.” Clicking Verify and completing the G…",
-      "url": "https://discuss.ai.google.dev/t/ineligible-loop-on-macos-2-38-0-us-region-age-verified-personal-account-logs-included/209780",
-      "published_at": "2026-12-05T10:45:14.000Z",
+      "title": "Account disabled after Dec 1 ToS update permitting ACP usage — Ultra subscriber, no reason given",
+      "summary": "Hi everyone, I’m a Google AI Ultra subscriber. Today I found that Antigravity has been disabled in my account. The only message I get is: “This service has been disabled in this account for violation of Terms of Service…",
+      "url": "https://discuss.ai.google.dev/t/account-disabled-after-dec-1-tos-update-permitting-acp-usage-ultra-subscriber-no-reason-given/209885",
+      "published_at": "2026-12-05T17:53:12.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-37bcc60bb3dd",
+      "id": "forum-agy-02c8e1089aca",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Issue after upgrading",
-      "summary": "Summary After upgrading my account mid-cycle to Google AI Ultra , I started using gemini models, but suddenly quote seems over. Gemini models in Antigravity CLI / Gemini CLI remain blocked with an Individual quota reach…",
-      "url": "https://discuss.ai.google.dev/t/issue-after-upgrading/209779",
-      "published_at": "2026-12-05T10:44:28.000Z",
+      "title": "Antigravity 2.38.0 on Windows returns ineligible after successful Google sign-in",
+      "summary": "Hi Antigravity team, I’m unable to finish signing in to Antigravity 2.38.0 on Windows 11. Chrome displays “You have successfully authenticated,” and the desktop log shows callback_received and code_exchanged . The loadC…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-2-38-0-on-windows-returns-ineligible-after-successful-google-sign-in/209881",
+      "published_at": "2026-12-05T17:10:38.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-4bbe9a539a8b",
+      "id": "forum-agy-18a2b499f230",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Appeal] Antigravity access disabled for Terms of Service (Error ID: 98e4654e-51f1-41dO-a357-be3166070012-1)",
-      "summary": "Hello Google Antigravity Support, I am writing to request a review of the restriction on my Google Antigravity account, trdsdcfgyyjjk@gmail.com , which was applied on 5 December 2026. The client shows: Error ID: 98e4654…",
-      "url": "https://discuss.ai.google.dev/t/appeal-antigravity-access-disabled-for-terms-of-service-error-id-98e4654e-51f1-41do-a357-be3166070012-1/209778",
-      "published_at": "2026-12-05T10:44:14.000Z",
+      "title": "Feature request - Add an \"only for quota overages\" toggle for Gemini API Key",
+      "summary": "In Antigravity 2.38, adding a Google AI Studio key under Settings > API Keys immediately switches all local chats to API pricing, bypassing an active Google AI Pro or AI Ultra subscription even when Five Hour Limit and…",
+      "url": "https://discuss.ai.google.dev/t/feature-request-add-an-only-for-quota-overages-toggle-for-gemini-api-key/209876",
+      "published_at": "2026-12-05T16:49:50.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
