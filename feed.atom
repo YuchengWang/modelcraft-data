@@ -5,23 +5,15 @@
   <subtitle>Independent community tracker for model specs, chronicle diffs, quotas, and official releases.</subtitle>
   <link href="https://modelcraft.dev/feed.atom" rel="self" type="application/atom+xml" />
   <link href="https://modelcraft.dev" rel="alternate" type="text/html" />
-  <updated>2026-12-06T09:23:37.696Z</updated>
+  <updated>2026-12-06T18:08:13.642Z</updated>
   <author>
     <name>ModelCraft Community (Independent, not affiliated with Google)</name>
   </author>
   <entry>
-    <id>https://modelcraft.dev/updates#devblog-6787b7db3b94</id>
-    <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
-    <link href="https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/" rel="alternate" />
-    <updated>2026-12-06T09:23:38.294Z</updated>
-    <category term="blog" />
-    <summary type="text">[google · blog · official] Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…</summary>
-  </entry>
-  <entry>
     <id>https://modelcraft.dev/updates#devblog-2345a45ff2cc</id>
     <title>From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval</title>
     <link href="https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/" rel="alternate" />
-    <updated>2026-12-06T09:23:38.294Z</updated>
+    <updated>2026-12-06T18:08:14.120Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…</summary>
   </entry>
@@ -29,7 +21,7 @@
     <id>https://modelcraft.dev/updates#devblog-15d3164024fd</id>
     <title>How to securely connect internal Cloud Run MCP servers to Gemini Enterprise</title>
     <link href="https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/" rel="alternate" />
-    <updated>2026-12-06T09:23:38.294Z</updated>
+    <updated>2026-12-06T18:08:14.120Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.</summary>
   </entry>
@@ -37,15 +29,23 @@
     <id>https://modelcraft.dev/updates#devblog-070a0f2f3b2e</id>
     <title>How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI</title>
     <link href="https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/" rel="alternate" />
-    <updated>2026-12-06T09:23:38.294Z</updated>
+    <updated>2026-12-06T18:08:14.120Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] When building a custom enterprise UI on top of Gemini Enterprise&apos;s :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Ident…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#devblog-6787b7db3b94</id>
+    <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
+    <link href="https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/" rel="alternate" />
+    <updated>2026-12-06T18:08:14.119Z</updated>
+    <category term="blog" />
+    <summary type="text">[google · blog · official] Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#agy-changelog-1b8ca23820a6</id>
     <title>Antigravity App v2.38.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.38.0" rel="alternate" />
-    <updated>2026-12-06T09:23:37.751Z</updated>
+    <updated>2026-12-06T18:08:13.700Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -53,7 +53,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-eaec98879157</id>
     <title>Antigravity App v2.37.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.37.0" rel="alternate" />
-    <updated>2026-12-06T09:23:37.751Z</updated>
+    <updated>2026-12-06T18:08:13.700Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -61,7 +61,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-a860694e8a03</id>
     <title>Antigravity App v2.36.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.36.0" rel="alternate" />
-    <updated>2026-12-06T09:23:37.751Z</updated>
+    <updated>2026-12-06T18:08:13.700Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -69,7 +69,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-22cd76282278</id>
     <title>Antigravity App v2.35.2 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.35.2" rel="alternate" />
-    <updated>2026-12-06T09:23:37.751Z</updated>
+    <updated>2026-12-06T18:08:13.700Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.35.2. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -77,57 +77,57 @@
     <id>https://modelcraft.dev/updates#npm-cli-22b8cad98754</id>
     <title>@google/gemini-cli v0.72.0 (npm latest)</title>
     <link href="https://www.npmjs.com/package/@google/gemini-cli/v/0.72.0" rel="alternate" />
-    <updated>2026-12-06T09:23:37.742Z</updated>
+    <updated>2026-12-06T18:08:13.691Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] Current npm dist-tags: latest=0.72.0, preview=0.73.0-preview.2, nightly=0.73.0-nightly.20261206.g8ba1fdb29.</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-8284c3fc2b83</id>
-    <title>Unable to access Antigravity CLI on paid Google AI Pro account – Stuck on QR/SMS verification</title>
-    <link href="https://discuss.ai.google.dev/t/unable-to-access-antigravity-cli-on-paid-google-ai-pro-account-stuck-on-qr-sms-verification/210044" rel="alternate" />
-    <updated>2026-12-06T08:53:09.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-386d0ef4acd1</id>
+    <title>Antigravity appeal page shows Active, but Web and Desktop return a ToS error</title>
+    <link href="https://discuss.ai.google.dev/t/antigravity-appeal-page-shows-active-but-web-and-desktop-return-a-tos-error/210201" rel="alternate" />
+    <updated>2026-12-06T18:00:28.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hello Google One Support Team, I have an active paid Google AI Pro subscription ($20/month), and I am located in Vietnam. However, when I sign in to Antigravity CLI , OAuth completes in the browser, but the CLI immediat…</summary>
+    <summary type="text">[antigravity · forum · community] I can reproduce an account status mismatch in Antigravity Web and the official Windows desktop app (v2.38.0). I verified that both clients, the Antigravity appeal page, and Google Account Restrictions all show the same…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-03b02520e1a3</id>
-    <title>[Google AI Ultra] Severe Weekly Quota Drain in Antigravity: 10% of 5h Limit Consumes 5% of Weekly Limit (2 Sessions = Entire Week Gone?)</title>
-    <link href="https://discuss.ai.google.dev/t/google-ai-ultra-severe-weekly-quota-drain-in-antigravity-10-of-5h-limit-consumes-5-of-weekly-limit-2-sessions-entire-week-gone/210039" rel="alternate" />
-    <updated>2026-12-06T08:36:42.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-1bdb323f34a8</id>
+    <title>Support &quot;Open in IDE&quot; in Remote SSH Windows</title>
+    <link href="https://discuss.ai.google.dev/t/support-open-in-ide-in-remote-ssh-windows/210200" rel="alternate" />
+    <updated>2026-12-06T17:59:23.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] I am a paying Google AI Ultra subscriber, and the recent quota drain on Gemini Models in Antigravity has become completely unreasonable compared to previous weeks. Here is my current usage snapshot right after my weekly…</summary>
+    <summary type="text">[antigravity · forum · community] Currently, when working in a remote SSH window ( (SSH: ) ), the top-right Open in IDE button is hidden. It would be very helpful to support opening the remote project directly in an IDE over SSH (for example, launching…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-4190ccfac882</id>
-    <title>Feature idea: Graceful stop + auto handoff summary when model quota runs out (built a working plugin prototype)</title>
-    <link href="https://discuss.ai.google.dev/t/feature-idea-graceful-stop-auto-handoff-summary-when-model-quota-runs-out-built-a-working-plugin-prototype/210038" rel="alternate" />
-    <updated>2026-12-06T08:36:23.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-a75e17222335</id>
+    <title>[Bug / False Positive] Antigravity agent disabled (ToS), but appeal page says &quot;Your Antigravity access is active&quot; (Case ID: 7-9499000041884)</title>
+    <link href="https://discuss.ai.google.dev/t/bug-false-positive-antigravity-agent-disabled-tos-but-appeal-page-says-your-antigravity-access-is-active-case-id-7-9499000041884/210198" rel="alternate" />
+    <updated>2026-12-06T17:48:06.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hey Antigravity team, Loving Antigravity Desktop so far, especially for multi-module coding projects—but I kept running into a frustrating loop whenever my model quota runs out mid-task. Right now, when a model hits 429…</summary>
+    <summary type="text">[antigravity · forum · community] Hi team, my Antigravity agent access is disabled with a false-positive ToS error ( Error ID: d5f57cd7-fe9b-4bed-90e0-562c0d025ae5-8 ). I am stuck in a broken appeal loop: [myaccount.google.com/restrictions](https://myac…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-fc5d2550ff67</id>
-    <title>Antigravity 2.38.0 on Windows keeps asking me to verify after successful verification</title>
-    <link href="https://discuss.ai.google.dev/t/antigravity-2-38-0-on-windows-keeps-asking-me-to-verify-after-successful-verification/210033" rel="alternate" />
-    <updated>2026-12-06T08:22:59.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-75e5d677b4ed</id>
+    <title>Google AI Pro: is a personal coordinator running official agy -p jobs unattended permitted?</title>
+    <link href="https://discuss.ai.google.dev/t/google-ai-pro-is-a-personal-coordinator-running-official-agy-p-jobs-unattended-permitted/210197" rel="alternate" />
+    <updated>2026-12-06T17:43:32.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] I’m using the Antigravity desktop app (version 2.38.0) on Windows. When I click Verify and select my Google account, the browser immediately shows “Identity verification successful” and lists Antigravity. When I return…</summary>
+    <summary type="text">[antigravity · forum · community] I use the official Antigravity CLI with my own personal Google AI Pro subscription. I’d like to confirm the following setup is permitted under the revised Antigravity Additional Terms (Section 6) and the current FAQ: My…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-645e66259714</id>
-    <title>Formal consumer complaint — Google AI Ultra / Antigravity suspension — appeal submitted 3 December 2026</title>
-    <link href="https://discuss.ai.google.dev/t/formal-consumer-complaint-google-ai-ultra-antigravity-suspension-appeal-submitted-3-december-2026/210032" rel="alternate" />
-    <updated>2026-12-06T08:10:49.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-3004b156c308</id>
+    <title>Request for Gemini 4 Neon Access in Antigravity IDE under Jio Google AI Pro Plan</title>
+    <link href="https://discuss.ai.google.dev/t/request-for-gemini-4-neon-access-in-antigravity-ide-under-jio-google-ai-pro-plan/210186" rel="alternate" />
+    <updated>2026-12-06T17:15:58.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] I am a Google AI Ultra subscriber since 2025, purchasing the service as a consumer resident in Italy. My Antigravity access was disabled on 3 Dec. The only explanation provided was: “This service has been disabled in th…</summary>
+    <summary type="text">[antigravity · forum · community] I am an active Google AI Pro subscriber through the 18-month Reliance Jio promotional offer. I am writing to point out an inconsistency in model availability across platforms and request access to Gemini 4 Neon in the A…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-ef8f9e1c719f</id>
-    <title>Antigravity Account Reactivation Appeal Pending Over 72 Hours - a6cafd19-45a0-4829-a730-bdabf1f22a00-2</title>
-    <link href="https://discuss.ai.google.dev/t/antigravity-account-reactivation-appeal-pending-over-72-hours-a6cafd19-45a0-4829-a730-bdabf1f22a00-2/210031" rel="alternate" />
-    <updated>2026-12-06T08:05:37.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-12f7fd1c460a</id>
+    <title>Google AI Pro Antigravity Claude models missing</title>
+    <link href="https://discuss.ai.google.dev/t/google-ai-pro-antigravity-claude-models-missing/210184" rel="alternate" />
+    <updated>2026-12-06T17:10:53.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hello Antigravity Team and community, I am writing to respectfully follow up on the reactivation appeal for my Antigravity account, which was temporarily restricted. I submitted the official appeal more than 72 hours ag…</summary>
+    <summary type="text">[antigravity · forum · community] Hi team, I am experiencing the same Entitlement Desync issue on Google Antigravity (macOS). My individual Google AI Pro subscription is active and paid (not a trial or family plan), and my account is properly linked, ye…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#gh-cli-e1da026728b8</id>
@@ -218,20 +218,20 @@
     <summary type="text">[google · release · official] GenAI Python SDK</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#vertex-028331f01d5d</id>
-    <title>December 02, 2026</title>
-    <link href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_02_2026" rel="alternate" />
-    <updated>2026-12-02T08:00:00.000Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Agent Platform Workbench v2 Change 20261130.00_p0 Release Change Installed latest packages from upstream dependencies. Deprecated Removed the legacy Gemini CLI and its JupyterLab launcher extension. Security Addressed r…</summary>
-  </entry>
-  <entry>
     <id>https://modelcraft.dev/updates#gem-ent-ce8b5f9529a7</id>
     <title>December 02, 2026</title>
     <link href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026" rel="alternate" />
     <updated>2026-12-02T08:00:00.000Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] v1 Feature Gemini Enterprise: Mailchimp data store The Mailchimp data store is generally available (GA) in Gemini Enterprise. You can connect Mailchimp to search and read your Mailchimp campaigns, lists, and list member…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#vertex-028331f01d5d</id>
+    <title>December 02, 2026</title>
+    <link href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_02_2026" rel="alternate" />
+    <updated>2026-12-02T08:00:00.000Z</updated>
+    <category term="model" />
+    <summary type="text">[google · model · official] Agent Platform Workbench v2 Change 20261130.00_p0 Release Change Installed latest packages from upstream dependencies. Deprecated Removed the legacy Gemini CLI and its JupyterLab launcher extension. Security Addressed r…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#gh-cli-81ba89ccda60</id>
