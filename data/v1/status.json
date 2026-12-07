@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T00:33:20.342Z",
+  "generated_at": "2026-12-07T09:40:25.129Z",
   "overall_status": "operational",
   "surfaces": [
     {
@@ -11,17 +11,17 @@
       "summary": "No active official outages reported.",
       "source_url": "https://www.google.com/appsstatus/dashboard/",
       "trust_level": "official",
-      "updated_at": "2026-12-07T00:33:20.342Z"
+      "updated_at": "2026-12-07T09:40:25.129Z"
     },
     {
       "id": "gemini-cli",
       "provider": "google",
       "name": "Gemini CLI",
       "status": "operational",
-      "summary": "Operational · npm latest v0.72.0",
+      "summary": "Operational · npm latest v0.72.1",
       "source_url": "https://github.com/google-gemini/gemini-cli",
       "trust_level": "official",
-      "updated_at": "2026-12-07T00:33:20.342Z"
+      "updated_at": "2026-12-07T09:40:25.129Z"
     },
     {
       "id": "agy",
@@ -31,7 +31,7 @@
       "summary": "Operational · monitoring official AGY docs, CLI script, and forum.",
       "source_url": "https://antigravity.google/",
       "trust_level": "official",
-      "updated_at": "2026-12-07T00:33:20.342Z"
+      "updated_at": "2026-12-07T09:40:25.129Z"
     },
     {
       "id": "gemini-api",
@@ -41,15 +41,15 @@
       "summary": "Operational · no active Google Cloud AI incidents.",
       "source_url": "https://status.cloud.google.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-07T00:33:20.342Z"
+      "updated_at": "2026-12-07T09:40:25.129Z"
     }
   ],
   "active_incidents": [],
   "latest_versions": {
     "gemini_cli": {
-      "latest": "0.72.0",
+      "latest": "0.72.1",
       "preview": "0.73.0-preview.2",
-      "nightly": "0.73.0-nightly.20261206.g8ba1fdb29",
+      "nightly": "0.73.0-nightly.20261207.g8ba1fdb29",
       "source_url": "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags"
     },
     "google_genai_pypi": {
@@ -72,7 +72,7 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-07T00:33:20.459Z",
+      "checked_at": "2026-12-07T09:40:25.170Z",
       "error": null
     },
     {
@@ -81,16 +81,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.363Z",
-      "error": null
-    },
-    {
-      "id": "agy-cli-install",
-      "url": "https://antigravity.google/cli/install.sh",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.467Z",
+      "checked_at": "2026-12-07T09:40:25.141Z",
       "error": null
     },
     {
@@ -99,16 +90,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.457Z",
-      "error": null
-    },
-    {
-      "id": "workspace-status",
-      "url": "https://www.google.com/appsstatus/dashboard/incidents.json",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.470Z",
+      "checked_at": "2026-12-07T09:40:25.168Z",
       "error": null
     },
     {
@@ -117,16 +99,16 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.458Z",
+      "checked_at": "2026-12-07T09:40:25.169Z",
       "error": null
     },
     {
-      "id": "vertex-ai-xml",
-      "url": "https://docs.cloud.google.com/feeds/vertex-ai-product-group-release-notes.xml",
+      "id": "agy-cli-install",
+      "url": "https://antigravity.google/cli/install.sh",
       "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.460Z",
+      "http_status": 304,
+      "not_modified": true,
+      "checked_at": "2026-12-07T09:40:25.174Z",
       "error": null
     },
     {
@@ -135,7 +117,25 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.461Z",
+      "checked_at": "2026-12-07T09:40:25.171Z",
+      "error": null
+    },
+    {
+      "id": "workspace-status",
+      "url": "https://www.google.com/appsstatus/dashboard/incidents.json",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-07T09:40:25.176Z",
+      "error": null
+    },
+    {
+      "id": "agy-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "ok": true,
+      "http_status": 304,
+      "not_modified": true,
+      "checked_at": "2026-12-07T09:40:25.175Z",
       "error": null
     },
     {
@@ -144,25 +144,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.464Z",
-      "error": null
-    },
-    {
-      "id": "aistudio-changelog",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.469Z",
-      "error": null
-    },
-    {
-      "id": "agy-changelog",
-      "url": "https://antigravity.google/docs/changelog",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.469Z",
+      "checked_at": "2026-12-07T09:40:25.172Z",
       "error": null
     },
     {
@@ -171,16 +153,16 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.463Z",
+      "checked_at": "2026-12-07T09:40:25.172Z",
       "error": null
     },
     {
-      "id": "github-gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+      "id": "vertex-ai-xml",
+      "url": "https://docs.cloud.google.com/feeds/vertex-ai-product-group-release-notes.xml",
       "ok": true,
-      "http_status": 304,
-      "not_modified": true,
-      "checked_at": "2026-12-07T00:33:20.468Z",
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-07T09:40:25.170Z",
       "error": null
     },
     {
@@ -189,7 +171,25 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-07T00:33:20.465Z",
+      "checked_at": "2026-12-07T09:40:25.173Z",
+      "error": null
+    },
+    {
+      "id": "github-gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-07T09:40:25.174Z",
+      "error": null
+    },
+    {
+      "id": "aistudio-changelog",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-07T09:40:25.175Z",
       "error": null
     }
   ]

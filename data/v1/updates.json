@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T00:33:20.342Z",
+  "generated_at": "2026-12-07T09:40:25.129Z",
   "total_count": 54,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-07T00:33:20.823Z",
+      "published_at": "2026-12-07T09:40:25.711Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
       "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
       "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-      "published_at": "2026-12-07T00:33:20.823Z",
+      "published_at": "2026-12-07T09:40:25.711Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
       "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
       "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-      "published_at": "2026-12-07T00:33:20.823Z",
+      "published_at": "2026-12-07T09:40:25.711Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
       "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Ident…",
       "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
-      "published_at": "2026-12-07T00:33:20.823Z",
+      "published_at": "2026-12-07T09:40:25.711Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-07T00:33:20.469Z",
+      "published_at": "2026-12-07T09:40:25.175Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-07T00:33:20.469Z",
+      "published_at": "2026-12-07T09:40:25.175Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-07T00:33:20.469Z",
+      "published_at": "2026-12-07T09:40:25.175Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,99 +104,125 @@
       "title": "Antigravity App v2.35.2 official release",
       "summary": "Official Antigravity changelog entry for v2.35.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.35.2",
-      "published_at": "2026-12-07T00:33:20.469Z",
+      "published_at": "2026-12-07T09:40:25.175Z",
       "source": "Google Antigravity Changelog"
     },
     {
-      "id": "npm-cli-22b8cad98754",
+      "id": "npm-cli-56a13e647e00",
       "provider": "google",
       "product": "gemini-cli",
       "category": "release",
       "severity": "normal",
       "trust_level": "official",
-      "title": "@google/gemini-cli v0.72.0 (npm latest)",
-      "summary": "Current npm dist-tags: latest=0.72.0, preview=0.73.0-preview.2, nightly=0.73.0-nightly.20261206.g8ba1fdb29.",
-      "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.72.0",
-      "published_at": "2026-12-07T00:33:20.457Z",
+      "title": "@google/gemini-cli v0.72.1 (npm latest)",
+      "summary": "Current npm dist-tags: latest=0.72.1, preview=0.73.0-preview.2, nightly=0.73.0-nightly.20261207.g8ba1fdb29.",
+      "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.72.1",
+      "published_at": "2026-12-07T09:40:25.168Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-c76a74511a12",
+      "id": "forum-agy-bab10531c7ea",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Appeal Request: Antigravity Account Disabled for ToS (Error ID: f33b7df0-4ce3-47b6-a9a8-6489d43a77e7-1)",
-      "summary": "Hi Google Antigravity Team, My Antigravity access was disabled with: “This service has been disabled in this account for violation of Terms of Service. Please submit an appeal to continue using this product.” Error ID:…",
-      "url": "https://discuss.ai.google.dev/t/appeal-request-antigravity-account-disabled-for-tos-error-id-f33b7df0-4ce3-47b6-a9a8-6489d43a77e7-1/210251",
-      "published_at": "2026-12-07T00:28:59.000Z",
+      "title": "[Ultra] Status portal shows \"Your Antigravity access is active\", but client still throws ToS disabled error",
+      "summary": "Hi Google Antigravity Team, I am a Google AI Ultra subscriber on Windows, and I am experiencing a backend entitlement desync where my account appears active on the web portal but remains blocked inside the Antigravity c…",
+      "url": "https://discuss.ai.google.dev/t/ultra-status-portal-shows-your-antigravity-access-is-active-but-client-still-throws-tos-disabled-error/210581",
+      "published_at": "2026-12-07T09:38:22.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-c2f969f7a6e2",
+      "id": "forum-agy-55d8b32556c7",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Could you explain why my quota was depleted even though I made no use of it, and why my account was subsequently frozen?",
-      "summary": "I hadn’t used anything or even logged in, and my quota was still used up—please explain why. Then, when I tried to log in again, I found my account had been frozen. I’d like a reason for that too. I’ve only used it norm…",
-      "url": "https://discuss.ai.google.dev/t/could-you-explain-why-my-quota-was-depleted-even-though-i-made-no-use-of-it-and-why-my-account-was-subsequently-frozen/210249",
-      "published_at": "2026-12-07T00:16:49.000Z",
+      "title": "Antigravity ToS Appeal Pending >72h & Family Member Status Mismatch (Google AI Ultra)",
+      "summary": "Title: [Help Request] Antigravity ToS Appeal Pending >72h & Family Member Status Mismatch (Google AI Ultra) Hi Antigravity Team, I am a paid Google AI Ultra subscriber. My primary account was recently disabled for an al…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-tos-appeal-pending-72h-family-member-status-mismatch-google-ai-ultra/210579",
+      "published_at": "2026-12-07T09:35:11.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-94bb26e69b53",
+      "id": "forum-agy-aa5ff427afca",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Request for Clarification: Using Google Antigravity Outputs for Specialized Local AI Training",
-      "summary": "Dear Google Antigravity Team, I am developing Knowledge Builder ( WonkBus.com ), a software platform designed to help users analyze, classify, and organize their own information and knowledge. Before proceeding with our…",
-      "url": "https://discuss.ai.google.dev/t/request-for-clarification-using-google-antigravity-outputs-for-specialized-local-ai-training/210246",
-      "published_at": "2026-12-06T23:25:49.000Z",
+      "title": "OAuth succeeds but loadCodeAssist returns ineligible with empty userTier — personal Gmail, US terms & US payments, US egress, please re-provision entitlement",
+      "summary": "## Summary Sign-in completes in the browser and the OAuth code is exchanged successfully (has_token=true), but loadCodeAssist immediately returns an empty userTier, projectID and location. The desktop app falls back to…",
+      "url": "https://discuss.ai.google.dev/t/oauth-succeeds-but-loadcodeassist-returns-ineligible-with-empty-usertier-personal-gmail-us-terms-us-payments-us-egress-please-re-provision-entitlement/210577",
+      "published_at": "2026-12-07T09:31:17.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-08c494c53e03",
+      "id": "gh-cli-f080be85b319",
+      "provider": "google",
+      "product": "gemini-cli",
+      "category": "release",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "gemini-cli Release v0.72.1",
+      "summary": "What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Full Changelog : v0.72.0...v0.72.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "published_at": "2026-12-07T09:17:40.000Z",
+      "source": "GitHub Releases (google-gemini/gemini-cli)"
+    },
+    {
+      "id": "forum-agy-b683603ffcc8",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Feature Request] Enable native Remote Control federation in Antigravity Desktop App and add instance deep links",
-      "summary": "(Split out from google-antigravity/antigravity-cli#2226 , which remains open for the CLI side.) Problem / Use Case We run headless agy remote-control instances inside remote cloud dev environments/containers (where dire…",
-      "url": "https://discuss.ai.google.dev/t/feature-request-enable-native-remote-control-federation-in-antigravity-desktop-app-and-add-instance-deep-links/210245",
-      "published_at": "2026-12-06T23:02:31.000Z",
+      "title": "Antigravity on Windows loops back to Verify after successful OAuth — failure_kind=ineligible",
+      "summary": "Google confirms that my age is verified. When I click Sign in again in Antigravity and choose the same personal Google account, the browser completes authentication, but the Windows app immediately returns to “Further a…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-on-windows-loops-back-to-verify-after-successful-oauth-failure-kind-ineligible/210572",
+      "published_at": "2026-12-07T09:16:09.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-48723af193b0",
+      "id": "forum-agy-de27b3282763",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug] Claude Opus 5.5 instantly drained 100% of 5h limit and 50% of Weekly limit after a few short turns",
-      "summary": "Hi Antigravity team, I’m on the Google AI Pro plan and just hit a severe quota drain bug with Claude Opus 5.5 (Medium) . Details Plan: Google AI Pro Model: Claude Opus 5.5 (Medium) Time: 2026-12-07, ~06:19 to 06:31 (UTC…",
-      "url": "https://discuss.ai.google.dev/t/bug-claude-opus-5-5-instantly-drained-100-of-5h-limit-and-50-of-weekly-limit-after-a-few-short-turns/210244",
-      "published_at": "2026-12-06T22:47:06.000Z",
+      "title": "Google AI Pro subscription not syncing in Antigravity (stuck on Starter Quota)",
+      "summary": "Hello Google Antigravity team, I recently purchased a paid Google AI Pro subscription on my Google account. The subscription is active in Google One and works properly in the Gemini web app (Pro badge and features are u…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-pro-subscription-not-syncing-in-antigravity-stuck-on-starter-quota/210567",
+      "published_at": "2026-12-07T09:12:08.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-c10ae31aacda",
+      "id": "forum-agy-167372f95615",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Unbalanced usage in Antigravity on Google AI Pro: Weekly quota draining faster than the 5-hour limit",
-      "summary": "I recently subscribed to Google AI Pro, and I am finding it hard to use Antigravity with these models due to an unbalanced consumption issue. Here is what is happening: Models & Settings: I am using Neon (set to Medium)…",
-      "url": "https://discuss.ai.google.dev/t/unbalanced-usage-in-antigravity-on-google-ai-pro-weekly-quota-draining-faster-than-the-5-hour-limit/210243",
-      "published_at": "2026-12-06T22:41:56.000Z",
+      "title": "Account Suspended & No Response to Appeal for Several Days",
+      "summary": "Hi everyone, My Antigravity account was recently suspended. I submitted an official appeal as soon as I noticed it, explaining my situation, and I’ve been waiting for a response for several days now. So far, I haven’t r…",
+      "url": "https://discuss.ai.google.dev/t/account-suspended-no-response-to-appeal-for-several-days/210565",
+      "published_at": "2026-12-07T09:10:18.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "gh-cli-7ec0d5bc78f6",
+      "provider": "google",
+      "product": "gemini-cli",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "gemini-cli Release v0.73.0-nightly.20261207.g8ba1fdb29",
+      "summary": "Full Changelog : v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
+      "published_at": "2026-12-07T01:17:52.000Z",
+      "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
       "id": "gh-cli-e1da026728b8",
@@ -303,19 +329,6 @@
       "source": "Vertex AI Release Notes"
     },
     {
-      "id": "gh-cli-fc0557ebcfd1",
-      "provider": "google",
-      "product": "gemini-cli",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "gemini-cli Release v0.73.0-nightly.20261203.gd2d10b90a",
-      "summary": "What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 New Contributors @sanvisasanapuri made their first contribution in #30415 Full Changelog : v0.73.0-nightly…",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a",
-      "published_at": "2026-12-03T01:23:03.000Z",
-      "source": "GitHub Releases (google-gemini/gemini-cli)"
-    },
-    {
       "id": "aistudio-cl-dd695faef4d3",
       "provider": "google",
       "product": "gemini-api",
@@ -342,19 +355,6 @@
       "source": "PyPI"
     },
     {
-      "id": "vertex-028331f01d5d",
-      "provider": "google",
-      "product": "vertex-ai",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "December 02, 2026",
-      "summary": "Agent Platform Workbench v2 Change 20261130.00_p0 Release Change Installed latest packages from upstream dependencies. Deprecated Removed the legacy Gemini CLI and its JupyterLab launcher extension. Security Addressed r…",
-      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_02_2026",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "source": "Vertex AI Release Notes"
-    },
-    {
       "id": "gem-ent-ce8b5f9529a7",
       "provider": "google",
       "product": "ecosystem",
@@ -368,17 +368,17 @@
       "source": "Gemini Enterprise Release Notes"
     },
     {
-      "id": "gh-cli-81ba89ccda60",
+      "id": "vertex-028331f01d5d",
       "provider": "google",
-      "product": "gemini-cli",
-      "category": "release",
-      "severity": "info",
+      "product": "vertex-ai",
+      "category": "model",
+      "severity": "normal",
       "trust_level": "official",
-      "title": "gemini-cli Release v0.73.0-preview.2",
-      "summary": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for…",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2",
-      "published_at": "2026-12-02T05:25:42.000Z",
-      "source": "GitHub Releases (google-gemini/gemini-cli)"
+      "title": "December 02, 2026",
+      "summary": "Agent Platform Workbench v2 Change 20261130.00_p0 Release Change Installed latest packages from upstream dependencies. Deprecated Removed the legacy Gemini CLI and its JupyterLab launcher extension. Security Addressed r…",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_02_2026",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "source": "Vertex AI Release Notes"
     },
     {
       "id": "aistudio-cl-2c04338761c3",
@@ -394,19 +394,6 @@
       "source": "Google AI Studio Changelog"
     },
     {
-      "id": "vertex-f7890a167317",
-      "provider": "google",
-      "product": "vertex-ai",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "December 01, 2026",
-      "summary": "Agent Platform Workbench v2 Change 20261201-2230-rc0 Release Change 20261201-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream dependencies. Cha…",
-      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_01_2026",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "source": "Vertex AI Release Notes"
-    },
-    {
       "id": "gem-ent-152e831e6052",
       "provider": "google",
       "product": "ecosystem",
@@ -418,6 +405,19 @@
       "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_01_2026",
       "published_at": "2026-12-01T08:00:00.000Z",
       "source": "Gemini Enterprise Release Notes"
+    },
+    {
+      "id": "vertex-f7890a167317",
+      "provider": "google",
+      "product": "vertex-ai",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "December 01, 2026",
+      "summary": "Agent Platform Workbench v2 Change 20261201-2230-rc0 Release Change 20261201-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream dependencies. Cha…",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_01_2026",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "source": "Vertex AI Release Notes"
     },
     {
       "id": "aistudio-cl-32db712e4803",
@@ -446,19 +446,6 @@
       "source": "Google AI Blog"
     },
     {
-      "id": "vertex-5c800449b595",
-      "provider": "google",
-      "product": "vertex-ai",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "November 30, 2026",
-      "summary": "Agent Platform Workbench v2 Change 20261130-2130-rc0 Release Change Installed latest packages from upstream dependencies. Change The Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction…",
-      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_30_2026",
-      "published_at": "2026-11-30T08:00:00.000Z",
-      "source": "Vertex AI Release Notes"
-    },
-    {
       "id": "gem-ent-3d5bca2db309",
       "provider": "google",
       "product": "ecosystem",
@@ -470,6 +457,19 @@
       "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#November_30_2026",
       "published_at": "2026-11-30T08:00:00.000Z",
       "source": "Gemini Enterprise Release Notes"
+    },
+    {
+      "id": "vertex-5c800449b595",
+      "provider": "google",
+      "product": "vertex-ai",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "November 30, 2026",
+      "summary": "Agent Platform Workbench v2 Change 20261130-2130-rc0 Release Change Installed latest packages from upstream dependencies. Change The Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction…",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_30_2026",
+      "published_at": "2026-11-30T08:00:00.000Z",
+      "source": "Vertex AI Release Notes"
     },
     {
       "id": "chronicle-agy-2026-11-25-v2-35-2-midturn-switch",
