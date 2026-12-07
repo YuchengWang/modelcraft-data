@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T09:40:25.129Z",
+  "generated_at": "2026-12-07T23:43:27.689Z",
   "total_count": 54,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-07T09:40:25.711Z",
+      "published_at": "2026-12-07T23:43:28.106Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
       "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
       "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-      "published_at": "2026-12-07T09:40:25.711Z",
+      "published_at": "2026-12-07T23:43:28.106Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
       "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
       "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-      "published_at": "2026-12-07T09:40:25.711Z",
+      "published_at": "2026-12-07T23:43:28.106Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
       "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Ident…",
       "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
-      "published_at": "2026-12-07T09:40:25.711Z",
+      "published_at": "2026-12-07T23:43:28.106Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-07T09:40:25.175Z",
+      "published_at": "2026-12-07T23:43:27.767Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-07T09:40:25.175Z",
+      "published_at": "2026-12-07T23:43:27.767Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-07T09:40:25.175Z",
+      "published_at": "2026-12-07T23:43:27.767Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.35.2 official release",
       "summary": "Official Antigravity changelog entry for v2.35.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.35.2",
-      "published_at": "2026-12-07T09:40:25.175Z",
+      "published_at": "2026-12-07T23:43:27.767Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,46 +117,85 @@
       "title": "@google/gemini-cli v0.72.1 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.72.1, preview=0.73.0-preview.2, nightly=0.73.0-nightly.20261207.g8ba1fdb29.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.72.1",
-      "published_at": "2026-12-07T09:40:25.168Z",
+      "published_at": "2026-12-07T23:43:27.753Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-bab10531c7ea",
+      "id": "forum-agy-f25fbc421f3e",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Ultra] Status portal shows \"Your Antigravity access is active\", but client still throws ToS disabled error",
-      "summary": "Hi Google Antigravity Team, I am a Google AI Ultra subscriber on Windows, and I am experiencing a backend entitlement desync where my account appears active on the web portal but remains blocked inside the Antigravity c…",
-      "url": "https://discuss.ai.google.dev/t/ultra-status-portal-shows-your-antigravity-access-is-active-but-client-still-throws-tos-disabled-error/210581",
-      "published_at": "2026-12-07T09:38:22.000Z",
+      "title": "Antigravity IDE tab/inline suggestion bug",
+      "summary": "How is it that this bug hasn’t already been officially fixed? The suggestion seems to be offset by about 5 characters, messing up everything in the code. Switching files from CRLF to LF is not a solution. I expect bette…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-ide-tab-inline-suggestion-bug/210784",
+      "published_at": "2026-12-07T23:42:12.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-55d8b32556c7",
+      "id": "forum-agy-08432bf82e93",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity ToS Appeal Pending >72h & Family Member Status Mismatch (Google AI Ultra)",
-      "summary": "Title: [Help Request] Antigravity ToS Appeal Pending >72h & Family Member Status Mismatch (Google AI Ultra) Hi Antigravity Team, I am a paid Google AI Ultra subscriber. My primary account was recently disabled for an al…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-tos-appeal-pending-72h-family-member-status-mismatch-google-ai-ultra/210579",
-      "published_at": "2026-12-07T09:35:11.000Z",
+      "title": "Google AI Pro] Antigravity account still disabled >72 hours after appeal (Case ID: 2-2202000041888)",
+      "summary": "Hi Antigravity Team / Moderators, My primary Google account (with an active Google AI Pro subscription started on Dec 4) was disabled from using Antigravity on Dec 4 with the following message: “This service has been di…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-pro-antigravity-account-still-disabled-72-hours-after-appeal-case-id-2-2202000041888/210782",
+      "published_at": "2026-12-07T23:29:16.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-aa5ff427afca",
+      "id": "forum-agy-7ae87e980c6b",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "OAuth succeeds but loadCodeAssist returns ineligible with empty userTier — personal Gmail, US terms & US payments, US egress, please re-provision entitlement",
-      "summary": "## Summary Sign-in completes in the browser and the OAuth code is exchanged successfully (has_token=true), but loadCodeAssist immediately returns an empty userTier, projectID and location. The desktop app falls back to…",
-      "url": "https://discuss.ai.google.dev/t/oauth-succeeds-but-loadcodeassist-returns-ineligible-with-empty-usertier-personal-gmail-us-terms-us-payments-us-egress-please-re-provision-entitlement/210577",
-      "published_at": "2026-12-07T09:31:17.000Z",
+      "title": "[Bug / Entitlement Sync] Active Google AI Pro plan on Linux Mint missing all Gemini models (\"No Model Selected\")",
+      "summary": "Continuing the discussion from [Bug] Google AI Pro (Student) plan not recognized after reinstall — all Gemini models missing (“No Model Selected”) : Issue Summary My Google AI Pro subscription is active and properly rec…",
+      "url": "https://discuss.ai.google.dev/t/bug-entitlement-sync-active-google-ai-pro-plan-on-linux-mint-missing-all-gemini-models-no-model-selected/210780",
+      "published_at": "2026-12-07T23:18:41.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-5935e7e34c4c",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Sudden 3x–4x faster weekly quota consumption on Google AI Pro in Antigravity",
+      "summary": "I’m on a Google AI Pro subscription and already confirmed with Google One support that my Pro entitlement is active and properly synced to my account. Starting this week, my weekly quota in Google Antigravity began drai…",
+      "url": "https://discuss.ai.google.dev/t/sudden-3x-4x-faster-weekly-quota-consumption-on-google-ai-pro-in-antigravity/210779",
+      "published_at": "2026-12-07T23:15:57.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-938e35220a7e",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Account Restriction Review Request – OAuth Token Issue Resolved",
+      "summary": "Razka_Afauri Hello Google Antigravity Team and Moderators, I am reaching out to respectfully ask for a manual review of the restriction/suspension applied to my Google Antigravity access on my Google account (afauri… @g…",
+      "url": "https://discuss.ai.google.dev/t/account-restriction-review-request-oauth-token-issue-resolved/210774",
+      "published_at": "2026-12-07T23:12:55.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-573852a517fc",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Formal Complaint: Severe and Abrupt Quota Reduction in Google Antigravity for Gemini Pro Subscribers",
+      "summary": "Plan: Gemini AI Pro Issue: Disproportionate 5-hour and weekly quota consumption after the December 1st updates Context and Before-vs.-After Impact As a paying Gemini Pro subscriber who uses Google Antigravity regularly…",
+      "url": "https://discuss.ai.google.dev/t/formal-complaint-severe-and-abrupt-quota-reduction-in-google-antigravity-for-gemini-pro-subscribers/210771",
+      "published_at": "2026-12-07T22:40:02.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
@@ -173,43 +212,30 @@
       "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
-      "id": "forum-agy-b683603ffcc8",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
+      "id": "gem-ent-e0d26dfd295d",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
       "severity": "info",
-      "trust_level": "community",
-      "title": "Antigravity on Windows loops back to Verify after successful OAuth — failure_kind=ineligible",
-      "summary": "Google confirms that my age is verified. When I click Sign in again in Antigravity and choose the same personal Google account, the browser completes authentication, but the Windows app immediately returns to “Further a…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-on-windows-loops-back-to-verify-after-successful-oauth-failure-kind-ineligible/210572",
-      "published_at": "2026-12-07T09:16:09.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
+      "trust_level": "official",
+      "title": "December 07, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Monitor AI developer tools with the Developer tools metrics dashboard The Developer tools metrics dashboard in Gemini Enterprise is generally available (GA) with a three-tab layout to monit…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_07_2026",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
-      "id": "forum-agy-de27b3282763",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Google AI Pro subscription not syncing in Antigravity (stuck on Starter Quota)",
-      "summary": "Hello Google Antigravity team, I recently purchased a paid Google AI Pro subscription on my Google account. The subscription is active in Google One and works properly in the Gemini web app (Pro badge and features are u…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-pro-subscription-not-syncing-in-antigravity-stuck-on-starter-quota/210567",
-      "published_at": "2026-12-07T09:12:08.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-167372f95615",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Account Suspended & No Response to Appeal for Several Days",
-      "summary": "Hi everyone, My Antigravity account was recently suspended. I submitted an official appeal as soon as I noticed it, explaining my situation, and I’ve been waiting for a response for several days now. So far, I haven’t r…",
-      "url": "https://discuss.ai.google.dev/t/account-suspended-no-response-to-appeal-for-several-days/210565",
-      "published_at": "2026-12-07T09:10:18.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
+      "id": "vertex-eed0092b7880",
+      "provider": "google",
+      "product": "vertex-ai",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "December 07, 2026",
+      "summary": "Colab Enterprise Security A Path Traversal vulnerability in Git branch handling was discovered and fixed in BigQuery Studio, Colab Enterprise, and Dataform. For more information, see the GCP-2026-092 security bulletin.",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_07_2026",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "source": "Vertex AI Release Notes"
     },
     {
       "id": "gh-cli-7ec0d5bc78f6",
@@ -446,19 +472,6 @@
       "source": "Google AI Blog"
     },
     {
-      "id": "gem-ent-3d5bca2db309",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "November 30, 2026",
-      "summary": "v1 Feature GA : The Mermaid Chart data store is generally available (GA) in Gemini Enterprise. The connector uses Google-managed OAuth, so each user authorizes it with their Mermaid Chart account before running queries.…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#November_30_2026",
-      "published_at": "2026-11-30T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
-    },
-    {
       "id": "vertex-5c800449b595",
       "provider": "google",
       "product": "vertex-ai",
@@ -613,19 +626,6 @@
       "url": "https://pypi.org/project/google-genai/3.4.0/",
       "published_at": "2026-11-16T21:45:11.000Z",
       "source": "PyPI"
-    },
-    {
-      "id": "vertex-0a77c0aa50d6",
-      "provider": "google",
-      "product": "vertex-ai",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "November 16, 2026",
-      "summary": "Agent Platform Workbench v2 Change 20261115.00_p0 Release Change Installed latest packages from upstream dependencies. Change JupyterLab extension settings are now prepared when the image is built, so Workbench instance…",
-      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_16_2026",
-      "published_at": "2026-11-16T08:00:00.000Z",
-      "source": "Vertex AI Release Notes"
     },
     {
       "id": "gws-inc-4f2a9955a115",
