@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-09T07:02:11.888Z",
-  "total_count": 53,
+  "generated_at": "2026-12-09T22:42:22.817Z",
+  "total_count": 52,
   "items": [
     {
       "id": "devblog-16eff82eabb1",
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-09T07:02:12.415Z",
+      "published_at": "2026-12-09T22:42:23.404Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,20 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-09T07:02:12.415Z",
-      "source": "Google Developers Blog"
-    },
-    {
-      "id": "devblog-2345a45ff2cc",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
-      "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…",
-      "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-      "published_at": "2026-12-09T07:02:12.415Z",
+      "published_at": "2026-12-09T22:42:23.404Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +39,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-09T07:02:11.965Z",
+      "published_at": "2026-12-09T22:42:22.880Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -65,7 +52,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-09T07:02:11.965Z",
+      "published_at": "2026-12-09T22:42:22.880Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +65,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-09T07:02:11.965Z",
+      "published_at": "2026-12-09T22:42:22.880Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +78,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-09T07:02:11.965Z",
+      "published_at": "2026-12-09T22:42:22.880Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,86 +91,112 @@
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.73.0-nightly.20261209.g47337ee16.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-09T07:02:11.953Z",
+      "published_at": "2026-12-09T22:42:22.871Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-92962b9f0766",
+      "id": "aiblog-24af17d4f6e9",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "blog",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published_at": "2026-12-09T22:30:00.000Z",
+      "source": "Google AI Blog"
+    },
+    {
+      "id": "forum-agy-d402eacb3091",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug / Backend Desync] Google AI Pro Antigravity Access Still Disabled After 2+ Weeks Appeal (Case ID: 7-9964000041644)",
-      "summary": "Hi Google Antigravity Team, I am a paid Google AI Pro subscriber whose access to Google Antigravity remains blocked more than two weeks after submitting an appeal, likely due to a backend entitlement desync. I am postin…",
-      "url": "https://discuss.ai.google.dev/t/bug-backend-desync-google-ai-pro-antigravity-access-still-disabled-after-2-weeks-appeal-case-id-7-9964000041644/211382",
-      "published_at": "2026-12-09T07:00:40.000Z",
+      "title": "Antigravity 2.39.0 Windows — OAuth succeeds, loadCodeAssist returns ineligible after revoke+retry, please re-provision",
+      "summary": "Hello Antigravity team, Sign-in cannot complete on Windows, Antigravity 2.39.0 (latest; updater: “Up to date (2.39.0)”). Personal Google Account, previously working. Two reproduced attempts (2026-12-10, UTC+7), language…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-2-39-0-windows-oauth-succeeds-loadcodeassist-returns-ineligible-after-revoke-retry-please-re-provision/211702",
+      "published_at": "2026-12-09T22:24:28.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-c22bb7785b26",
+      "id": "forum-agy-f283a9003b05",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "All Gemini models & Gemini quota bar missing after quota reset (Google AI Pro, Linux)",
-      "summary": "Title: All Gemini models & Gemini quota bar missing after quota reset (Google AI Pro, Linux) Body: After my most recent quota reset, all Gemini models and the entire Gemini quota section disappeared from Settings > Mode…",
-      "url": "https://discuss.ai.google.dev/t/all-gemini-models-gemini-quota-bar-missing-after-quota-reset-google-ai-pro-linux/211381",
-      "published_at": "2026-12-09T06:57:56.000Z",
+      "title": "Desktop 2.39.0 (Windows): OAuth succeeds but sign-in always returns \"Further action is required\" (ineligible)",
+      "summary": "Hi team, I can’t sign in to the Antigravity desktop app on Windows. OAuth completes, but the app always returns to the “Further action is required to use Antigravity” screen. Environment: App: Antigravity 2.39.0, Window…",
+      "url": "https://discuss.ai.google.dev/t/desktop-2-39-0-windows-oauth-succeeds-but-sign-in-always-returns-further-action-is-required-ineligible/211698",
+      "published_at": "2026-12-09T22:17:27.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-cb2ee997bd3e",
+      "id": "forum-agy-fad0ff101a7b",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Paid Google AI Ultra Subscriber] Antigravity ToS Appeal Pending >72 Hours – Requesting Manual Review",
-      "summary": "Hello Antigravity Team, I am an active Google AI Ultra subscriber. My Antigravity access was temporarily suspended for a Terms of Service violation, and I submitted an appeal through the official portal over 72 hours ag…",
-      "url": "https://discuss.ai.google.dev/t/paid-google-ai-ultra-subscriber-antigravity-tos-appeal-pending-72-hours-requesting-manual-review/211373",
-      "published_at": "2026-12-09T06:39:24.000Z",
+      "title": "Summary Antigravity's internal browser agent (agentBrowser) fails to render or inspect any web pages when running inside the /Applications/Gemini.app embedded panel (surface=\"hub\"…",
+      "summary": "Summary Antigravity’s internal browser agent ( agentBrowser ) fails to render or inspect any web pages when running inside the /Applications/Gemini.app embedded panel ( surface=\"hub\" ), throwing ISOLATED_WORLD_UNAVAILAB…",
+      "url": "https://discuss.ai.google.dev/t/summary-antigravitys-internal-browser-agent-agentbrowser-fails-to-render-or-inspect-any-web-pages-when-running-inside-the-applications-gemini-app-embedded-panel-surface-hub-throwing-isolated-world-unavailable-on-every-navigation-attempt-enviro/211690",
+      "published_at": "2026-12-09T21:50:47.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-ab1a8ff0ba84",
+      "id": "forum-agy-5cd2f031c267",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Paid Google AI Pro Subscriber] Antigravity ToS Appeal Pending >72 Hours – Requesting Manual Review",
-      "summary": "Hi Google Antigravity Team and Moderators, I am writing to follow up on my Antigravity account restriction appeal, as it has been over 72 hours since I submitted the official appeal form and my access remains disabled.…",
-      "url": "https://discuss.ai.google.dev/t/paid-google-ai-pro-subscriber-antigravity-tos-appeal-pending-72-hours-requesting-manual-review/211372",
-      "published_at": "2026-12-09T06:35:54.000Z",
+      "title": "[Bug Report] Account status desync: Portal says \"Your access to Antigravity is active\", but client and web still show suspension",
+      "summary": "Hello Google Antigravity Team, I am reporting a backend status synchronization bug on my account. The Issue: When I open the Antigravity portal, it explicitly states: “Your access to Antigravity is active on this accoun…",
+      "url": "https://discuss.ai.google.dev/t/bug-report-account-status-desync-portal-says-your-access-to-antigravity-is-active-but-client-and-web-still-show-suspension/211688",
+      "published_at": "2026-12-09T21:23:42.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-0d3b119e1905",
+      "id": "forum-agy-ee3b592926a5",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Entitlement Desync: Google AI Pro (5 TB) stuck on Antigravity Starter Quota",
-      "summary": "Hi team, I have an active, paid Google AI Pro (5 TB) subscription on my personal Google account (not a free trial, not a family-shared plan, and 18+ age verification is confirmed). However, Antigravity CLI (version 1.5.…",
-      "url": "https://discuss.ai.google.dev/t/entitlement-desync-google-ai-pro-5-tb-stuck-on-antigravity-starter-quota/211371",
-      "published_at": "2026-12-09T06:35:44.000Z",
+      "title": "Stuck in \"Further action is required / Complete verification\" loop",
+      "summary": "Hello Antigravity Team, I am currently locked out of my Google Antigravity IDE due to the known verification loop. Every time I log in, I get the message “Further action is required to use Antigravity” followed by “Comp…",
+      "url": "https://discuss.ai.google.dev/t/stuck-in-further-action-is-required-complete-verification-loop/211680",
+      "published_at": "2026-12-09T20:52:02.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-f2b71e8bcc28",
+      "id": "forum-agy-09c5a3d5dc52",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Built-in plugins do not follow system proxy / proxy environment variables",
-      "summary": "Environment: OS: Windows App version: Antigravity 2.39.0 Issue: Antigravity itself works properly with the Windows system proxy and proxy environment variables. However, built-in plugins (e.g., gdrive ) still appear to…",
-      "url": "https://discuss.ai.google.dev/t/built-in-plugins-do-not-follow-system-proxy-proxy-environment-variables/211370",
-      "published_at": "2026-12-09T06:33:17.000Z",
+      "title": "[Bug] Google AI Pro (v2.39.0): Claude Opus 5.5 (Medium) drained 100% of 5-hour quota in ~15 seconds & locked baseline quota until Dec 16",
+      "summary": "Summary: While running a short CLI build and smoke-test step in Antigravity, my 5-hour Claude/GPT quota dropped from 100% to 0% in roughly 15 seconds on Claude Opus 5.5 (Medium) , throwing Error Third-party quota reache…",
+      "url": "https://discuss.ai.google.dev/t/bug-google-ai-pro-v2-39-0-claude-opus-5-5-medium-drained-100-of-5-hour-quota-in-15-seconds-locked-baseline-quota-until-dec-16/211679",
+      "published_at": "2026-12-09T20:37:28.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "gem-ent-a188d1bb0102",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "December 09, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Add skills to a Gemini Agent step in Workflow Builder You can add existing skills or create new skills for a Gemini Agent step in Workflow Builder from the configuration pane, or ask the as…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_09_2026",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "gh-cli-7a72aef598f5",
@@ -329,16 +342,16 @@
       "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
-      "id": "gem-ent-4bd0740b2f50",
+      "id": "gem-ent-32993381311c",
       "provider": "google",
       "product": "ecosystem",
       "category": "release",
       "severity": "info",
       "trust_level": "official",
-      "title": "December 04, 2026",
-      "summary": "v1 Feature Gemini Enterprise: Generally available third-party data stores The following third-party data stores are generally available (GA) in Gemini Enterprise: Bitly CourtListener Notion For more information, see Con…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_04_2026",
-      "published_at": "2026-12-04T08:00:00.000Z",
+      "title": "December 05, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Oracle NetSuite data store The Oracle NetSuite data store is generally available (GA) in Gemini Enterprise. You can connect Oracle NetSuite to search and read your NetSuite records, reports…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_05_2026",
+      "published_at": "2026-12-05T08:00:00.000Z",
       "source": "Gemini Enterprise Release Notes"
     },
     {
@@ -418,19 +431,6 @@
       "url": "https://pypi.org/project/google-genai/3.7.0/",
       "published_at": "2026-12-02T23:53:27.000Z",
       "source": "PyPI"
-    },
-    {
-      "id": "gem-ent-ce8b5f9529a7",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "December 02, 2026",
-      "summary": "v1 Feature Gemini Enterprise: Mailchimp data store The Mailchimp data store is generally available (GA) in Gemini Enterprise. You can connect Mailchimp to search and read your Mailchimp campaigns, lists, and list member…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "vertex-028331f01d5d",
@@ -522,19 +522,6 @@
       "url": "https://x.com/_mohansolo/status/2125641696377712968",
       "published_at": "2026-11-25T00:00:00.000Z",
       "source": "ModelCraft Curated Chronicle"
-    },
-    {
-      "id": "aiblog-0d108e7b71c4",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "published_at": "2026-11-24T16:00:00.000Z",
-      "source": "Google AI Blog"
     },
     {
       "id": "chronicle-agy-2026-11-24-v2-35-1-resume-diagnostics",
