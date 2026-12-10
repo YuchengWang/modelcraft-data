@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T22:54:33.866Z",
+  "generated_at": "2026-12-10T22:55:33.316Z",
   "total_count": 52,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-10T22:54:34.693Z",
+      "published_at": "2026-12-10T22:55:33.962Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-10T22:54:34.693Z",
+      "published_at": "2026-12-10T22:55:33.962Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.345",
       "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Clic…",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-10T22:54:34.150Z",
+      "published_at": "2026-12-10T22:55:33.426Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -52,7 +52,7 @@
       "title": "OpenAI Codex Releases: rust-v0.179.0-alpha.1",
       "summary": "Release 0.179.0-alpha.1",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-10T22:54:34.149Z",
+      "published_at": "2026-12-10T22:55:33.426Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-10T22:54:34.148Z",
+      "published_at": "2026-12-10T22:55:33.424Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-10T22:54:34.148Z",
+      "published_at": "2026-12-10T22:55:33.424Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-10T22:54:34.148Z",
+      "published_at": "2026-12-10T22:55:33.424Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-10T22:54:34.148Z",
+      "published_at": "2026-12-10T22:55:33.424Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +117,7 @@
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-10T22:54:34.138Z",
+      "published_at": "2026-12-10T22:55:33.412Z",
       "source": "npm Registry"
     },
     {
