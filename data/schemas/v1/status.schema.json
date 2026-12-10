@@ -19,8 +19,8 @@
         "type": "object",
         "required": ["id", "provider", "name", "status", "summary", "source_url", "trust_level", "updated_at"],
         "properties": {
-          "id": { "type": "string", "enum": ["gemini-web", "gemini-cli", "agy", "gemini-api"] },
-          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "id": { "type": "string", "enum": ["gemini-web", "gemini-cli", "agy", "gemini-api", "anthropic-api", "openai-api"] },
+          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic", "openai"] },
           "name": { "type": "string" },
           "status": { "type": "string", "enum": ["operational", "degraded", "outage", "unknown"] },
           "summary": { "type": "string" },
@@ -37,7 +37,7 @@
         "required": ["id", "provider", "title", "severity", "status", "started_at", "updated_at", "source_url", "trust_level"],
         "properties": {
           "id": { "type": "string" },
-          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic", "openai"] },
           "title": { "type": "string" },
           "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
           "status": { "type": "string" },

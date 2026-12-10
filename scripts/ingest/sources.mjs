@@ -46,6 +46,7 @@ export async function collectOfficialSources(cache, options = {}) {
       anthropicApiModels: [],
       openaiApiModels: [],
       litellmPrices: {},
+      providerStatuses: { anthropic: null, openai: null },
       apiCatalogHealth: {
         google: { ok: false, status: 0, totalCount: 0, chatCount: 0 },
         anthropic: { ok: false, status: 0, count: 0 },
@@ -470,6 +471,98 @@ export async function collectOfficialSources(cache, options = {}) {
       } catch {
         // Ignore parse error
       }
+    // 18. Anthropic & OpenAI public Statuspage v2 summaries
+    ...(() => {
+      const mapIndicator = (ind) => {
+        const v = String(ind || "").toLowerCase();
+        if (v === "none") return "operational";
+        if (v === "minor") return "degraded";
+        if (v === "major" || v === "critical") return "outage";
+        return "unknown";
+      };
+      const mapSeverity = (impact) => {
+        const v = String(impact || "").toLowerCase();
+        if (v === "critical") return "critical";
+        if (v === "major") return "high";
+        if (v === "minor") return "medium";
+        return "low";
+      };
+      const specs = [
+        {
+          checkId: "anthropic-status",
+          provider: "anthropic",
+          product: "anthropic-api",
+          url: "https://status.claude.com/api/v2/summary.json",
+          pageUrl: "https://status.claude.com/",
+          sourceName: "Anthropic Status"
+        },
+        {
+          checkId: "openai-status",
+          provider: "openai",
+          product: "openai-api",
+          url: "https://status.openai.com/api/v2/summary.json",
+          pageUrl: "https://status.openai.com/",
+          sourceName: "OpenAI Status"
+        }
+      ];
+      return specs.map((spec) =>
+        (async () => {
+          const res = await fetchWithCache(spec.url, cache, { accept: "application/json" });
+          recordCheck(spec.checkId, spec.url, res);
+          if (!res.ok || !res.body) return;
+          try {
+            const data = JSON.parse(res.body);
+            const surfaceStatus = mapIndicator(data?.status?.indicator);
+            const desc = stripHtml(data?.status?.description || "All Systems Operational", 160);
+            const updatedAt = data?.page?.updated_at || res.checkedAt;
+            providerStatuses[spec.provider] = {
+              status: surfaceStatus,
+              description: desc,
+              source_url: spec.pageUrl,
+              updated_at: updatedAt
+            };
+            const incidents = Array.isArray(data?.incidents) ? data.incidents : [];
+            for (const inc of incidents.slice(0, 6)) {
+              const incStatus = String(inc?.status || "investigating").toLowerCase();
+              const isOpen = incStatus !== "resolved" && incStatus !== "postmortem";
+              const incUrl = inc?.shortlink || spec.pageUrl;
+              const sev = mapSeverity(inc?.impact);
+              const title = stripHtml(inc?.name || `${spec.sourceName} Incident`, 160);
+              const latestUpdate = Array.isArray(inc?.incident_updates) && inc.incident_updates[0]
+                ? stripHtml(inc.incident_updates[0].body || title, 220)
+                : title;
+              if (isOpen) {
+                activeIncidents.push({
+                  id: String(inc?.id ?? stableId(spec.provider, incUrl)),
+                  provider: spec.provider,
+                  title,
+                  severity: sev,
+                  status: incStatus,
+                  started_at: inc?.started_at || inc?.created_at || res.checkedAt,
+                  updated_at: inc?.updated_at || res.checkedAt,
+                  source_url: incUrl,
+                  trust_level: "official"
+                });
+              }
+              updateItems.push({
+                id: stableId(`${spec.provider}-inc`, inc?.id ?? incUrl),
+                provider: spec.provider,
+                product: spec.product,
+                category: "incident",
+                severity: sev === "low" ? "info" : sev === "medium" ? "normal" : sev,
+                trust_level: "official",
+                title,
+                summary: latestUpdate,
+                url: incUrl,
+                published_at: inc?.updated_at || inc?.created_at || res.checkedAt,
+                source: spec.sourceName
+              });
+            }
+          } catch {
+            // Ignore malformed Statuspage JSON
+          }
+        })()
+      );
     })()
   );
 
@@ -478,6 +571,7 @@ export async function collectOfficialSources(cache, options = {}) {
   const anthropicApiModels = [];
   const openaiApiModels = [];
   const litellmPrices = {};
+  const providerStatuses = { anthropic: null, openai: null };
   const apiCatalogHealth = {
     google: { ok: false, status: 0, totalCount: 0, chatCount: 0 },
     anthropic: { ok: false, status: 0, count: 0 },
@@ -671,6 +765,7 @@ export async function collectOfficialSources(cache, options = {}) {
     anthropicApiModels,
     openaiApiModels,
     litellmPrices,
+    providerStatuses,
     apiCatalogHealth
   };
 }

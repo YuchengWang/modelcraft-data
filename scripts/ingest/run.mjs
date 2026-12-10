@@ -30,18 +30,22 @@ async function writeJson(filePath, data) {
   await writeFile(filePath, JSON.stringify(data, null, 2) + "\n", "utf8");
 }
 
-function buildStatusPayload({ now, activeIncidents, latestVersions, sourcesChecked }) {
-  const hasCritical = activeIncidents.some((i) => i.severity === "critical");
-  const hasAnyIncident = activeIncidents.length > 0;
-  const overallStatus = hasCritical ? "outage" : hasAnyIncident ? "degraded" : "operational";
+function buildStatusPayload({ now, activeIncidents, latestVersions, sourcesChecked, providerStatuses = {} }) {
+  const googleIncidents = activeIncidents.filter((i) => i.provider === "google" || i.provider === "antigravity");
+  const hasGoogleCritical = googleIncidents.some((i) => i.severity === "critical");
+  const hasGoogleIncident = googleIncidents.length > 0;
+  const googleStatus = hasGoogleCritical ? "outage" : hasGoogleIncident ? "degraded" : "operational";
+
+  const anthropicSnap = providerStatuses?.anthropic;
+  const openaiSnap = providerStatuses?.openai;
 
   const surfaces = [
     {
       id: "gemini-web",
       provider: "google",
       name: "Gemini Web",
-      status: hasCritical ? "degraded" : "operational",
-      summary: hasCritical
+      status: hasGoogleCritical ? "degraded" : "operational",
+      summary: hasGoogleCritical
         ? "Upstream Google AI incident detected; check Cloud Status."
         : "No active official outages reported.",
       source_url: "https://www.google.com/appsstatus/dashboard/",
@@ -52,7 +56,7 @@ function buildStatusPayload({ now, activeIncidents, latestVersions, sourcesCheck
       id: "gemini-cli",
       provider: "google",
       name: "Gemini CLI",
-      status: hasCritical ? "degraded" : "operational",
+      status: hasGoogleCritical ? "degraded" : "operational",
       summary: latestVersions.gemini_cli.latest
         ? `Operational · npm latest v${latestVersions.gemini_cli.latest}`
         : "Operational · monitoring npm @google/gemini-cli dist-tags.",
@@ -64,7 +68,7 @@ function buildStatusPayload({ now, activeIncidents, latestVersions, sourcesCheck
       id: "agy",
       provider: "antigravity",
       name: "Antigravity (AGY)",
-      status: hasCritical ? "degraded" : "operational",
+      status: hasGoogleCritical ? "degraded" : "operational",
       summary: latestVersions.agy_cli_script.version_hint
         ? `Operational · CLI script v${latestVersions.agy_cli_script.version_hint}`
         : "Operational · monitoring official AGY docs, CLI script, and forum.",
@@ -76,15 +80,43 @@ function buildStatusPayload({ now, activeIncidents, latestVersions, sourcesCheck
       id: "gemini-api",
       provider: "google",
       name: "Gemini API / AI Studio",
-      status: overallStatus,
-      summary: hasAnyIncident
-        ? `${activeIncidents.length} active Google Cloud AI incident(s) detected.`
+      status: googleStatus,
+      summary: hasGoogleIncident
+        ? `${googleIncidents.length} active Google Cloud AI incident(s) detected.`
         : "Operational · no active Google Cloud AI incidents.",
       source_url: "https://status.cloud.google.com/",
       trust_level: "official",
       updated_at: now
+    },
+    {
+      id: "anthropic-api",
+      provider: "anthropic",
+      name: "Anthropic / Claude API",
+      status: anthropicSnap?.status ?? "unknown",
+      summary: anthropicSnap?.description ?? "Status unavailable (Anthropic Statuspage fetch failed).",
+      source_url: anthropicSnap?.source_url ?? "https://status.claude.com/",
+      trust_level: "official",
+      updated_at: anthropicSnap?.updated_at ?? now
+    },
+    {
+      id: "openai-api",
+      provider: "openai",
+      name: "OpenAI / Codex API",
+      status: openaiSnap?.status ?? "unknown",
+      summary: openaiSnap?.description ?? "Status unavailable (OpenAI Statuspage fetch failed).",
+      source_url: openaiSnap?.source_url ?? "https://status.openai.com/",
+      trust_level: "official",
+      updated_at: openaiSnap?.updated_at ?? now
     }
   ];
+
+  const hasCritical =
+    activeIncidents.some((i) => i.severity === "critical") ||
+    surfaces.some((s) => s.status === "outage");
+  const hasDegraded =
+    activeIncidents.length > 0 ||
+    surfaces.some((s) => s.status === "degraded");
+  const overallStatus = hasCritical ? "outage" : hasDegraded ? "degraded" : "operational";
 
   return {
     schema_version: "1.0.0",
@@ -155,6 +187,7 @@ async function main() {
     anthropicApiModels,
     openaiApiModels,
     litellmPrices,
+    providerStatuses,
     apiCatalogHealth
   } = await collectOfficialSources(httpCache, { offline });
 
@@ -250,7 +283,7 @@ async function main() {
   const diagnosisOut = { ...curatedDiagnosis, generated_at: now };
   const quotasOut = { ...curatedQuotas, generated_at: now };
   const channelsOut = { ...curatedChannels, generated_at: now };
-  const statusOut = buildStatusPayload({ now, activeIncidents, latestVersions, sourcesChecked });
+  const statusOut = buildStatusPayload({ now, activeIncidents, latestVersions, sourcesChecked, providerStatuses });
   const updatesOut = {
     schema_version: "1.0.0",
     generated_at: now,

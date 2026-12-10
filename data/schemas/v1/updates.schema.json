@@ -28,10 +28,10 @@
         ],
         "properties": {
           "id": { "type": "string" },
-          "provider": { "type": "string", "enum": ["google", "antigravity"] },
+          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic", "openai"] },
           "product": {
             "type": "string",
-            "enum": ["agy", "gemini-cli", "gemini-api", "gemini-web", "vertex-ai", "sdk", "ecosystem"]
+            "enum": ["agy", "gemini-cli", "gemini-api", "gemini-web", "vertex-ai", "sdk", "ecosystem", "claude-code", "anthropic-api", "codex-cli", "openai-api"]
           },
           "category": {
             "type": "string",
