@@ -714,7 +714,7 @@ export async function collectOfficialSources(cache, options = {}) {
     litellm: { ok: false, status: 0, count: 0 }
   };
   const AUXILIARY_MODEL_RE = /(?:embedding|aqa|imagen|veo|chirp|tts|robotics|lyria|bisociative)/i;
-  const OPENAI_CODING_MODEL_RE = /^(?:gpt-4\.1|gpt-4o|gpt-5|o1|o3|o4|codex)/i;
+  const OPENAI_CODING_MODEL_RE = /^(?:gpt-4\.1|gpt-4o|gpt-5|gpt-6|o1|o3|o4|codex)/i;
   const OPENAI_EXCLUDE_RE = /(?:audio|realtime|transcribe|tts|search|image|dall-e|whisper|embedding|moderation|sora)/i;
 
   if (process.env.GEMINI_API_KEY) {
