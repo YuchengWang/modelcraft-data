@@ -185,6 +185,7 @@ async function main() {
     activeIncidents,
     latestVersions,
     subscriptionSignals,
+    agyDocsMatrix,
     apiModelsDiff,
     anthropicApiModels,
     openaiApiModels,
@@ -239,6 +240,7 @@ async function main() {
       anthropicApiModels,
       openaiApiModels,
       litellmPrices,
+      agyDocsMatrix,
       apiCatalogHealth,
       now
     });

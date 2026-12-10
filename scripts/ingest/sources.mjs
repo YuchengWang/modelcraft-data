@@ -52,6 +52,7 @@ export async function collectOfficialSources(cache, options = {}) {
     codexLatest: null,
     claudeCodeLatest: null
   };
+  const agyDocsMatrix = [];
 
   if (offline) {
     return {
@@ -60,6 +61,7 @@ export async function collectOfficialSources(cache, options = {}) {
       activeIncidents,
       latestVersions,
       subscriptionSignals,
+      agyDocsMatrix,
       apiModelsDiff: [],
       anthropicApiModels: [],
       openaiApiModels: [],
@@ -551,28 +553,54 @@ export async function collectOfficialSources(cache, options = {}) {
       );
     })(),
 
-    // 20. Public subscription model docs change-detection hashes (Antigravity & Claude Code)
+    // 20. Public subscription model docs (Antigravity Markdown table & Claude Code model config)
     ...(() => {
       const docSpecs = [
         {
           checkId: "agy-models-docs",
           signalKey: "agyDocsHash",
-          url: "https://antigravity.google/docs/models"
+          url: "https://antigravity.google/docs/models.md",
+          isAgyMatrix: true
         },
         {
           checkId: "claude-code-model-docs",
           signalKey: "claudeDocsHash",
-          url: "https://code.claude.com/docs/en/model-config"
+          url: "https://code.claude.com/docs/en/model-config.md",
+          isAgyMatrix: false
         }
       ];
       return docSpecs.map((spec) =>
         (async () => {
-          const res = await fetchWithCache(spec.url, cache, { accept: "text/html" });
+          const res = await fetchWithCache(spec.url, cache, { accept: "text/markdown, text/plain, text/html" });
           recordCheck(spec.checkId, spec.url, res);
           if (!res.ok || !res.body) return;
           const normalizedText = stripHtml(res.body, 50000).replace(/\s+/g, " ").trim();
           if (normalizedText) {
             subscriptionSignals[spec.signalKey] = createHash("sha256").update(normalizedText).digest("hex").slice(0, 16);
+          }
+          if (spec.isAgyMatrix) {
+            for (const line of res.body.split("\n")) {
+              if (!line.startsWith("|")) continue;
+              const cols = line.split("|").map((c) => c.trim()).filter((_, i, a) => i > 0 && i < a.length - 1);
+              if (cols.length < 5) continue;
+              if (/^Model$/i.test(cols[0]) || /^-+$/.test(cols[0])) continue;
+              const rawName = cols[0]
+                .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+                .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+                .replace(/\\?\*/g, "")
+                .replace(/\([^)]*\)/g, "")
+                .trim();
+              if (!rawName || /^Orchestrator$/i.test(rawName)) continue;
+              const slug = rawName.toLowerCase().replace(/[^a-z0-9.]+/g, "-").replace(/^-+|-+$/g, "");
+              agyDocsMatrix.push({
+                id: slug,
+                name: rawName,
+                free: cols[1].includes("✅"),
+                pro: cols[2].includes("✅"),
+                ultra: cols[3].includes("✅"),
+                enterprise: cols[4].includes("✅")
+              });
+            }
           }
         })()
       );
@@ -869,6 +897,7 @@ export async function collectOfficialSources(cache, options = {}) {
     activeIncidents,
     latestVersions,
     subscriptionSignals,
+    agyDocsMatrix,
     apiModelsDiff,
     anthropicApiModels,
     openaiApiModels,

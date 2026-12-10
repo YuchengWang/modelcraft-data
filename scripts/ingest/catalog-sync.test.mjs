@@ -381,3 +381,39 @@ test("parses `agy models` output and reconciles AGY subscription availability", 
   assert.equal(res.curatedModels.models.find((m) => m.id === "gemini-4-carbon").availability.products.includes("agy"), false);
   assert.deepEqual(validateAgainstSchema(res.curatedModels, schema), []);
 });
+
+test("syncs Antigravity consumer plan availability from official docs matrix", async () => {
+  const { curated, schema } = await loadFixtures();
+  const matrix = [
+    { id: "gemini-4-neon", name: "Gemini 4 Neon", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-4-carbon", name: "Gemini 4 Carbon", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", free: true, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-3.6-flash", name: "Gemini 3.6 Flash", free: false, pro: false, ultra: false, enterprise: true },
+    { id: "claude-sonnet-5-5", name: "Claude Sonnet 5.5", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "claude-opus-5-5", name: "Claude Opus 5.5", free: false, pro: true, ultra: true, enterprise: true }
+  ];
+
+  const res = syncCatalog({
+    curatedModels: curated,
+    catalogState: { version: 1, updated_at: null, models: {} },
+    agyDocsMatrix: matrix,
+    now: "2026-12-11T06:55:00.000Z"
+  });
+
+  const hydrogen = res.curatedModels.models.find((m) => m.id === "gemini-4-hydrogen");
+  assert.ok(hydrogen.availability.products.includes("agy"));
+  assert.ok(hydrogen.availability.plans.includes("free"));
+  assert.ok(hydrogen.availability.plans.includes("pro"));
+
+  const flash36 = res.curatedModels.models.find((m) => m.id === "gemini-3.6-flash");
+  assert.equal(flash36.availability.products.includes("agy"), false);
+  assert.equal(flash36.channels.google_oauth.available, false);
+
+  const opus55 = res.curatedModels.models.find((m) => m.id === "claude-opus-5-5");
+  assert.ok(opus55.availability.products.includes("agy"));
+  assert.equal(opus55.availability.plans.includes("free"), false);
+  assert.ok(opus55.availability.plans.includes("pro"));
+  assert.ok(opus55.availability.plans.includes("ultra"));
+
+  assert.deepEqual(validateAgainstSchema(res.curatedModels, schema), []);
+});

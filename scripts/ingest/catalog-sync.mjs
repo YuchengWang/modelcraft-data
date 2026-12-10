@@ -443,6 +443,7 @@ export function syncCatalog({
   anthropicApiModels = [],
   openaiApiModels = [],
   litellmPrices = {},
+  agyDocsMatrix = [],
   apiCatalogHealth = {},
   now = new Date().toISOString()
 }) {
@@ -649,7 +650,61 @@ export function syncCatalog({
     }
   }
 
-  // 4. Price comparison & needs_review alerts (deduplicated via catalogState digest)
+  // 4. Sync Antigravity consumer plan availability from official docs matrix (models.md)
+  if (Array.isArray(agyDocsMatrix) && agyDocsMatrix.length >= 4) {
+    const agyMap = new Map();
+    for (const row of agyDocsMatrix) {
+      agyMap.set(row.id.toLowerCase(), row);
+      agyMap.set(row.id.toLowerCase().replace(/\./g, "-"), row);
+    }
+    for (const model of nextCurated.models) {
+      const keys = [model.id, model.api_model_id, ...(Array.isArray(model.aliases) ? model.aliases : [])]
+        .filter(Boolean)
+        .map((k) => String(k).toLowerCase());
+      const row = keys.map((k) => agyMap.get(k)).find(Boolean);
+      const products = Array.isArray(model.availability?.products) ? [...model.availability.products] : [];
+      const hasAgy = products.includes("agy");
+      const consumerAvailable = Boolean(row && (row.free || row.pro || row.ultra));
+
+      if (consumerAvailable) {
+        if (!hasAgy) {
+          model.availability.products = [...products, "agy"];
+          curatedChanged = true;
+        }
+        const plans = new Set(Array.isArray(model.availability?.plans) ? model.availability.plans : []);
+        row.free ? plans.add("free") : plans.delete("free");
+        row.pro ? plans.add("pro") : plans.delete("pro");
+        row.ultra ? plans.add("ultra") : plans.delete("ultra");
+        const nextPlans = Array.from(plans);
+        if (JSON.stringify(nextPlans) !== JSON.stringify(model.availability?.plans || [])) {
+          model.availability.plans = nextPlans;
+          curatedChanged = true;
+        }
+        model.channels = model.channels || {};
+        if (!model.channels.google_oauth || model.channels.google_oauth.available !== true || model.channels.google_oauth.lifecycle !== "active") {
+          model.channels.google_oauth = {
+            ...(model.channels.google_oauth || {}),
+            available: true,
+            lifecycle: "active",
+            last_seen_at: now,
+            missing_streak: 0
+          };
+          curatedChanged = true;
+        }
+      } else if (hasAgy) {
+        model.availability.products = products.filter((p) => p !== "agy");
+        model.channels = model.channels || {};
+        model.channels.google_oauth = {
+          ...(model.channels.google_oauth || {}),
+          available: false,
+          lifecycle: "removed"
+        };
+        curatedChanged = true;
+      }
+    }
+  }
+
+  // 5. Price comparison & needs_review alerts (deduplicated via catalogState digest)
   const pricingAlerts = detectPricingAlerts(nextCurated.models, litellmPrices);
   const alertDigest = JSON.stringify({
     needsReview: pricingAlerts.needsReview.map((m) => m.id),
