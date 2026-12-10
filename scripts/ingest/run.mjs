@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadHttpCache, saveHttpCache } from "./http.mjs";
@@ -17,6 +17,7 @@ const REPO_ROOT = path.resolve(__dirname, "../..");
 const CURATED_DIR = path.join(REPO_ROOT, "data/curated");
 const CACHE_FILE = path.join(REPO_ROOT, "data/.cache/etags.json");
 const CATALOG_STATE_FILE = path.join(REPO_ROOT, "data/.cache/catalog-state.json");
+const PENDING_ALERT_FILE = path.join(REPO_ROOT, "data/.cache/pending-review-alert.md");
 const OUT_V1_DIR = path.join(REPO_ROOT, "data/v1");
 const OUT_GOOGLE_DIR = path.join(OUT_V1_DIR, "providers/google");
 const OUT_ATOM = path.join(REPO_ROOT, "feed.atom");
@@ -183,6 +184,7 @@ async function main() {
     updateItems,
     activeIncidents,
     latestVersions,
+    subscriptionSignals,
     apiModelsDiff,
     anthropicApiModels,
     openaiApiModels,
@@ -199,6 +201,7 @@ async function main() {
     changes: { added: [], deprecated: [], removed: [], recovered: [] }
   };
   let agyCliAlertText = null;
+  const subscriptionChangeLines = [];
 
   if (!offline) {
     await saveHttpCache(CACHE_FILE, httpCache);
@@ -206,13 +209,31 @@ async function main() {
     const currentAgyHint = latestVersions?.agy_cli_script?.version_hint || latestVersions?.agy_cli_script?.etag || null;
     const prevAgyHint = catalogState?.last_agy_cli_hint ?? null;
     if (currentAgyHint && prevAgyHint && currentAgyHint !== prevAgyHint) {
-      agyCliAlertText = `🔔 Antigravity CLI updated (${prevAgyHint} -> ${currentAgyHint}). Run \`npm run sync:agy\` in modelcraft-data to calibrate AGY subscription models.`;
+      agyCliAlertText = `Antigravity CLI updated (${prevAgyHint} -> ${currentAgyHint}). Run \`npm run sync:agy\` in modelcraft-data to calibrate AGY subscription models.`;
+      subscriptionChangeLines.push(`- **Antigravity CLI**: \`${prevAgyHint}\` → \`${currentAgyHint}\` (run \`npm run sync:agy\` locally to refresh AGY subscription tags)`);
     }
+
+    const checks = [
+      { key: "last_agy_docs_hash", val: subscriptionSignals?.agyDocsHash, label: "Antigravity Models Docs (`antigravity.google/docs/models`)" },
+      { key: "last_claude_docs_hash", val: subscriptionSignals?.claudeDocsHash, label: "Claude Code Model Config Docs (`code.claude.com/docs/en/model-config`)" },
+      { key: "last_codex_latest", val: subscriptionSignals?.codexLatest, label: "OpenAI Codex CLI Release (`openai/codex`)" },
+      { key: "last_claude_code_latest", val: subscriptionSignals?.claudeCodeLatest, label: "Claude Code Release (`anthropics/claude-code`)" }
+    ];
+    const nextStatePatch = { ...(currentAgyHint ? { last_agy_cli_hint: currentAgyHint } : {}) };
+    for (const chk of checks) {
+      if (!chk.val) continue;
+      const prev = catalogState?.[chk.key] ?? null;
+      if (prev && prev !== chk.val) {
+        subscriptionChangeLines.push(`- **${chk.label}**: updated (\`${prev}\` → \`${chk.val}\`)`);
+      }
+      nextStatePatch[chk.key] = chk.val;
+    }
+
     catalogSyncResult = syncCatalog({
       curatedModels,
       catalogState: {
         ...catalogState,
-        ...(currentAgyHint ? { last_agy_cli_hint: currentAgyHint } : {})
+        ...nextStatePatch
       },
       apiModelsDiff,
       anthropicApiModels,
@@ -331,7 +352,7 @@ async function main() {
 
   await sendTelegramCriticalAlert(activeIncidents);
   if (agyCliAlertText) {
-    await sendTelegramMessage(agyCliAlertText);
+    await sendTelegramMessage(`🔔 ${agyCliAlertText}`);
   }
   if (catalogSyncResult.curatedChanged || catalogSyncResult.shouldAlertPricing) {
     const summaryText = formatTelegramCatalogSummary(
@@ -341,6 +362,38 @@ async function main() {
       catalogSyncResult.shouldAlertPricing
     );
     await sendTelegramMessage(summaryText);
+  }
+
+  // Write pending GitHub Issue alert summary when catalog, pricing, or public subscription docs change
+  const alertSections = [];
+  if (catalogSyncResult.changes.added.length > 0) {
+    alertSections.push(`### New Models Discovered (${catalogSyncResult.changes.added.length})\n` +
+      catalogSyncResult.changes.added.map((m) => `- \`${m.id}\` (${m.provider}) — ${m.pricing_notes || "needs review"}`).join("\n"));
+  }
+  if (catalogSyncResult.changes.deprecated.length > 0) {
+    alertSections.push(`### Deprecated Models (${catalogSyncResult.changes.deprecated.length})\n` +
+      catalogSyncResult.changes.deprecated.map((m) => `- \`${m.id}\``).join("\n"));
+  }
+  if (catalogSyncResult.changes.removed.length > 0) {
+    alertSections.push(`### Removed Models (${catalogSyncResult.changes.removed.length})\n` +
+      catalogSyncResult.changes.removed.map((m) => `- \`${m.id}\``).join("\n"));
+  }
+  if (catalogSyncResult.shouldAlertPricing && catalogSyncResult.pricingAlerts?.pricingDrifts?.length > 0) {
+    alertSections.push(`### LiteLLM Price Drifts (${catalogSyncResult.pricingAlerts.pricingDrifts.length})\n` +
+      catalogSyncResult.pricingAlerts.pricingDrifts.slice(0, 12).map((d) => `- \`${d.id}\`: $${d.local.input}/$${d.local.output} → $${d.litellm.input}/$${d.litellm.output}`).join("\n"));
+  }
+  if (subscriptionChangeLines.length > 0) {
+    alertSections.push(`### Public Subscription Docs / CLI Changes\n` + subscriptionChangeLines.join("\n"));
+  }
+  if (alertSections.length > 0) {
+    await mkdir(path.dirname(PENDING_ALERT_FILE), { recursive: true });
+    await writeFile(
+      PENDING_ALERT_FILE,
+      `## Automated Sync Summary (${now})\n\n${alertSections.join("\n\n")}\n`,
+      "utf8"
+    );
+  } else {
+    await rm(PENDING_ALERT_FILE, { force: true });
   }
 
   const okCount = sourcesChecked.filter((s) => s.ok).length;

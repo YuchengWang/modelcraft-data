@@ -33,7 +33,24 @@ export async function collectOfficialSources(cache, options = {}) {
       version_hint: null,
       source_url: "https://antigravity.google/cli/install.sh"
     },
+    codex_cli: {
+      latest: null,
+      published_at: null,
+      source_url: "https://github.com/openai/codex/releases.atom"
+    },
+    claude_code: {
+      latest: null,
+      published_at: null,
+      source_url: "https://github.com/anthropics/claude-code/releases.atom"
+    },
     agycraft_mcp: null
+  };
+
+  const subscriptionSignals = {
+    agyDocsHash: null,
+    claudeDocsHash: null,
+    codexLatest: null,
+    claudeCodeLatest: null
   };
 
   if (offline) {
@@ -42,6 +59,7 @@ export async function collectOfficialSources(cache, options = {}) {
       updateItems,
       activeIncidents,
       latestVersions,
+      subscriptionSignals,
       apiModelsDiff: [],
       anthropicApiModels: [],
       openaiApiModels: [],
@@ -473,6 +491,93 @@ export async function collectOfficialSources(cache, options = {}) {
       }
     })(),
 
+    // 19. Public Codex CLI & Claude Code GitHub Releases Atom feeds
+    ...(() => {
+      const specs = [
+        {
+          checkId: "codex-cli-releases",
+          versionKey: "codex_cli",
+          signalKey: "codexLatest",
+          provider: "openai",
+          product: "codex-cli",
+          url: "https://github.com/openai/codex/releases.atom",
+          sourceName: "OpenAI Codex Releases"
+        },
+        {
+          checkId: "claude-code-releases",
+          versionKey: "claude_code",
+          signalKey: "claudeCodeLatest",
+          provider: "anthropic",
+          product: "claude-code",
+          url: "https://github.com/anthropics/claude-code/releases.atom",
+          sourceName: "Anthropic Claude Code Releases"
+        }
+      ];
+      return specs.map((spec) =>
+        (async () => {
+          const res = await fetchWithCache(spec.url, cache, { accept: "application/atom+xml, application/xml" });
+          recordCheck(spec.checkId, spec.url, res);
+          if (!res.ok || !res.body) return;
+          try {
+            const entries = parseFeedXml(res.body);
+            if (entries.length > 0) {
+              const first = entries[0];
+              const versionTitle = stripHtml(first.title || "", 80) || null;
+              latestVersions[spec.versionKey].latest = versionTitle;
+              latestVersions[spec.versionKey].published_at = first.published_at || null;
+              subscriptionSignals[spec.signalKey] = versionTitle;
+            }
+            for (const entry of entries.slice(0, 5)) {
+              const title = stripHtml(entry.title || `${spec.sourceName} Update`, 160);
+              const link = entry.link || spec.url;
+              updateItems.push({
+                id: stableId(spec.checkId, link),
+                provider: spec.provider,
+                product: spec.product,
+                category: "release",
+                severity: "normal",
+                trust_level: "official",
+                title: `${spec.sourceName}: ${title}`,
+                summary: stripHtml(entry.summary || title, 220),
+                url: link,
+                published_at: entry.published_at || res.checkedAt,
+                source: spec.sourceName
+              });
+            }
+          } catch {
+            // Ignore malformed Atom XML
+          }
+        })()
+      );
+    })(),
+
+    // 20. Public subscription model docs change-detection hashes (Antigravity & Claude Code)
+    ...(() => {
+      const docSpecs = [
+        {
+          checkId: "agy-models-docs",
+          signalKey: "agyDocsHash",
+          url: "https://antigravity.google/docs/models"
+        },
+        {
+          checkId: "claude-code-model-docs",
+          signalKey: "claudeDocsHash",
+          url: "https://code.claude.com/docs/en/model-config"
+        }
+      ];
+      return docSpecs.map((spec) =>
+        (async () => {
+          const res = await fetchWithCache(spec.url, cache, { accept: "text/html" });
+          recordCheck(spec.checkId, spec.url, res);
+          if (!res.ok || !res.body) return;
+          const normalizedText = stripHtml(res.body, 50000).replace(/\s+/g, " ").trim();
+          if (normalizedText) {
+            subscriptionSignals[spec.signalKey] = createHash("sha256").update(normalizedText).digest("hex").slice(0, 16);
+          }
+        })()
+      );
+    })(),
+
     // 18. Anthropic & OpenAI public Statuspage v2 summaries
     ...(() => {
       const mapIndicator = (ind) => {
@@ -763,6 +868,7 @@ export async function collectOfficialSources(cache, options = {}) {
     updateItems: deduped,
     activeIncidents,
     latestVersions,
+    subscriptionSignals,
     apiModelsDiff,
     anthropicApiModels,
     openaiApiModels,

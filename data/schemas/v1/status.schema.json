@@ -80,6 +80,22 @@
         },
         "agycraft_mcp": {
           "type": ["string", "null"]
+        },
+        "codex_cli": {
+          "type": "object",
+          "properties": {
+            "latest": { "type": ["string", "null"] },
+            "published_at": { "type": ["string", "null"] },
+            "source_url": { "type": "string", "format": "uri" }
+          }
+        },
+        "claude_code": {
+          "type": "object",
+          "properties": {
+            "latest": { "type": ["string", "null"] },
+            "published_at": { "type": ["string", "null"] },
+            "source_url": { "type": "string", "format": "uri" }
+          }
         }
       }
     },

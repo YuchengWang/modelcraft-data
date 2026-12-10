@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: modelcraft-ingest
@@ -62,3 +63,20 @@ jobs:
             curl -sS "https://purge.jsdelivr.net/gh/YuchengWang/modelcraft-data@main/data/v1/${fname}" || true
           done
           curl -sS "https://purge.jsdelivr.net/gh/YuchengWang/modelcraft-data@main/data/v1/providers/google/models.json" || true
+
+      - name: Notify via GitHub Issue if model or subscription changes need review
+        if: hashFiles('data/.cache/pending-review-alert.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ALERT_FILE="data/.cache/pending-review-alert.md"
+          if [ ! -s "$ALERT_FILE" ]; then
+            exit 0
+          fi
+          ISSUE_TITLE="[Catalog Review] Pending Model & Subscription Updates"
+          ISSUE_NUM=$(gh issue list --state open --search "\"${ISSUE_TITLE}\" in:title" --json number,title --jq ".[] | select(.title == \"${ISSUE_TITLE}\") | .number" | head -n 1)
+          if [ -n "$ISSUE_NUM" ]; then
+            gh issue comment "$ISSUE_NUM" --body-file "$ALERT_FILE"
+          else
+            gh issue create --title "$ISSUE_TITLE" --body-file "$ALERT_FILE"
+          fi
