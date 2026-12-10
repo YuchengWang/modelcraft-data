@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "catalog_revision": 3,
-  "generated_at": "2026-12-10T22:43:02.340Z",
+  "catalog_revision": 4,
+  "generated_at": "2026-12-10T22:43:27.755Z",
   "normalization_rules": {
     "rules_version": 1,
     "placeholder_prefixes": [
@@ -2186,7 +2186,7 @@
         }
       ],
       "missing_streak": 0,
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z"
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z"
     },
     {
       "id": "claude-sonnet-4-5",
@@ -2198,8 +2198,8 @@
       "display_name": "Claude Sonnet 4.5",
       "family": "Claude 4",
       "codename": "Sonnet 4.5",
-      "lifecycle": "active",
-      "deprecated_date": null,
+      "lifecycle": "deprecated",
+      "deprecated_date": "2026-12-10",
       "replacement_model_id": null,
       "featured": true,
       "summary": "Anthropic Claude Sonnet 4.5 for software engineering, tool use, and balanced cost-performance.",
@@ -2273,12 +2273,19 @@
       "orchestrator_pairings": [],
       "history": [
         {
+          "date": "2026-12-10",
+          "change_type": "deprecated",
+          "summary": "No longer listed in Anthropic API /v1/models (missing_streak >= 3).",
+          "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/models"
+        },
+        {
           "date": "2026-12-01",
           "change_type": "added",
           "summary": "Claude Sonnet 4.5 (active) catalog entry.",
           "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/models"
         }
-      ]
+      ],
+      "missing_streak": 3
     },
     {
       "id": "claude-opus-4-6",
@@ -2372,7 +2379,7 @@
         }
       ],
       "missing_streak": 0,
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z"
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z"
     },
     {
       "id": "claude-haiku-4-5",
@@ -2384,8 +2391,8 @@
       "display_name": "Claude Haiku 4.5",
       "family": "Claude 4",
       "codename": "Haiku 4.5",
-      "lifecycle": "active",
-      "deprecated_date": null,
+      "lifecycle": "deprecated",
+      "deprecated_date": "2026-12-10",
       "replacement_model_id": null,
       "featured": false,
       "summary": "Fast, low-cost Claude Haiku 4.5 model for subagent tasks, classification, and quick Q&A.",
@@ -2459,12 +2466,19 @@
       "orchestrator_pairings": [],
       "history": [
         {
+          "date": "2026-12-10",
+          "change_type": "deprecated",
+          "summary": "No longer listed in Anthropic API /v1/models (missing_streak >= 3).",
+          "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/models"
+        },
+        {
           "date": "2026-12-01",
           "change_type": "added",
           "summary": "Claude Haiku 4.5 (active) catalog entry.",
           "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/models"
         }
-      ]
+      ],
+      "missing_streak": 3
     },
     {
       "id": "claude-3-7-sonnet",
@@ -2822,7 +2836,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4) from official API catalog.",
       "specs": {
@@ -2913,7 +2927,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.1-2025-11-13) from official API catalog.",
       "specs": {
@@ -3004,7 +3018,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.6-terra) from official API catalog.",
       "specs": {
@@ -3093,7 +3107,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (o3-2025-04-16) from official API catalog.",
       "specs": {
@@ -3184,7 +3198,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.2-2025-12-11) from official API catalog.",
       "specs": {
@@ -3275,7 +3289,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4.1-mini) from official API catalog.",
       "specs": {
@@ -3362,7 +3376,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4o-mini) from official API catalog.",
       "specs": {
@@ -3449,7 +3463,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5-mini) from official API catalog.",
       "specs": {
@@ -3536,7 +3550,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5-mini-2025-08-07) from official API catalog.",
       "specs": {
@@ -3625,7 +3639,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4-2026-03-05) from official API catalog.",
       "specs": {
@@ -3714,7 +3728,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5-nano) from official API catalog.",
       "specs": {
@@ -3803,7 +3817,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.6-luna) from official API catalog.",
       "specs": {
@@ -3892,7 +3906,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5-2025-08-07) from official API catalog.",
       "specs": {
@@ -3983,7 +3997,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.5-pro) from official API catalog.",
       "specs": {
@@ -4072,7 +4086,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5-pro-2025-10-06) from official API catalog.",
       "specs": {
@@ -4163,7 +4177,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.2-pro-2025-12-11) from official API catalog.",
       "specs": {
@@ -4254,7 +4268,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4-pro-2026-03-05) from official API catalog.",
       "specs": {
@@ -4345,7 +4359,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.6-sol) from official API catalog.",
       "specs": {
@@ -4436,7 +4450,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.5-pro-2026-04-23) from official API catalog.",
       "specs": {
@@ -4525,7 +4539,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4o) from official API catalog.",
       "specs": {
@@ -4616,7 +4630,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4-nano) from official API catalog.",
       "specs": {
@@ -4705,7 +4719,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.3-codex) from official API catalog.",
       "specs": {
@@ -4794,7 +4808,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5) from official API catalog.",
       "specs": {
@@ -4885,7 +4899,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4-mini-2026-03-17) from official API catalog.",
       "specs": {
@@ -4974,7 +4988,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4-pro) from official API catalog.",
       "specs": {
@@ -5063,7 +5077,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4o-2024-08-06) from official API catalog.",
       "specs": {
@@ -5152,7 +5166,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (o3) from official API catalog.",
       "specs": {
@@ -5243,7 +5257,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4.1) from official API catalog.",
       "specs": {
@@ -5334,7 +5348,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.5) from official API catalog.",
       "specs": {
@@ -5423,7 +5437,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4o-2024-11-20) from official API catalog.",
       "specs": {
@@ -5514,7 +5528,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.5-2026-04-23) from official API catalog.",
       "specs": {
@@ -5605,7 +5619,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.1) from official API catalog.",
       "specs": {
@@ -5696,7 +5710,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4-mini) from official API catalog.",
       "specs": {
@@ -5783,7 +5797,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5-pro) from official API catalog.",
       "specs": {
@@ -5874,7 +5888,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.2-pro) from official API catalog.",
       "specs": {
@@ -5963,7 +5977,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5-nano-2025-08-07) from official API catalog.",
       "specs": {
@@ -6052,7 +6066,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.2) from official API catalog.",
       "specs": {
@@ -6143,7 +6157,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4.1-mini-2025-04-14) from official API catalog.",
       "specs": {
@@ -6232,7 +6246,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4.1-2025-04-14) from official API catalog.",
       "specs": {
@@ -6321,7 +6335,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-4o-mini-2024-07-18) from official API catalog.",
       "specs": {
@@ -6410,7 +6424,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:52:44.004Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered openai model (gpt-5.4-nano-2026-03-17) from official API catalog.",
       "specs": {
@@ -6497,7 +6511,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-fable-5-2) from official API catalog.",
       "specs": {
@@ -6586,7 +6600,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-haiku-5-5) from official API catalog.",
       "specs": {
@@ -6673,7 +6687,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-opus-5-5) from official API catalog.",
       "specs": {
@@ -6762,7 +6776,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-fable-5-1) from official API catalog.",
       "specs": {
@@ -6851,7 +6865,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-opus-5) from official API catalog.",
       "specs": {
@@ -6940,7 +6954,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-sonnet-5) from official API catalog.",
       "specs": {
@@ -7029,7 +7043,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-fable-5) from official API catalog.",
       "specs": {
@@ -7118,7 +7132,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-opus-4-8) from official API catalog.",
       "specs": {
@@ -7207,7 +7221,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-opus-4-7) from official API catalog.",
       "specs": {
@@ -7296,7 +7310,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-sonnet-4-6) from official API catalog.",
       "specs": {
@@ -7385,7 +7399,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-opus-4-5-20251101) from official API catalog.",
       "specs": {
@@ -7474,7 +7488,7 @@
       "needs_review": true,
       "pricing_source": "estimated",
       "first_seen_at": "2026-12-10T21:58:31.375Z",
-      "last_seen_in_api_at": "2026-12-10T21:58:31.375Z",
+      "last_seen_in_api_at": "2026-12-10T22:43:27.755Z",
       "missing_streak": 0,
       "summary": "Auto-discovered anthropic model (claude-haiku-4-5-20251001) from official API catalog.",
       "specs": {
