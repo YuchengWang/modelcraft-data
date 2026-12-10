@@ -532,7 +532,6 @@
       },
       "availability": {
         "products": [
-          "agy",
           "ai-studio",
           "vertex-ai"
         ],
@@ -589,7 +588,13 @@
         "https://antigravity.google/docs/models/",
         "https://aistudio.google.com/docs/models#gemini-4"
       ],
-      "verified_at": "2026-11-26T04:00:00.000Z"
+      "verified_at": "2026-11-26T04:00:00.000Z",
+      "channels": {
+        "google_oauth": {
+          "available": false,
+          "lifecycle": "removed"
+        }
+      }
     },
     {
       "id": "gemini-3.8-flash",
@@ -650,8 +655,7 @@
           "gemini-cli",
           "gemini-web",
           "ai-studio",
-          "vertex-ai",
-          "agy"
+          "vertex-ai"
         ],
         "plans": [
           "free",
@@ -712,7 +716,7 @@
       "channels": {
         "google_oauth": {
           "available": false,
-          "lifecycle": "deprecated",
+          "lifecycle": "removed",
           "billing_mode": "shared_bucket",
           "missing_streak": 0,
           "notes": "Leaving Antigravity UI on Nov 30, 2026; migrate to gemini-4-hydrogen."

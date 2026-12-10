@@ -10,6 +10,7 @@ import {
   saveCatalogState,
   syncCatalog
 } from "./catalog-sync.mjs";
+import { parseAgyModelsOutput, reconcileAgyModels } from "./sync-local-subscriptions.mjs";
 import { validateAgainstSchema } from "./validate.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -224,6 +225,9 @@ test("isolates /v1beta/models missing_streak to gemini_api_key without degrading
 
 test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, and deduplicates Telegram alerts", async () => {
   const { curated, schema } = await loadFixtures();
+  const targetClaude = curated.models.find((m) => m.id === "claude-sonnet-4-5" && m.lifecycle === "active")
+    || curated.models.find((m) => m.lifecycle === "active" && typeof m.pricing?.input_per_1m_usd === "number");
+  assert.ok(targetClaude);
   const litellmPrices = {
     "gpt-9.9-codex-test": {
       input_per_1m_usd: 1.75,
@@ -232,10 +236,10 @@ test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, a
       max_input_tokens: 400000,
       max_output_tokens: 128000
     },
-    "claude-sonnet-4-5": {
-      input_per_1m_usd: 3.5,
-      output_per_1m_usd: 15,
-      cached_input_per_1m_usd: 0.35
+    [targetClaude.id]: {
+      input_per_1m_usd: targetClaude.pricing.input_per_1m_usd + 0.5,
+      output_per_1m_usd: targetClaude.pricing.output_per_1m_usd,
+      cached_input_per_1m_usd: targetClaude.pricing.cached_input_per_1m_usd
     }
   };
 
@@ -267,7 +271,7 @@ test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, a
 
   assert.equal(r1.shouldAlertPricing, true);
   assert.ok(r1.pricingAlerts.needsReview.some((m) => m.id === "gpt-9.9-codex-test"));
-  assert.ok(r1.pricingAlerts.pricingDrifts.some((d) => d.id === "claude-sonnet-4-5"));
+  assert.ok(r1.pricingAlerts.pricingDrifts.some((d) => d.id === targetClaude.id));
 
   const tgText = formatTelegramCatalogSummary(
     r1.changes,
@@ -350,4 +354,30 @@ test("debounces missing Anthropic and OpenAI models (streak >= 3 deprecated, >= 
   assert.equal(curModels.models.find((m) => m.id === droppedClaudeId).lifecycle, "removed");
   assert.equal(curModels.models.find((m) => m.id === "gpt-5.3-codex").lifecycle, "removed");
   assert.deepEqual(validateAgainstSchema(curModels, schema), []);
+});
+
+test("parses `agy models` output and reconciles AGY subscription availability", async () => {
+  const { curated, schema } = await loadFixtures();
+  const sampleOutput = [
+    "\r⠋ Fetching available models...\r⠙ Fetching available models...",
+    "gemini-4-neon-high             Gemini 4 Neon (High)",
+    "gemini-4-hydrogen-low          Gemini 4 Hydrogen (Low)",
+    "gemini-pro-orchestrator-neon   Orchestrator (Neon)",
+    "claude-opus-5-5-medium         Claude Opus 5.5 (Medium)",
+    "claude-sonnet-5-5-high         Claude Sonnet 5.5 (High)"
+  ].join("\n");
+
+  const parsed = parseAgyModelsOutput(sampleOutput);
+  assert.deepEqual(parsed, [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "gemini-4-hydrogen",
+    "gemini-4-neon"
+  ]);
+
+  const res = reconcileAgyModels(curated, parsed, "2026-12-11T06:45:00.000Z");
+  assert.equal(res.changed, true);
+  assert.ok(res.curatedModels.models.find((m) => m.id === "claude-opus-5-5").availability.products.includes("agy"));
+  assert.equal(res.curatedModels.models.find((m) => m.id === "gemini-4-carbon").availability.products.includes("agy"), false);
+  assert.deepEqual(validateAgainstSchema(res.curatedModels, schema), []);
 });

@@ -198,13 +198,22 @@ async function main() {
     pricingAlerts: { needsReview: [], pricingDrifts: [] },
     changes: { added: [], deprecated: [], removed: [], recovered: [] }
   };
+  let agyCliAlertText = null;
 
   if (!offline) {
     await saveHttpCache(CACHE_FILE, httpCache);
     const catalogState = await loadCatalogState(CATALOG_STATE_FILE);
+    const currentAgyHint = latestVersions?.agy_cli_script?.version_hint || latestVersions?.agy_cli_script?.etag || null;
+    const prevAgyHint = catalogState?.last_agy_cli_hint ?? null;
+    if (currentAgyHint && prevAgyHint && currentAgyHint !== prevAgyHint) {
+      agyCliAlertText = `🔔 Antigravity CLI updated (${prevAgyHint} -> ${currentAgyHint}). Run \`npm run sync:agy\` in modelcraft-data to calibrate AGY subscription models.`;
+    }
     catalogSyncResult = syncCatalog({
       curatedModels,
-      catalogState,
+      catalogState: {
+        ...catalogState,
+        ...(currentAgyHint ? { last_agy_cli_hint: currentAgyHint } : {})
+      },
       apiModelsDiff,
       anthropicApiModels,
       openaiApiModels,
@@ -321,6 +330,9 @@ async function main() {
   }
 
   await sendTelegramCriticalAlert(activeIncidents);
+  if (agyCliAlertText) {
+    await sendTelegramMessage(agyCliAlertText);
+  }
   if (catalogSyncResult.curatedChanged || catalogSyncResult.shouldAlertPricing) {
     const summaryText = formatTelegramCatalogSummary(
       catalogSyncResult.changes,

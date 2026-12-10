@@ -18,7 +18,7 @@
       "provider": "google",
       "name": "Gemini CLI",
       "status": "operational",
-      "summary": "Operational · npm latest v0.73.0",
+      "summary": "Operational · monitoring npm @google/gemini-cli dist-tags.",
       "source_url": "https://github.com/google-gemini/gemini-cli",
       "trust_level": "official",
       "updated_at": "2026-12-10T22:45:24.830Z"
@@ -47,43 +47,43 @@
       "id": "anthropic-api",
       "provider": "anthropic",
       "name": "Anthropic / Claude API",
-      "status": "operational",
-      "summary": "All Systems Operational",
+      "status": "unknown",
+      "summary": "Status unavailable (Anthropic Statuspage fetch failed).",
       "source_url": "https://status.claude.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-10T20:40:08.154Z"
+      "updated_at": "2026-12-10T22:48:20.324Z"
     },
     {
       "id": "openai-api",
       "provider": "openai",
       "name": "OpenAI / Codex API",
-      "status": "operational",
-      "summary": "All Systems Operational",
+      "status": "unknown",
+      "summary": "Status unavailable (OpenAI Statuspage fetch failed).",
       "source_url": "https://status.openai.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-10T17:49:04Z"
+      "updated_at": "2026-12-10T22:48:20.324Z"
     }
   ],
   "active_incidents": [],
   "latest_versions": {
     "gemini_cli": {
-      "latest": "0.73.0",
-      "preview": "0.74.0-preview.0",
-      "nightly": "0.75.0-nightly.20261210.g35ffa2f5c",
+      "latest": null,
+      "preview": null,
+      "nightly": null,
       "source_url": "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags"
     },
     "google_genai_pypi": {
-      "latest": "3.9.0",
-      "published_at": "2026-12-10T00:04:04.000Z",
+      "latest": null,
+      "published_at": null,
       "source_url": "https://pypi.org/rss/project/google-genai/releases.xml"
     },
     "agy_cli_script": {
-      "etag": "\"6b1b1671-1ddb\"",
-      "last_modified": "Thu, 10 Dec 2026 21:15:29 GMT",
+      "etag": null,
+      "last_modified": null,
       "version_hint": null,
       "source_url": "https://antigravity.google/cli/install.sh"
     },
-    "agycraft_mcp": "0.4.5"
+    "agycraft_mcp": null
   },
   "sources_checked": [
     {
