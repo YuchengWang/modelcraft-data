@@ -2243,8 +2243,8 @@
       },
       "availability": {
         "products": [
-          "agy",
-          "vertex-ai"
+          "vertex-ai",
+          "anthropic-api"
         ],
         "plans": [
           "pro",
@@ -2342,8 +2342,8 @@
       },
       "availability": {
         "products": [
-          "agy",
-          "vertex-ai"
+          "vertex-ai",
+          "anthropic-api"
         ],
         "plans": [
           "ultra",
@@ -2434,8 +2434,8 @@
       },
       "availability": {
         "products": [
-          "agy",
-          "vertex-ai"
+          "vertex-ai",
+          "anthropic-api"
         ],
         "plans": [
           "free",
