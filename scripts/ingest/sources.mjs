@@ -471,6 +471,8 @@ export async function collectOfficialSources(cache, options = {}) {
       } catch {
         // Ignore parse error
       }
+    })(),
+
     // 18. Anthropic & OpenAI public Statuspage v2 summaries
     ...(() => {
       const mapIndicator = (ind) => {
