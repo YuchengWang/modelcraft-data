@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T21:47:27.839Z",
+  "generated_at": "2026-12-10T21:52:44.004Z",
   "total_count": 50,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-10T21:47:28.320Z",
+      "published_at": "2026-12-10T21:52:44.572Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-10T21:47:28.320Z",
+      "published_at": "2026-12-10T21:52:44.572Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-10T21:47:27.914Z",
+      "published_at": "2026-12-10T21:52:44.078Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-10T21:47:27.914Z",
+      "published_at": "2026-12-10T21:52:44.078Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-10T21:47:27.914Z",
+      "published_at": "2026-12-10T21:52:44.078Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-10T21:47:27.914Z",
+      "published_at": "2026-12-10T21:52:44.078Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-10T21:47:27.905Z",
+      "published_at": "2026-12-10T21:52:44.069Z",
       "source": "npm Registry"
     },
     {
@@ -342,19 +342,6 @@
       "source": "Google AI Studio Changelog"
     },
     {
-      "id": "gem-ent-e0d26dfd295d",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "December 07, 2026",
-      "summary": "v1 Feature Gemini Enterprise: Monitor AI developer tools with the Developer tools metrics dashboard The Developer tools metrics dashboard in Gemini Enterprise is generally available (GA) with a three-tab layout to monit…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_07_2026",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
-    },
-    {
       "id": "vertex-eed0092b7880",
       "provider": "google",
       "product": "vertex-ai",
@@ -366,6 +353,19 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_07_2026",
       "published_at": "2026-12-07T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
+    },
+    {
+      "id": "gem-ent-e0d26dfd295d",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "December 07, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Monitor AI developer tools with the Developer tools metrics dashboard The Developer tools metrics dashboard in Gemini Enterprise is generally available (GA) with a three-tab layout to monit…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_07_2026",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "gem-ent-32993381311c",
