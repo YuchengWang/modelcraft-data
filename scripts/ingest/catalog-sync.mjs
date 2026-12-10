@@ -444,6 +444,8 @@ export function syncCatalog({
   openaiApiModels = [],
   litellmPrices = {},
   agyDocsMatrix = [],
+  claudeCodeSubIds = [],
+  codexSubIds = [],
   apiCatalogHealth = {},
   now = new Date().toISOString()
 }) {
@@ -703,6 +705,34 @@ export function syncCatalog({
       }
     }
   }
+
+  // 4b. Sync Claude Code & Codex CLI subscription products from official docs
+  const syncDocProductSet = (provider, productTag, liveIds) => {
+    if (!Array.isArray(liveIds) || liveIds.length < 2) return;
+    const liveSet = new Set(liveIds.map((s) => s.toLowerCase()));
+    for (const model of nextCurated.models) {
+      if (model.provider !== provider) continue;
+      const keys = [model.id, model.api_model_id, ...(Array.isArray(model.aliases) ? model.aliases : [])]
+        .filter(Boolean)
+        .map((k) => String(k).toLowerCase());
+      const isSupported = keys.some((k) => liveSet.has(k));
+      const products = Array.isArray(model.availability?.products) ? [...model.availability.products] : [];
+      const hasTag = products.includes(productTag);
+      if (isSupported && !hasTag) {
+        model.availability.products = [...products, productTag];
+        const plans = new Set(Array.isArray(model.availability?.plans) ? model.availability.plans : []);
+        plans.add("pro");
+        plans.add("ultra");
+        model.availability.plans = Array.from(plans);
+        curatedChanged = true;
+      } else if (!isSupported && hasTag) {
+        model.availability.products = products.filter((p) => p !== productTag);
+        curatedChanged = true;
+      }
+    }
+  };
+  syncDocProductSet("anthropic", "claude-code", claudeCodeSubIds);
+  syncDocProductSet("openai", "codex-cli", codexSubIds);
 
   // 5. Price comparison & needs_review alerts (deduplicated via catalogState digest)
   const pricingAlerts = detectPricingAlerts(nextCurated.models, litellmPrices);

@@ -53,6 +53,8 @@ export async function collectOfficialSources(cache, options = {}) {
     claudeCodeLatest: null
   };
   const agyDocsMatrix = [];
+  const claudeCodeSubIds = [];
+  const codexSubIds = [];
 
   if (offline) {
     return {
@@ -62,6 +64,8 @@ export async function collectOfficialSources(cache, options = {}) {
       latestVersions,
       subscriptionSignals,
       agyDocsMatrix,
+      claudeCodeSubIds,
+      codexSubIds,
       apiModelsDiff: [],
       anthropicApiModels: [],
       openaiApiModels: [],
@@ -553,20 +557,26 @@ export async function collectOfficialSources(cache, options = {}) {
       );
     })(),
 
-    // 20. Public subscription model docs (Antigravity Markdown table & Claude Code model config)
+    // 20. Public subscription model docs (Antigravity, Claude Code & OpenAI Codex)
     ...(() => {
       const docSpecs = [
         {
           checkId: "agy-models-docs",
           signalKey: "agyDocsHash",
           url: "https://antigravity.google/docs/models.md",
-          isAgyMatrix: true
+          kind: "agy"
         },
         {
           checkId: "claude-code-model-docs",
           signalKey: "claudeDocsHash",
           url: "https://code.claude.com/docs/en/model-config.md",
-          isAgyMatrix: false
+          kind: "claude-code"
+        },
+        {
+          checkId: "codex-models-docs",
+          signalKey: "codexDocsHash",
+          url: "https://developers.openai.com/codex/models.md",
+          kind: "codex-cli"
         }
       ];
       return docSpecs.map((spec) =>
@@ -578,7 +588,7 @@ export async function collectOfficialSources(cache, options = {}) {
           if (normalizedText) {
             subscriptionSignals[spec.signalKey] = createHash("sha256").update(normalizedText).digest("hex").slice(0, 16);
           }
-          if (spec.isAgyMatrix) {
+          if (spec.kind === "agy") {
             for (const line of res.body.split("\n")) {
               if (!line.startsWith("|")) continue;
               const cols = line.split("|").map((c) => c.trim()).filter((_, i, a) => i > 0 && i < a.length - 1);
@@ -601,6 +611,30 @@ export async function collectOfficialSources(cache, options = {}) {
                 enterprise: cols[4].includes("✅")
               });
             }
+          } else if (spec.kind === "claude-code") {
+            const found = new Set();
+            const apiRowMatch = res.body.match(/\|\s*Anthropic API\s*\|([^|]+)\|([^|]+)\|([^|]+)\|/i);
+            if (apiRowMatch) {
+              for (const cell of [apiRowMatch[1], apiRowMatch[2], apiRowMatch[3]]) {
+                const m = cell.trim().match(/^(Opus|Sonnet|Haiku)\s+(\d+)(?:\.(\d+))?/i);
+                if (m) {
+                  found.add(`claude-${m[1].toLowerCase()}-${m[2]}${m[3] ? `-${m[3]}` : ""}`);
+                }
+              }
+            }
+            for (const fm of res.body.matchAll(/\b(claude-fable-\d+(?:-\d+)?)\b/gi)) {
+              found.add(fm[1].toLowerCase());
+            }
+            claudeCodeSubIds.push(...found);
+          } else if (spec.kind === "codex-cli") {
+            const recStart = res.body.indexOf("## Recommended models");
+            const retStart = res.body.search(/##\s+(?:GPT-[\d.]+.*retirement|Deprecated Codex models)/i);
+            const slice = recStart >= 0 ? res.body.slice(recStart, retStart > recStart ? retStart : undefined) : res.body;
+            const found = new Set();
+            for (const sm of slice.matchAll(/slug="([a-z0-9][a-z0-9.-]*)"/gi)) {
+              found.add(sm[1].toLowerCase());
+            }
+            codexSubIds.push(...found);
           }
         })()
       );
@@ -898,6 +932,8 @@ export async function collectOfficialSources(cache, options = {}) {
     latestVersions,
     subscriptionSignals,
     agyDocsMatrix,
+    claudeCodeSubIds,
+    codexSubIds,
     apiModelsDiff,
     anthropicApiModels,
     openaiApiModels,

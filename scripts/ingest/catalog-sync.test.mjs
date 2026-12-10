@@ -417,3 +417,26 @@ test("syncs Antigravity consumer plan availability from official docs matrix", a
 
   assert.deepEqual(validateAgainstSchema(res.curatedModels, schema), []);
 });
+
+test("syncs Claude Code and Codex CLI subscription products from official docs", async () => {
+  const { curated, schema } = await loadFixtures();
+  const res = syncCatalog({
+    curatedModels: curated,
+    catalogState: { version: 1, updated_at: null, models: {} },
+    claudeCodeSubIds: ["claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5", "claude-fable-5-2"],
+    codexSubIds: ["gpt-6.2-astra", "gpt-6.2-sol", "gpt-6-luna"],
+    now: "2026-12-11T07:20:00.000Z"
+  });
+
+  const fable = res.curatedModels.models.find((m) => m.id === "claude-fable-5-2");
+  if (fable) {
+    assert.ok(fable.availability.products.includes("claude-code"));
+    assert.ok(fable.availability.plans.includes("pro"));
+  }
+  const sol = res.curatedModels.models.find((m) => m.id === "gpt-6.2-sol");
+  if (sol) {
+    assert.ok(sol.availability.products.includes("codex-cli"));
+    assert.ok(sol.availability.plans.includes("pro"));
+  }
+  assert.deepEqual(validateAgainstSchema(res.curatedModels, schema), []);
+});

@@ -186,6 +186,8 @@ async function main() {
     latestVersions,
     subscriptionSignals,
     agyDocsMatrix,
+    claudeCodeSubIds,
+    codexSubIds,
     apiModelsDiff,
     anthropicApiModels,
     openaiApiModels,
@@ -241,6 +243,8 @@ async function main() {
       openaiApiModels,
       litellmPrices,
       agyDocsMatrix,
+      claudeCodeSubIds,
+      codexSubIds,
       apiCatalogHealth,
       now
     });
