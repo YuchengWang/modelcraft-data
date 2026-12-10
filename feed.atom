@@ -5,7 +5,7 @@
   <subtitle>Independent community tracker for model specs, chronicle diffs, quotas, and official releases.</subtitle>
   <link href="https://modelcraft.dev/feed.atom" rel="self" type="application/atom+xml" />
   <link href="https://modelcraft.dev" rel="alternate" type="text/html" />
-  <updated>2026-12-10T21:52:44.004Z</updated>
+  <updated>2026-12-10T21:58:31.375Z</updated>
   <author>
     <name>ModelCraft Community (Independent, not affiliated with Google)</name>
   </author>
@@ -13,7 +13,7 @@
     <id>https://modelcraft.dev/updates#devblog-16eff82eabb1</id>
     <title>Securing machine-to-machine access to Gemini Enterprise agents</title>
     <link href="https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/" rel="alternate" />
-    <updated>2026-12-10T21:52:44.572Z</updated>
+    <updated>2026-12-10T21:58:32.055Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…</summary>
   </entry>
@@ -21,7 +21,7 @@
     <id>https://modelcraft.dev/updates#devblog-6787b7db3b94</id>
     <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
     <link href="https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/" rel="alternate" />
-    <updated>2026-12-10T21:52:44.572Z</updated>
+    <updated>2026-12-10T21:58:32.055Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…</summary>
   </entry>
@@ -29,7 +29,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-90927b447d50</id>
     <title>Antigravity App v2.39.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.39.0" rel="alternate" />
-    <updated>2026-12-10T21:52:44.078Z</updated>
+    <updated>2026-12-10T21:58:31.578Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -37,7 +37,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-1b8ca23820a6</id>
     <title>Antigravity App v2.38.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.38.0" rel="alternate" />
-    <updated>2026-12-10T21:52:44.078Z</updated>
+    <updated>2026-12-10T21:58:31.578Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -45,7 +45,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-eaec98879157</id>
     <title>Antigravity App v2.37.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.37.0" rel="alternate" />
-    <updated>2026-12-10T21:52:44.078Z</updated>
+    <updated>2026-12-10T21:58:31.578Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -53,7 +53,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-a860694e8a03</id>
     <title>Antigravity App v2.36.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.36.0" rel="alternate" />
-    <updated>2026-12-10T21:52:44.078Z</updated>
+    <updated>2026-12-10T21:58:31.578Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -61,9 +61,17 @@
     <id>https://modelcraft.dev/updates#npm-cli-06e54892aa7b</id>
     <title>@google/gemini-cli v0.73.0 (npm latest)</title>
     <link href="https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0" rel="alternate" />
-    <updated>2026-12-10T21:52:44.069Z</updated>
+    <updated>2026-12-10T21:58:31.564Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#forum-agy-8c5fd3349445</id>
+    <title>Title: Support managing local and SSH host projects in a single Antigravity App window</title>
+    <link href="https://discuss.ai.google.dev/t/title-support-managing-local-and-ssh-host-projects-in-a-single-antigravity-app-window/212157" rel="alternate" />
+    <updated>2026-12-10T21:57:35.000Z</updated>
+    <category term="forum" />
+    <summary type="text">[antigravity · forum · community] Title: Support managing local and SSH host projects in a single Antigravity App window Currently, connecting to a remote machine via “SSH Host…” always opens a separate “(SSH: )” window. When working across local projec…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#forum-agy-04a329298ab0</id>
@@ -104,14 +112,6 @@
     <updated>2026-12-10T20:26:56.000Z</updated>
     <category term="forum" />
     <summary type="text">[antigravity · forum · community] Hi Antigravity team and community, I’d like to suggest an improvement to how quota resets work—especially during global resets or overlapping reset windows. The Problem When a global reset happens close to a user’s regu…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-49195f386088</id>
-    <title>Gemini Lineup Feedback &amp; Feature Request</title>
-    <link href="https://discuss.ai.google.dev/t/gemini-lineup-feedback-feature-request/212142" rel="alternate" />
-    <updated>2026-12-10T20:10:52.000Z</updated>
-    <category term="forum" />
-    <summary type="text">[antigravity · forum · community] I use Google models (including in Antigravity) for daily development and automation — in terms of price, rate limits, and quality, this is currently the best stack on the market. Neon (5+/5): My main daily driver. High…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#gh-cli-d8bf73cef72f</id>

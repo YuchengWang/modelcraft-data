@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T21:52:44.004Z",
+  "generated_at": "2026-12-10T21:58:31.375Z",
   "total_count": 50,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-10T21:52:44.572Z",
+      "published_at": "2026-12-10T21:58:32.055Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-10T21:52:44.572Z",
+      "published_at": "2026-12-10T21:58:32.055Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-10T21:52:44.078Z",
+      "published_at": "2026-12-10T21:58:31.578Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-10T21:52:44.078Z",
+      "published_at": "2026-12-10T21:58:31.578Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-10T21:52:44.078Z",
+      "published_at": "2026-12-10T21:58:31.578Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-10T21:52:44.078Z",
+      "published_at": "2026-12-10T21:58:31.578Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,8 +91,21 @@
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-10T21:52:44.069Z",
+      "published_at": "2026-12-10T21:58:31.564Z",
       "source": "npm Registry"
+    },
+    {
+      "id": "forum-agy-8c5fd3349445",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Title: Support managing local and SSH host projects in a single Antigravity App window",
+      "summary": "Title: Support managing local and SSH host projects in a single Antigravity App window Currently, connecting to a remote machine via “SSH Host…” always opens a separate “(SSH: )” window. When working across local projec…",
+      "url": "https://discuss.ai.google.dev/t/title-support-managing-local-and-ssh-host-projects-in-a-single-antigravity-app-window/212157",
+      "published_at": "2026-12-10T21:57:35.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
     },
     {
       "id": "forum-agy-04a329298ab0",
@@ -157,19 +170,6 @@
       "summary": "Hi Antigravity team and community, I’d like to suggest an improvement to how quota resets work—especially during global resets or overlapping reset windows. The Problem When a global reset happens close to a user’s regu…",
       "url": "https://discuss.ai.google.dev/t/feature-request-claimable-bankable-quota-resets-with-an-expiration-date/212144",
       "published_at": "2026-12-10T20:26:56.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-49195f386088",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Gemini Lineup Feedback & Feature Request",
-      "summary": "I use Google models (including in Antigravity) for daily development and automation — in terms of price, rate limits, and quality, this is currently the best stack on the market. Neon (5+/5): My main daily driver. High…",
-      "url": "https://discuss.ai.google.dev/t/gemini-lineup-feedback-feature-request/212142",
-      "published_at": "2026-12-10T20:10:52.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
