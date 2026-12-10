@@ -5,7 +5,7 @@
   <subtitle>Independent community tracker for model specs, chronicle diffs, quotas, and official releases.</subtitle>
   <link href="https://modelcraft.dev/feed.atom" rel="self" type="application/atom+xml" />
   <link href="https://modelcraft.dev" rel="alternate" type="text/html" />
-  <updated>2026-12-10T23:15:05.876Z</updated>
+  <updated>2026-12-10T23:22:26.796Z</updated>
   <author>
     <name>ModelCraft Community (Independent, not affiliated with Google)</name>
   </author>
@@ -13,7 +13,7 @@
     <id>https://modelcraft.dev/updates#devblog-16eff82eabb1</id>
     <title>Securing machine-to-machine access to Gemini Enterprise agents</title>
     <link href="https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/" rel="alternate" />
-    <updated>2026-12-10T23:15:06.481Z</updated>
+    <updated>2026-12-10T23:22:27.409Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…</summary>
   </entry>
@@ -21,7 +21,7 @@
     <id>https://modelcraft.dev/updates#devblog-6787b7db3b94</id>
     <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
     <link href="https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/" rel="alternate" />
-    <updated>2026-12-10T23:15:06.481Z</updated>
+    <updated>2026-12-10T23:22:27.409Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…</summary>
   </entry>
@@ -29,7 +29,7 @@
     <id>https://modelcraft.dev/updates#claude-code-releases-705d18fb3c9f</id>
     <title>Anthropic Claude Code Releases: v2.1.345</title>
     <link href="https://github.com/anthropics/claude-code/releases.atom" rel="alternate" />
-    <updated>2026-12-10T23:15:06.058Z</updated>
+    <updated>2026-12-10T23:22:26.882Z</updated>
     <category term="release" />
     <summary type="text">[anthropic · release · official] What&apos;s changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don&apos;t run again Added Shift-click to select text in fullscreen mode without dragging. Clic…</summary>
   </entry>
@@ -37,7 +37,7 @@
     <id>https://modelcraft.dev/updates#codex-cli-releases-6b522d124dcf</id>
     <title>OpenAI Codex Releases: rust-v0.179.0-alpha.1</title>
     <link href="https://github.com/openai/codex/releases.atom" rel="alternate" />
-    <updated>2026-12-10T23:15:06.058Z</updated>
+    <updated>2026-12-10T23:22:26.881Z</updated>
     <category term="release" />
     <summary type="text">[openai · release · official] Release 0.179.0-alpha.1</summary>
   </entry>
@@ -45,7 +45,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-90927b447d50</id>
     <title>Antigravity App v2.39.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.39.0" rel="alternate" />
-    <updated>2026-12-10T23:15:06.056Z</updated>
+    <updated>2026-12-10T23:22:26.880Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -53,7 +53,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-1b8ca23820a6</id>
     <title>Antigravity App v2.38.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.38.0" rel="alternate" />
-    <updated>2026-12-10T23:15:06.056Z</updated>
+    <updated>2026-12-10T23:22:26.880Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -61,7 +61,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-eaec98879157</id>
     <title>Antigravity App v2.37.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.37.0" rel="alternate" />
-    <updated>2026-12-10T23:15:06.056Z</updated>
+    <updated>2026-12-10T23:22:26.880Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -69,7 +69,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-a860694e8a03</id>
     <title>Antigravity App v2.36.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.36.0" rel="alternate" />
-    <updated>2026-12-10T23:15:06.056Z</updated>
+    <updated>2026-12-10T23:22:26.880Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -77,73 +77,17 @@
     <id>https://modelcraft.dev/updates#npm-cli-06e54892aa7b</id>
     <title>@google/gemini-cli v0.73.0 (npm latest)</title>
     <link href="https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0" rel="alternate" />
-    <updated>2026-12-10T23:15:06.047Z</updated>
+    <updated>2026-12-10T23:22:26.871Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemma-4-26b-a4b-it</id>
-    <title>Gemini API catalog lists Gemma 4 26B A4B IT (gemma-4-26b-a4b-it)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=262144, output=32768.</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemma-4-31b-it</id>
-    <title>Gemini API catalog lists Gemma 4 31B IT (gemma-4-31b-it)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=262144, output=32768.</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemini-flash-latest</id>
-    <title>Gemini API catalog lists Gemini Flash Latest (gemini-flash-latest)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=1048576, output=65536.</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemini-flash-lite-latest</id>
-    <title>Gemini API catalog lists Gemini Flash-Lite Latest (gemini-flash-lite-latest)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=1048576, output=65536.</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemini-pro-latest</id>
-    <title>Gemini API catalog lists Gemini Pro Latest (gemini-pro-latest)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=1048576, output=65536.</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemini-2-5-flash-lite</id>
-    <title>Gemini API catalog lists Gemini 2.5 Flash-Lite (gemini-2.5-flash-lite)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=1048576, output=65536.</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemini-2-5-flash-image</id>
-    <title>Gemini API catalog lists Nano Banana (gemini-2.5-flash-image)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=32768, output=32768.</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#api-model-gemini-3-flash-preview</id>
-    <title>Gemini API catalog lists Gemini 3 Flash Preview (gemini-3-flash-preview)</title>
-    <link href="https://ai.google.dev/gemini-api/docs/models" rel="alternate" />
-    <updated>2026-12-10T23:15:05.876Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Detected via /v1beta/models: input=1048576, output=65536.</summary>
+    <id>https://modelcraft.dev/updates#forum-agy-0c2573e9b119</id>
+    <title>[HELP] Gemini models are gone from model selector</title>
+    <link href="https://discuss.ai.google.dev/t/help-gemini-models-are-gone-from-model-selector/212168" rel="alternate" />
+    <updated>2026-12-10T23:18:21.000Z</updated>
+    <category term="forum" />
+    <summary type="text">[antigravity · forum · community] I have google pro plan and I am on mac os 12 with antigravity 2.10 and it has been working fine until now. I have tried all I could to fix this and I just cant. I sign into the same account on another computer and it wo…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#forum-agy-4327990969ca</id>
@@ -184,14 +128,6 @@
     <updated>2026-12-10T21:33:51.000Z</updated>
     <category term="forum" />
     <summary type="text">[antigravity · forum · community] I’m trying out Gemini Enterprise with a pay-as-you-go plan. The plan has a positive balance, the license is issued to my account and I can select any model, including Gemini 4 Neon in the agy CLI. However, only the firs…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-874214bdc301</id>
-    <title>HTTP 403 Forbidden (ÜberProxy Error Code 69) — Antigravity routing external users to .sandbox.googleapis.com</title>
-    <link href="https://discuss.ai.google.dev/t/http-403-forbidden-uberproxy-error-code-69-antigravity-routing-external-users-to-sandbox-googleapis-com/212146" rel="alternate" />
-    <updated>2026-12-10T20:43:00.000Z</updated>
-    <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hello team, I am unable to execute any prompts on Antigravity (both Web UI and Desktop Hub versions 2.38.0 and 2.39.0 ). Every request terminates immediately with HTTP 403 Forbidden (ÜberProxy Error Code 69: Sandbox Ser…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#gh-cli-d8bf73cef72f</id>
@@ -248,5 +184,69 @@
     <updated>2026-12-08T22:45:44.000Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] What&apos;s Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#gh-cli-328a21ac8a0c</id>
+    <title>gemini-cli Release v0.74.0-preview.0</title>
+    <link href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0" rel="alternate" />
+    <updated>2026-12-08T22:33:52.000Z</updated>
+    <category term="release" />
+    <summary type="text">[google · release · official] What&apos;s Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(d…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#aiblog-c876d96cc3a8</id>
+    <title>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
+    <link href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/" rel="alternate" />
+    <updated>2026-12-08T17:00:00.000Z</updated>
+    <category term="blog" />
+    <summary type="text">[google · blog · official] Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#gem-ent-8c1cb5fedc6c</id>
+    <title>December 08, 2026</title>
+    <link href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_08_2026" rel="alternate" />
+    <updated>2026-12-08T08:00:00.000Z</updated>
+    <category term="release" />
+    <summary type="text">[google · release · official] v1 Feature Gemini Enterprise: Plugin and marketplace controls for Google Antigravity As a Gemini Enterprise administrator, you can control access to Google Antigravity agent plugins and the plugin marketplace in the Goo…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#pypi-3e785091f085</id>
+    <title>google-genai Python SDK 3.8.0</title>
+    <link href="https://pypi.org/project/google-genai/3.8.0/" rel="alternate" />
+    <updated>2026-12-08T03:14:16.000Z</updated>
+    <category term="release" />
+    <summary type="text">[google · release · official] GenAI Python SDK</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#gh-cli-9b744c212d10</id>
+    <title>gemini-cli Release v0.73.0-nightly.20261208.g1de1add13</title>
+    <link href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13" rel="alternate" />
+    <updated>2026-12-08T01:25:09.000Z</updated>
+    <category term="release" />
+    <summary type="text">[google · release · official] What&apos;s Changed chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in #30629 Full Changelog : v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#aistudio-cl-467353492de0</id>
+    <title>Managed Agents Dashboard in Google AI Studio (December 8, 2026)</title>
+    <link href="https://aistudio.google.com/docs/changelog#12-08-2026" rel="alternate" />
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <category term="model" />
+    <summary type="text">[google · model · official] Launched the</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#gem-ent-e0d26dfd295d</id>
+    <title>December 07, 2026</title>
+    <link href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_07_2026" rel="alternate" />
+    <updated>2026-12-07T08:00:00.000Z</updated>
+    <category term="release" />
+    <summary type="text">[google · release · official] v1 Feature Gemini Enterprise: Monitor AI developer tools with the Developer tools metrics dashboard The Developer tools metrics dashboard in Gemini Enterprise is generally available (GA) with a three-tab layout to monit…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#vertex-eed0092b7880</id>
+    <title>December 07, 2026</title>
+    <link href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_07_2026" rel="alternate" />
+    <updated>2026-12-07T08:00:00.000Z</updated>
+    <category term="model" />
+    <summary type="text">[google · model · official] Colab Enterprise Security A Path Traversal vulnerability in Git branch handling was discovered and fixed in BigQuery Studio, Colab Enterprise, and Dataform. For more information, see the GCP-2026-092 security bulletin.</summary>
   </entry>
 </feed>
