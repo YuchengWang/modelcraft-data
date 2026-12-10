@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-09T22:42:22.817Z",
+  "generated_at": "2026-12-10T11:11:56.763Z",
   "total_count": 52,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-09T22:42:23.404Z",
+      "published_at": "2026-12-10T11:11:57.277Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-09T22:42:23.404Z",
+      "published_at": "2026-12-10T11:11:57.277Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-09T22:42:22.880Z",
+      "published_at": "2026-12-10T11:11:56.871Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-09T22:42:22.880Z",
+      "published_at": "2026-12-10T11:11:56.871Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-09T22:42:22.880Z",
+      "published_at": "2026-12-10T11:11:56.871Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-09T22:42:22.880Z",
+      "published_at": "2026-12-10T11:11:56.871Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -89,10 +89,114 @@
       "severity": "normal",
       "trust_level": "official",
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
-      "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.73.0-nightly.20261209.g47337ee16.",
+      "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-09T22:42:22.871Z",
+      "published_at": "2026-12-10T11:11:56.862Z",
       "source": "npm Registry"
+    },
+    {
+      "id": "forum-agy-6d236fe6c329",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Stuck in \"Further action is required\" loop after verification, Cloud Shell, reinstall (Windows, Pro student)",
+      "summary": "Antigravity stuck in “Further action is required” loop (Windows, Pro student account) Hello Antigravity team, I am stuck in the “Further action is required to use Antigravity. Please verify your account, then sign in ag…",
+      "url": "https://discuss.ai.google.dev/t/stuck-in-further-action-is-required-loop-after-verification-cloud-shell-reinstall-windows-pro-student/211996",
+      "published_at": "2026-12-10T11:10:18.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-458485b89636",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "(Ultra user) Gemini 4 Carbon quota is like new free version anymore. ITS NOT FAIR!",
+      "summary": "I’m google one ultra user. I was using it all day before December 1. Now I’m using it like ı was free version user. In a couple of minutes its quota is finishing and i’am waiting for one week and my work is stoping in t…",
+      "url": "https://discuss.ai.google.dev/t/ultra-user-gemini-4-carbon-quota-is-like-new-free-version-anymore-its-not-fair/211995",
+      "published_at": "2026-12-10T11:08:24.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-d1b22bc52649",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "[Paid Google AI Pro] Antigravity ToS Appeal Pending 3 Weeks – Requesting Review",
+      "summary": "Hi Google Antigravity Team, My Antigravity access has been disabled with a 403 Terms of Service error, and my appeal has been pending for 3 weeks with no update. Subscription: Active Paid Google AI Pro Error ID: 1fb5527…",
+      "url": "https://discuss.ai.google.dev/t/paid-google-ai-pro-antigravity-tos-appeal-pending-3-weeks-requesting-review/211994",
+      "published_at": "2026-12-10T10:57:18.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-3957f350833d",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Antigravity IDE: phone verification never completes (Pakistan)",
+      "summary": "Antigravity shows “Further action is required to use Antigravity.” I clicked Verify, scanned the QR code and sent the SMS once, unedited, to 9597002 from my SIM. I waited 30 minutes, but the page stayed on “This may tak…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-ide-phone-verification-never-completes-pakistan/211992",
+      "published_at": "2026-12-10T10:50:39.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-669b17fcda86",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "[Bug] Google AI Pro · Gemini 4 Neon Medium 5-hour quota hit 0% after two messages",
+      "summary": "Hi Google Antigravity team, I am a Google AI Pro subscriber experiencing a severe and abnormal quota drain on the Gemini Models group, similar to the recent early-December reports. On December 10, 2026 at 09:41:23 UTC,…",
+      "url": "https://discuss.ai.google.dev/t/bug-google-ai-pro-gemini-4-neon-medium-5-hour-quota-hit-0-after-two-messages/211984",
+      "published_at": "2026-12-10T10:17:49.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-53321ed2bd41",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Google AI Pro Subscriber Unable to Access Antigravity CLI",
+      "summary": "Hi, I am writing to formally complain about an account eligibility issue with Antigravity CLI. I am a paying Google AI Pro subscriber, but I am repeatedly receiving the following error: My personal Google account is stu…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-pro-subscriber-unable-to-access-antigravity-cli/211975",
+      "published_at": "2026-12-10T09:49:04.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "gh-cli-d8bf73cef72f",
+      "provider": "google",
+      "product": "gemini-cli",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "gemini-cli Release v0.75.0-nightly.20261210.g35ffa2f5c",
+      "summary": "What's Changed chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in #30695 Changelog for v0.74.0-preview.0 by @gemini-cli-robot in #30693 Changelog for v0.73.0 by @gemini-cli-robot…",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "published_at": "2026-12-10T01:25:41.000Z",
+      "source": "GitHub Releases (google-gemini/gemini-cli)"
+    },
+    {
+      "id": "pypi-3834813491c9",
+      "provider": "google",
+      "product": "sdk",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "google-genai Python SDK 3.9.0",
+      "summary": "GenAI Python SDK",
+      "url": "https://pypi.org/project/google-genai/3.9.0/",
+      "published_at": "2026-12-10T00:04:04.000Z",
+      "source": "PyPI"
     },
     {
       "id": "aiblog-24af17d4f6e9",
@@ -106,84 +210,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "published_at": "2026-12-09T22:30:00.000Z",
       "source": "Google AI Blog"
-    },
-    {
-      "id": "forum-agy-d402eacb3091",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Antigravity 2.39.0 Windows — OAuth succeeds, loadCodeAssist returns ineligible after revoke+retry, please re-provision",
-      "summary": "Hello Antigravity team, Sign-in cannot complete on Windows, Antigravity 2.39.0 (latest; updater: “Up to date (2.39.0)”). Personal Google Account, previously working. Two reproduced attempts (2026-12-10, UTC+7), language…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-2-39-0-windows-oauth-succeeds-loadcodeassist-returns-ineligible-after-revoke-retry-please-re-provision/211702",
-      "published_at": "2026-12-09T22:24:28.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-f283a9003b05",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Desktop 2.39.0 (Windows): OAuth succeeds but sign-in always returns \"Further action is required\" (ineligible)",
-      "summary": "Hi team, I can’t sign in to the Antigravity desktop app on Windows. OAuth completes, but the app always returns to the “Further action is required to use Antigravity” screen. Environment: App: Antigravity 2.39.0, Window…",
-      "url": "https://discuss.ai.google.dev/t/desktop-2-39-0-windows-oauth-succeeds-but-sign-in-always-returns-further-action-is-required-ineligible/211698",
-      "published_at": "2026-12-09T22:17:27.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-fad0ff101a7b",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Summary Antigravity's internal browser agent (agentBrowser) fails to render or inspect any web pages when running inside the /Applications/Gemini.app embedded panel (surface=\"hub\"…",
-      "summary": "Summary Antigravity’s internal browser agent ( agentBrowser ) fails to render or inspect any web pages when running inside the /Applications/Gemini.app embedded panel ( surface=\"hub\" ), throwing ISOLATED_WORLD_UNAVAILAB…",
-      "url": "https://discuss.ai.google.dev/t/summary-antigravitys-internal-browser-agent-agentbrowser-fails-to-render-or-inspect-any-web-pages-when-running-inside-the-applications-gemini-app-embedded-panel-surface-hub-throwing-isolated-world-unavailable-on-every-navigation-attempt-enviro/211690",
-      "published_at": "2026-12-09T21:50:47.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-5cd2f031c267",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "[Bug Report] Account status desync: Portal says \"Your access to Antigravity is active\", but client and web still show suspension",
-      "summary": "Hello Google Antigravity Team, I am reporting a backend status synchronization bug on my account. The Issue: When I open the Antigravity portal, it explicitly states: “Your access to Antigravity is active on this accoun…",
-      "url": "https://discuss.ai.google.dev/t/bug-report-account-status-desync-portal-says-your-access-to-antigravity-is-active-but-client-and-web-still-show-suspension/211688",
-      "published_at": "2026-12-09T21:23:42.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-ee3b592926a5",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Stuck in \"Further action is required / Complete verification\" loop",
-      "summary": "Hello Antigravity Team, I am currently locked out of my Google Antigravity IDE due to the known verification loop. Every time I log in, I get the message “Further action is required to use Antigravity” followed by “Comp…",
-      "url": "https://discuss.ai.google.dev/t/stuck-in-further-action-is-required-complete-verification-loop/211680",
-      "published_at": "2026-12-09T20:52:02.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-09c5a3d5dc52",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "[Bug] Google AI Pro (v2.39.0): Claude Opus 5.5 (Medium) drained 100% of 5-hour quota in ~15 seconds & locked baseline quota until Dec 16",
-      "summary": "Summary: While running a short CLI build and smoke-test step in Antigravity, my 5-hour Claude/GPT quota dropped from 100% to 0% in roughly 15 seconds on Claude Opus 5.5 (Medium) , throwing Error Third-party quota reache…",
-      "url": "https://discuss.ai.google.dev/t/bug-google-ai-pro-v2-39-0-claude-opus-5-5-medium-drained-100-of-5-hour-quota-in-15-seconds-locked-baseline-quota-until-dec-16/211679",
-      "published_at": "2026-12-09T20:37:28.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
     },
     {
       "id": "gem-ent-a188d1bb0102",
@@ -327,19 +353,6 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_07_2026",
       "published_at": "2026-12-07T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
-    },
-    {
-      "id": "gh-cli-7ec0d5bc78f6",
-      "provider": "google",
-      "product": "gemini-cli",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "gemini-cli Release v0.73.0-nightly.20261207.g8ba1fdb29",
-      "summary": "Full Changelog : v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
-      "published_at": "2026-12-07T01:17:52.000Z",
-      "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
       "id": "gem-ent-32993381311c",
@@ -586,19 +599,6 @@
       "summary": "GenAI Python SDK",
       "url": "https://pypi.org/project/google-genai/3.6.1/",
       "published_at": "2026-11-18T22:18:46.000Z",
-      "source": "PyPI"
-    },
-    {
-      "id": "pypi-8b6473d1654a",
-      "provider": "google",
-      "product": "sdk",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "google-genai Python SDK 3.5.0",
-      "summary": "GenAI Python SDK",
-      "url": "https://pypi.org/project/google-genai/3.5.0/",
-      "published_at": "2026-11-18T02:29:49.000Z",
       "source": "PyPI"
     },
     {
