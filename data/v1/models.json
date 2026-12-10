@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "catalog_revision": 1,
-  "generated_at": "2026-12-10T11:11:56.763Z",
+  "generated_at": "2026-12-10T21:42:50.928Z",
   "normalization_rules": {
     "rules_version": 1,
     "placeholder_prefixes": [
@@ -118,6 +118,28 @@
           "cached_ratio": 0.25,
           "output_per_1m_usd": 10,
           "tier": "high"
+        },
+        {
+          "match_any": [
+            "gpt-5",
+            "codex",
+            "o3"
+          ],
+          "input_per_1m_usd": 1.25,
+          "cached_ratio": 0.25,
+          "output_per_1m_usd": 10,
+          "tier": "high"
+        },
+        {
+          "match_any": [
+            "o4-mini",
+            "gpt-4.1-mini",
+            "gpt-4o-mini"
+          ],
+          "input_per_1m_usd": 0.4,
+          "cached_ratio": 0.25,
+          "output_per_1m_usd": 1.6,
+          "tier": "low"
         }
       ]
     }
@@ -127,6 +149,11 @@
       "id": "google",
       "name": "Google Gemini",
       "docs_url": "https://aistudio.google.com/docs/models"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "docs_url": "https://platform.openai.com/docs/models"
     },
     {
       "id": "antigravity",

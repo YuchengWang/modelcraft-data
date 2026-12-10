@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T11:11:56.763Z",
-  "total_count": 52,
+  "generated_at": "2026-12-10T21:42:50.928Z",
+  "total_count": 50,
   "items": [
     {
       "id": "devblog-16eff82eabb1",
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-10T11:11:57.277Z",
+      "published_at": "2026-12-10T21:42:51.398Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-10T11:11:57.277Z",
+      "published_at": "2026-12-10T21:42:51.398Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-10T11:11:56.871Z",
+      "published_at": "2026-12-10T21:42:50.971Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-10T11:11:56.871Z",
+      "published_at": "2026-12-10T21:42:50.971Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-10T11:11:56.871Z",
+      "published_at": "2026-12-10T21:42:50.971Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-10T11:11:56.871Z",
+      "published_at": "2026-12-10T21:42:50.971Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,85 +91,85 @@
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-10T11:11:56.862Z",
+      "published_at": "2026-12-10T21:42:50.965Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-6d236fe6c329",
+      "id": "forum-agy-04a329298ab0",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Stuck in \"Further action is required\" loop after verification, Cloud Shell, reinstall (Windows, Pro student)",
-      "summary": "Antigravity stuck in “Further action is required” loop (Windows, Pro student account) Hello Antigravity team, I am stuck in the “Further action is required to use Antigravity. Please verify your account, then sign in ag…",
-      "url": "https://discuss.ai.google.dev/t/stuck-in-further-action-is-required-loop-after-verification-cloud-shell-reinstall-windows-pro-student/211996",
-      "published_at": "2026-12-10T11:10:18.000Z",
+      "title": "Google AI Pro Subscriber: Antigravity Suspended After Following Gemini's Official Setup Advice",
+      "summary": "I am an active Google AI Pro subscriber ( rluceac@gmail.com ) and my access to Google Antigravity was suspended for an alleged Terms of Service violation ( Error ID: 81b35b02-dadc-4223-9c44-f51c6f62a04c-1 ). This suspen…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-pro-subscriber-antigravity-suspended-after-following-geminis-official-setup-advice/212154",
+      "published_at": "2026-12-10T21:33:58.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-458485b89636",
+      "id": "forum-agy-ab75884e7bdf",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "(Ultra user) Gemini 4 Carbon quota is like new free version anymore. ITS NOT FAIR!",
-      "summary": "I’m google one ultra user. I was using it all day before December 1. Now I’m using it like ı was free version user. In a couple of minutes its quota is finishing and i’am waiting for one week and my work is stoping in t…",
-      "url": "https://discuss.ai.google.dev/t/ultra-user-gemini-4-carbon-quota-is-like-new-free-version-anymore-its-not-fair/211995",
-      "published_at": "2026-12-10T11:08:24.000Z",
+      "title": "Gemini Enterprise pay-as-you-go plan is giving 429 RESOURCE_EXHAUSTED (LLM_OVERLOADED)",
+      "summary": "I’m trying out Gemini Enterprise with a pay-as-you-go plan. The plan has a positive balance, the license is issued to my account and I can select any model, including Gemini 4 Neon in the agy CLI. However, only the firs…",
+      "url": "https://discuss.ai.google.dev/t/gemini-enterprise-pay-as-you-go-plan-is-giving-429-resource-exhausted-llm-overloaded/212153",
+      "published_at": "2026-12-10T21:33:51.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-d1b22bc52649",
+      "id": "forum-agy-874214bdc301",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Paid Google AI Pro] Antigravity ToS Appeal Pending 3 Weeks – Requesting Review",
-      "summary": "Hi Google Antigravity Team, My Antigravity access has been disabled with a 403 Terms of Service error, and my appeal has been pending for 3 weeks with no update. Subscription: Active Paid Google AI Pro Error ID: 1fb5527…",
-      "url": "https://discuss.ai.google.dev/t/paid-google-ai-pro-antigravity-tos-appeal-pending-3-weeks-requesting-review/211994",
-      "published_at": "2026-12-10T10:57:18.000Z",
+      "title": "HTTP 403 Forbidden (ÜberProxy Error Code 69) — Antigravity routing external users to .sandbox.googleapis.com",
+      "summary": "Hello team, I am unable to execute any prompts on Antigravity (both Web UI and Desktop Hub versions 2.38.0 and 2.39.0 ). Every request terminates immediately with HTTP 403 Forbidden (ÜberProxy Error Code 69: Sandbox Ser…",
+      "url": "https://discuss.ai.google.dev/t/http-403-forbidden-uberproxy-error-code-69-antigravity-routing-external-users-to-sandbox-googleapis-com/212146",
+      "published_at": "2026-12-10T20:43:00.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-3957f350833d",
+      "id": "forum-agy-9065652f613d",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity IDE: phone verification never completes (Pakistan)",
-      "summary": "Antigravity shows “Further action is required to use Antigravity.” I clicked Verify, scanned the QR code and sent the SMS once, unedited, to 9597002 from my SIM. I waited 30 minutes, but the page stayed on “This may tak…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-ide-phone-verification-never-completes-pakistan/211992",
-      "published_at": "2026-12-10T10:50:39.000Z",
+      "title": "[Feature Request/ Bug Fix] Be able to prompt with just a screenshot, no text",
+      "summary": "Sometimes for a follow up for a previous prompt, I just wanna send a screenshot. For example the model will ask “How did that look?” In agy you have to type something along side it, you can’t just send an image. In othe…",
+      "url": "https://discuss.ai.google.dev/t/feature-request-bug-fix-be-able-to-prompt-with-just-a-screenshot-no-text/212145",
+      "published_at": "2026-12-10T20:30:43.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-669b17fcda86",
+      "id": "forum-agy-fbd341ec78e0",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug] Google AI Pro · Gemini 4 Neon Medium 5-hour quota hit 0% after two messages",
-      "summary": "Hi Google Antigravity team, I am a Google AI Pro subscriber experiencing a severe and abnormal quota drain on the Gemini Models group, similar to the recent early-December reports. On December 10, 2026 at 09:41:23 UTC,…",
-      "url": "https://discuss.ai.google.dev/t/bug-google-ai-pro-gemini-4-neon-medium-5-hour-quota-hit-0-after-two-messages/211984",
-      "published_at": "2026-12-10T10:17:49.000Z",
+      "title": "Feature Request: Claimable / Bankable Quota Resets with an Expiration Date",
+      "summary": "Hi Antigravity team and community, I’d like to suggest an improvement to how quota resets work—especially during global resets or overlapping reset windows. The Problem When a global reset happens close to a user’s regu…",
+      "url": "https://discuss.ai.google.dev/t/feature-request-claimable-bankable-quota-resets-with-an-expiration-date/212144",
+      "published_at": "2026-12-10T20:26:56.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-53321ed2bd41",
+      "id": "forum-agy-49195f386088",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Google AI Pro Subscriber Unable to Access Antigravity CLI",
-      "summary": "Hi, I am writing to formally complain about an account eligibility issue with Antigravity CLI. I am a paying Google AI Pro subscriber, but I am repeatedly receiving the following error: My personal Google account is stu…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-pro-subscriber-unable-to-access-antigravity-cli/211975",
-      "published_at": "2026-12-10T09:49:04.000Z",
+      "title": "Gemini Lineup Feedback & Feature Request",
+      "summary": "I use Google models (including in Antigravity) for daily development and automation — in terms of price, rate limits, and quality, this is currently the best stack on the market. Neon (5+/5): My main daily driver. High…",
+      "url": "https://discuss.ai.google.dev/t/gemini-lineup-feedback-feature-request/212142",
+      "published_at": "2026-12-10T20:10:52.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
@@ -197,6 +197,19 @@
       "url": "https://pypi.org/project/google-genai/3.9.0/",
       "published_at": "2026-12-10T00:04:04.000Z",
       "source": "PyPI"
+    },
+    {
+      "id": "aistudio-cl-943fc90cc12e",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini Transcribe 1 (`gemini-transcribe-1`) (December 10, 2026)",
+      "summary": "Released",
+      "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "source": "Google AI Studio Changelog"
     },
     {
       "id": "aiblog-24af17d4f6e9",
@@ -394,19 +407,6 @@
       "source": "Google AI Blog"
     },
     {
-      "id": "aiblog-3a538bff3816",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published_at": "2026-12-03T14:00:00.000Z",
-      "source": "Google AI Blog"
-    },
-    {
       "id": "vertex-866b9a5f5462",
       "provider": "google",
       "product": "vertex-ai",
@@ -459,19 +459,6 @@
       "source": "Vertex AI Release Notes"
     },
     {
-      "id": "aistudio-cl-2c04338761c3",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Gemini 4 Live (`gemini-4-live`) (December 2, 2026)",
-      "summary": "Released",
-      "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "source": "Google AI Studio Changelog"
-    },
-    {
       "id": "vertex-f7890a167317",
       "provider": "google",
       "product": "vertex-ai",
@@ -483,19 +470,6 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_01_2026",
       "published_at": "2026-12-01T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
-    },
-    {
-      "id": "aiblog-4fa80021a48c",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "published_at": "2026-11-30T17:00:00.000Z",
-      "source": "Google AI Blog"
     },
     {
       "id": "vertex-5c800449b595",
