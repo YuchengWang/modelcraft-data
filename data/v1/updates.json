@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T22:55:33.316Z",
-  "total_count": 52,
+  "generated_at": "2026-12-10T23:15:05.876Z",
+  "total_count": 60,
   "items": [
     {
       "id": "devblog-16eff82eabb1",
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-10T22:55:33.962Z",
+      "published_at": "2026-12-10T23:15:06.481Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-10T22:55:33.962Z",
+      "published_at": "2026-12-10T23:15:06.481Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.345",
       "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Clic…",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-10T22:55:33.426Z",
+      "published_at": "2026-12-10T23:15:06.058Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -52,7 +52,7 @@
       "title": "OpenAI Codex Releases: rust-v0.179.0-alpha.1",
       "summary": "Release 0.179.0-alpha.1",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-10T22:55:33.426Z",
+      "published_at": "2026-12-10T23:15:06.058Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-10T22:55:33.424Z",
+      "published_at": "2026-12-10T23:15:06.056Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-10T22:55:33.424Z",
+      "published_at": "2026-12-10T23:15:06.056Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-10T22:55:33.424Z",
+      "published_at": "2026-12-10T23:15:06.056Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.36.0 official release",
       "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-10T22:55:33.424Z",
+      "published_at": "2026-12-10T23:15:06.056Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,8 +117,112 @@
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261210.g35ffa2f5c.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-10T22:55:33.412Z",
+      "published_at": "2026-12-10T23:15:06.047Z",
       "source": "npm Registry"
+    },
+    {
+      "id": "api-model-gemma-4-26b-a4b-it",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Gemma 4 26B A4B IT (gemma-4-26b-a4b-it)",
+      "summary": "Detected via /v1beta/models: input=262144, output=32768.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
+    },
+    {
+      "id": "api-model-gemma-4-31b-it",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Gemma 4 31B IT (gemma-4-31b-it)",
+      "summary": "Detected via /v1beta/models: input=262144, output=32768.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
+    },
+    {
+      "id": "api-model-gemini-flash-latest",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Gemini Flash Latest (gemini-flash-latest)",
+      "summary": "Detected via /v1beta/models: input=1048576, output=65536.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
+    },
+    {
+      "id": "api-model-gemini-flash-lite-latest",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Gemini Flash-Lite Latest (gemini-flash-lite-latest)",
+      "summary": "Detected via /v1beta/models: input=1048576, output=65536.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
+    },
+    {
+      "id": "api-model-gemini-pro-latest",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Gemini Pro Latest (gemini-pro-latest)",
+      "summary": "Detected via /v1beta/models: input=1048576, output=65536.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
+    },
+    {
+      "id": "api-model-gemini-2-5-flash-lite",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Gemini 2.5 Flash-Lite (gemini-2.5-flash-lite)",
+      "summary": "Detected via /v1beta/models: input=1048576, output=65536.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
+    },
+    {
+      "id": "api-model-gemini-2-5-flash-image",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Nano Banana (gemini-2.5-flash-image)",
+      "summary": "Detected via /v1beta/models: input=32768, output=32768.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
+    },
+    {
+      "id": "api-model-gemini-3-flash-preview",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Gemini API catalog lists Gemini 3 Flash Preview (gemini-3-flash-preview)",
+      "summary": "Detected via /v1beta/models: input=1048576, output=65536.",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "published_at": "2026-12-10T23:15:05.876Z",
+      "source": "Gemini API /v1beta/models"
     },
     {
       "id": "forum-agy-4327990969ca",

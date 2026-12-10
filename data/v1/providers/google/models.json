@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T22:55:33.316Z",
+  "generated_at": "2026-12-10T23:15:05.876Z",
   "providers": [
     {
       "id": "google",
@@ -135,7 +135,8 @@
           "available": true,
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
-          "missing_streak": 0
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -295,7 +296,8 @@
           "available": true,
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
-          "missing_streak": 0
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -446,7 +448,8 @@
           "available": true,
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
-          "missing_streak": 0
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -725,7 +728,8 @@
           "available": true,
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
-          "missing_streak": 0
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -970,7 +974,8 @@
           "available": true,
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
-          "missing_streak": 0
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -1938,6 +1943,3024 @@
           "official_source_url": "https://aistudio.google.com/docs/models"
         }
       ]
+    },
+    {
+      "id": "gemma-4-26b-a4b-it",
+      "provider": "google",
+      "api_model_id": "gemma-4-26b-a4b-it",
+      "aliases": [],
+      "display_name": "Gemma 4 26B A4B IT",
+      "family": "Gemma",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemma 4 26B A4B IT",
+      "specs": {
+        "context_window_tokens": 262144,
+        "max_output_tokens": 32768,
+        "supports_thinking": true,
+        "thinking_levels": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "balanced",
+        "reasoning_tier": "high",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0,
+        "output_per_1m_usd": 0,
+        "cached_input_per_1m_usd": 0,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "medium",
+        "relative_weight": 1.5,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 3,
+        "quick_qa": 3
+      },
+      "best_for": [
+        "Auto-detected Gemma workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemma-4-26b-a4b-it via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemma-4-31b-it",
+      "provider": "google",
+      "api_model_id": "gemma-4-31b-it",
+      "aliases": [],
+      "display_name": "Gemma 4 31B IT",
+      "family": "Gemma",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemma 4 31B IT",
+      "specs": {
+        "context_window_tokens": 262144,
+        "max_output_tokens": 32768,
+        "supports_thinking": true,
+        "thinking_levels": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "balanced",
+        "reasoning_tier": "high",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0,
+        "output_per_1m_usd": 0,
+        "cached_input_per_1m_usd": 0,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "medium",
+        "relative_weight": 1.5,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 3,
+        "quick_qa": 3
+      },
+      "best_for": [
+        "Auto-detected Gemma workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemma-4-31b-it via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-flash-latest",
+      "provider": "google",
+      "api_model_id": "gemini-flash-latest",
+      "aliases": [],
+      "display_name": "Gemini Flash Latest",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Latest release of Gemini Flash",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-flash-latest via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-flash-lite-latest",
+      "provider": "google",
+      "api_model_id": "gemini-flash-lite-latest",
+      "aliases": [],
+      "display_name": "Gemini Flash-Lite Latest",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Latest release of Gemini Flash-Lite",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.3,
+        "output_per_1m_usd": 2.5,
+        "cached_input_per_1m_usd": 0.03,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-flash-lite-latest via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-pro-latest",
+      "provider": "google",
+      "api_model_id": "gemini-pro-latest",
+      "aliases": [],
+      "display_name": "Gemini Pro Latest",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Latest release of Gemini Pro",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.2,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-pro-latest via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "provider": "google",
+      "api_model_id": "gemini-2.5-flash-lite",
+      "aliases": [
+        "gemini-2-5-flash-lite"
+      ],
+      "display_name": "Gemini 2.5 Flash-Lite",
+      "family": "Gemini 2",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Stable version of Gemini 2.5 Flash-Lite, released in July of 2025",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.1,
+        "output_per_1m_usd": 0.4,
+        "cached_input_per_1m_usd": 0.01,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 2 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-2.5-flash-lite via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-2.5-flash-image",
+      "provider": "google",
+      "api_model_id": "gemini-2.5-flash-image",
+      "aliases": [
+        "gemini-2-5-flash-image"
+      ],
+      "display_name": "Nano Banana",
+      "family": "Gemini 2",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 2.5 Flash Preview Image",
+      "specs": {
+        "context_window_tokens": 32768,
+        "max_output_tokens": 32768,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.1,
+        "output_per_1m_usd": 0.4,
+        "cached_input_per_1m_usd": 0.01,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-2.5-flash-lite. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 2 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-2.5-flash-image via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3-flash-preview",
+      "provider": "google",
+      "api_model_id": "gemini-3-flash-preview",
+      "aliases": [],
+      "display_name": "Gemini 3 Flash Preview",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3 Flash Preview",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.5,
+        "output_per_1m_usd": 3,
+        "cached_input_per_1m_usd": 0.05,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3-flash-preview via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.1-pro-preview",
+      "provider": "google",
+      "api_model_id": "gemini-3.1-pro-preview",
+      "aliases": [
+        "gemini-3-1-pro-preview"
+      ],
+      "display_name": "Gemini 3.1 Pro Preview",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.1 Pro Preview",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.2,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.1-pro-preview via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.1-pro-preview-customtools",
+      "provider": "google",
+      "api_model_id": "gemini-3.1-pro-preview-customtools",
+      "aliases": [
+        "gemini-3-1-pro-preview-customtools"
+      ],
+      "display_name": "Gemini 3.1 Pro Preview Custom Tools",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.1 Pro Preview optimized for custom tool usage",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.2,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.1-pro-preview-customtools via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.1-flash-lite-preview",
+      "provider": "google",
+      "api_model_id": "gemini-3.1-flash-lite-preview",
+      "aliases": [
+        "gemini-3-1-flash-lite-preview"
+      ],
+      "display_name": "Gemini 3.1 Flash Lite Preview",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.1 Flash Lite Preview",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.25,
+        "output_per_1m_usd": 1.5,
+        "cached_input_per_1m_usd": 0.025,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.1-flash-lite-preview via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3-pro-image-preview",
+      "provider": "google",
+      "api_model_id": "gemini-3-pro-image-preview",
+      "aliases": [],
+      "display_name": "Nano Banana Pro",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3 Pro Image Preview",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 32768,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.2,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-3.1-pro-preview. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3-pro-image-preview via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3-pro-image",
+      "provider": "google",
+      "api_model_id": "gemini-3-pro-image",
+      "aliases": [],
+      "display_name": "Nano Banana Pro",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3 Pro Image",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 32768,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.2,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-3.1-pro-preview. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3-pro-image via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "nano-banana-pro-preview",
+      "provider": "google",
+      "api_model_id": "nano-banana-pro-preview",
+      "aliases": [],
+      "display_name": "Nano Banana Pro",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3 Pro Image Preview",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 32768,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.2,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-pro-latest. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered nano-banana-pro-preview via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.1-flash-image-preview",
+      "provider": "google",
+      "api_model_id": "gemini-3.1-flash-image-preview",
+      "aliases": [
+        "gemini-3-1-flash-image-preview"
+      ],
+      "display_name": "Nano Banana 2",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.1 Flash Image Preview.",
+      "specs": {
+        "context_window_tokens": 65536,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.5,
+        "output_per_1m_usd": 7.5,
+        "cached_input_per_1m_usd": 0.15,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-3.8-flash. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.1-flash-image-preview via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.1-flash-image",
+      "provider": "google",
+      "api_model_id": "gemini-3.1-flash-image",
+      "aliases": [
+        "gemini-3-1-flash-image"
+      ],
+      "display_name": "Nano Banana 2",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.1 Flash Image.",
+      "specs": {
+        "context_window_tokens": 65536,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.5,
+        "output_per_1m_usd": 7.5,
+        "cached_input_per_1m_usd": 0.15,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-3.8-flash. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.1-flash-image via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.1-flash-lite-image",
+      "provider": "google",
+      "api_model_id": "gemini-3.1-flash-lite-image",
+      "aliases": [
+        "gemini-3-1-flash-lite-image"
+      ],
+      "display_name": "Nano Banana 2 Lite",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.1 Flash Lite Image.",
+      "specs": {
+        "context_window_tokens": 65536,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.1,
+        "output_per_1m_usd": 0.4,
+        "cached_input_per_1m_usd": 0.025,
+        "thinking_billed_as_output": false,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-3.5-flash-lite. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.1-flash-lite-image via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-nano-banana-2.1",
+      "provider": "google",
+      "api_model_id": "gemini-nano-banana-2.1",
+      "aliases": [
+        "gemini-nano-banana-2-1"
+      ],
+      "display_name": "Nano Banana 2.1",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini Nano Banana 2.1.",
+      "specs": {
+        "context_window_tokens": 65536,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-flash-latest. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-nano-banana-2.1 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "provider": "google",
+      "api_model_id": "gemini-nano-banana-3",
+      "aliases": [],
+      "display_name": "Nano Banana 3",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini Nano Banana 3.",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-flash-latest. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-nano-banana-3 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "provider": "google",
+      "api_model_id": "gemini-3.5-flash",
+      "aliases": [
+        "gemini-3-5-flash"
+      ],
+      "display_name": "Gemini 3.5 Flash",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.5 Flash",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.5,
+        "output_per_1m_usd": 9,
+        "cached_input_per_1m_usd": 0.15,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.5-flash via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-omni-flash-preview",
+      "provider": "google",
+      "api_model_id": "gemini-omni-flash-preview",
+      "aliases": [],
+      "display_name": "Gemini Omni Flash Preview",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini Omni Flash Preview",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.5,
+        "output_per_1m_usd": 9,
+        "cached_input_per_1m_usd": 0.375,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-omni-flash-preview via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-omni-1.1-flash",
+      "provider": "google",
+      "api_model_id": "gemini-omni-1.1-flash",
+      "aliases": [
+        "gemini-omni-1-1-flash"
+      ],
+      "display_name": "Gemini Omni 1.1 Flash",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini Omni 1.1 Flash",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.5,
+        "output_per_1m_usd": 9,
+        "cached_input_per_1m_usd": 0.375,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-omni-1.1-flash via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.5-transcribe",
+      "provider": "google",
+      "api_model_id": "gemini-3.5-transcribe",
+      "aliases": [
+        "gemini-3-5-transcribe"
+      ],
+      "display_name": "Gemini 3.5 Transcribe",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.5 Transcribe",
+      "specs": {
+        "context_window_tokens": 98304,
+        "max_output_tokens": 32768,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.5,
+        "output_per_1m_usd": 7.5,
+        "cached_input_per_1m_usd": 0.15,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-3.8-flash. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.5-transcribe via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "provider": "google",
+      "api_model_id": "gemini-3.7-flash",
+      "aliases": [
+        "gemini-3-7-flash"
+      ],
+      "display_name": "Gemini 3.7 Flash",
+      "family": "Gemini 3",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 3.7 Flash",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 3 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-3.7-flash via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-2.5-computer-use-preview-10-2025",
+      "provider": "google",
+      "api_model_id": "gemini-2.5-computer-use-preview-10-2025",
+      "aliases": [
+        "gemini-2-5-computer-use-preview-10-2025"
+      ],
+      "display_name": "Gemini 2.5 Computer Use Preview 10-2025",
+      "family": "Gemini 2",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini 2.5 Computer Use Preview 10-2025",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.25,
+        "output_per_1m_usd": 10,
+        "cached_input_per_1m_usd": 0.3125,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 2 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-2.5-computer-use-preview-10-2025 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "provider": "google",
+      "api_model_id": "gemini-transcribe-1",
+      "aliases": [],
+      "display_name": "Gemini Transcribe 1",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Gemini Transcribe 1",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-flash-latest. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-transcribe-1 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "antigravity-preview-05-2026",
+      "provider": "google",
+      "api_model_id": "antigravity-preview-05-2026",
+      "aliases": [],
+      "display_name": "Antigravity Agent Preview",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Preview release of Antigravity Agent (05-2026)",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": true,
+        "thinking_levels": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "balanced",
+        "reasoning_tier": "high",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.25,
+        "output_per_1m_usd": 10,
+        "cached_input_per_1m_usd": 0.3125,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated default fallback pricing. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "medium",
+        "relative_weight": 1.5,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 3,
+        "quick_qa": 3
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered antigravity-preview-05-2026 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "antigravity-preview-09-2026",
+      "provider": "google",
+      "api_model_id": "antigravity-preview-09-2026",
+      "aliases": [],
+      "display_name": "Antigravity Agent Preview",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Preview release of Antigravity Agent (09-2026)",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": true,
+        "thinking_levels": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "balanced",
+        "reasoning_tier": "high",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.25,
+        "output_per_1m_usd": 10,
+        "cached_input_per_1m_usd": 0.3125,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated default fallback pricing. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "medium",
+        "relative_weight": 1.5,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 3,
+        "quick_qa": 3
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered antigravity-preview-09-2026 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "antigravity-preview-latest",
+      "provider": "google",
+      "api_model_id": "antigravity-preview-latest",
+      "aliases": [],
+      "display_name": "Antigravity Agent Preview Latest",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Latest preview release of Antigravity Agent",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": true,
+        "thinking_levels": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "balanced",
+        "reasoning_tier": "high",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 1.25,
+        "output_per_1m_usd": 10,
+        "cached_input_per_1m_usd": 0.3125,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated default fallback pricing. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "medium",
+        "relative_weight": 1.5,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 3,
+        "quick_qa": 3
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered antigravity-preview-latest via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "deep-research-max-preview-04-2026",
+      "provider": "google",
+      "api_model_id": "deep-research-max-preview-04-2026",
+      "aliases": [],
+      "display_name": "Deep Research Max Preview (Apr-21-2026)",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Preview release (April 21st, 2026) of Deep Research Max",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": true,
+        "thinking_levels": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "balanced",
+        "reasoning_tier": "high",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.5,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "medium",
+        "relative_weight": 1.5,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 3,
+        "quick_qa": 3
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered deep-research-max-preview-04-2026 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "deep-research-preview-04-2026",
+      "provider": "google",
+      "api_model_id": "deep-research-preview-04-2026",
+      "aliases": [],
+      "display_name": "Deep Research Preview (Apr-21-2026)",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "preview",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-10T23:15:05.876Z",
+      "last_seen_in_api_at": "2026-12-10T23:15:05.876Z",
+      "missing_streak": 0,
+      "summary": "Preview release (April 21th, 2026) of Deep Research",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": true,
+        "thinking_levels": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "balanced",
+        "reasoning_tier": "high",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 12,
+        "cached_input_per_1m_usd": 0.5,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "medium",
+        "relative_weight": 1.5,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 3,
+        "quick_qa": 3
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change_type": "added",
+          "summary": "Auto-discovered deep-research-preview-04-2026 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "preview",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-10T23:15:05.876Z"
+        }
+      },
+      "verified_at": "2026-12-10T23:15:05.876Z"
     }
   ],
   "orchestrator_recipes": [
