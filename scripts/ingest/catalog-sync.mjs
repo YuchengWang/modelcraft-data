@@ -42,6 +42,14 @@ function inferFamily(apiModelId, provider) {
     if (m) return `Claude ${m[1]}`;
     return "Claude";
   }
+  if (provider === "openai") {
+    if (lower.includes("codex")) return "GPT Codex";
+    const gptm = lower.match(/gpt-(\d+(?:\.\d+)?)/);
+    if (gptm) return `GPT-${gptm[1]}`;
+    const om = lower.match(/\b(o\d+)\b/);
+    if (om) return om[1].toUpperCase();
+    return "OpenAI";
+  }
   const gm = lower.match(/gemini-(\d+)/);
   if (gm) return `Gemini ${gm[1]}`;
   if (lower.startsWith("gemma-")) return "Gemma";
@@ -49,11 +57,37 @@ function inferFamily(apiModelId, provider) {
   return "Gemini";
 }
 
-function inferEstimatedPricing(apiModelId, family, existingModels, fallbackRules) {
+function lookupLitellmPrice(candidates, litellmPrices) {
+  if (!litellmPrices || typeof litellmPrices !== "object") return null;
+  for (const raw of candidates) {
+    if (!raw) continue;
+    const key = String(raw).trim().toLowerCase();
+    if (litellmPrices[key]) return litellmPrices[key];
+  }
+  return null;
+}
+
+function inferEstimatedPricing(apiModelId, family, existingModels, fallbackRules, litellmPrice = null) {
   const lower = apiModelId.toLowerCase();
 
+  // 0. Prefer community-maintained LiteLLM price table when available (still marked estimated pending review)
+  if (litellmPrice && typeof litellmPrice.input_per_1m_usd === "number" && typeof litellmPrice.output_per_1m_usd === "number") {
+    return {
+      input_per_1m_usd: litellmPrice.input_per_1m_usd,
+      output_per_1m_usd: litellmPrice.output_per_1m_usd,
+      cached_input_per_1m_usd:
+        typeof litellmPrice.cached_input_per_1m_usd === "number"
+          ? litellmPrice.cached_input_per_1m_usd
+          : Number((litellmPrice.input_per_1m_usd * 0.25).toFixed(4)),
+      thinking_billed_as_output: !lower.includes("claude"),
+      currency: "USD",
+      pricing_source: "estimated",
+      notes: "Pre-filled from LiteLLM community price table. Pending manual pricing verification."
+    };
+  }
+
   // 1. Check same-family peer with matching tier keyword
-  const tierKeywords = ["flash-lite", "lite", "flash", "hydrogen", "neon", "carbon", "pro", "opus", "haiku", "sonnet"];
+  const tierKeywords = ["flash-lite", "lite", "flash", "hydrogen", "neon", "carbon", "pro", "opus", "haiku", "sonnet", "codex", "mini"];
   const matchedKeyword = tierKeywords.find((kw) => lower.includes(kw));
   if (matchedKeyword) {
     const peer = existingModels.find(
@@ -113,16 +147,17 @@ function inferEstimatedPricing(apiModelId, family, existingModels, fallbackRules
   };
 }
 
-function buildNewModelEntry(candidate, provider, existingModels, fallbackRules, now) {
+function buildNewModelEntry(candidate, provider, existingModels, fallbackRules, now, litellmPrices = {}) {
   const apiModelId = candidate.api_model_id;
   const id = normalizeIdForCatalog(apiModelId, provider);
   const family = inferFamily(apiModelId, provider);
   const lower = apiModelId.toLowerCase();
   const isPreview = /(?:preview|exp|experimental|beta)/i.test(lower);
-  const isLite = /(?:flash-lite|lite|haiku)/i.test(lower);
+  const isLite = /(?:flash-lite|lite|haiku|mini|nano)/i.test(lower);
   const isFast = isLite || /(?:flash|hydrogen)/i.test(lower);
-  const isFrontier = /(?:opus|carbon|neon|pro)/i.test(lower);
-  const pricing = inferEstimatedPricing(apiModelId, family, existingModels, fallbackRules);
+  const isFrontier = /(?:opus|carbon|neon|pro|o3|gpt-5|codex)/i.test(lower) && !isLite;
+  const litellmHint = lookupLitellmPrice([apiModelId, id], litellmPrices);
+  const pricing = inferEstimatedPricing(apiModelId, family, existingModels, fallbackRules, litellmHint);
   const dateStr = now.slice(0, 10);
 
   const aliases = new Set();
@@ -133,7 +168,24 @@ function buildNewModelEntry(candidate, provider, existingModels, fallbackRules, 
   const docsUrl =
     provider === "anthropic"
       ? "https://docs.anthropic.com/en/docs/about-claude/models"
-      : "https://ai.google.dev/gemini-api/docs/models";
+      : provider === "openai"
+        ? "https://platform.openai.com/docs/models"
+        : "https://ai.google.dev/gemini-api/docs/models";
+
+  const defaultCtx = provider === "anthropic" ? 200000 : provider === "openai" ? 200000 : 1048576;
+  const defaultOut = provider === "anthropic" ? 16384 : provider === "openai" ? 32768 : 65536;
+  const bucketName =
+    provider === "anthropic"
+      ? "anthropic-api"
+      : provider === "openai"
+        ? "openai-api"
+        : "shared-5h-7d-standard";
+  const products =
+    provider === "anthropic"
+      ? ["claude-code", "vertex-ai"]
+      : provider === "openai"
+        ? ["codex-cli"]
+        : ["ai-studio"];
 
   return {
     id,
@@ -154,11 +206,11 @@ function buildNewModelEntry(candidate, provider, existingModels, fallbackRules, 
     missing_streak: 0,
     summary: candidate.description || `Auto-discovered ${provider} model (${apiModelId}) from official API catalog.`,
     specs: {
-      context_window_tokens: Number(candidate.input_token_limit) > 0 ? Number(candidate.input_token_limit) : provider === "anthropic" ? 200000 : 1048576,
-      max_output_tokens: Number(candidate.output_token_limit) > 0 ? Number(candidate.output_token_limit) : provider === "anthropic" ? 16384 : 65536,
+      context_window_tokens: Number(candidate.input_token_limit) > 0 ? Number(candidate.input_token_limit) : (litellmHint?.max_input_tokens ?? defaultCtx),
+      max_output_tokens: Number(candidate.output_token_limit) > 0 ? Number(candidate.output_token_limit) : (litellmHint?.max_output_tokens ?? defaultOut),
       supports_thinking: !isLite,
       thinking_levels: isLite ? ["off"] : ["low", "medium", "high"],
-      implicit_cache_min_tokens: provider === "anthropic" ? 1024 : 4096,
+      implicit_cache_min_tokens: provider === "anthropic" || provider === "openai" ? 1024 : 4096,
       speed_tier: isLite ? "ultra-fast" : isFast ? "fast" : isFrontier ? "deliberate" : "balanced",
       reasoning_tier: isLite ? "lightweight" : isFrontier ? "frontier" : isFast ? "standard" : "high",
       modalities_in: ["text", "image"],
@@ -168,11 +220,11 @@ function buildNewModelEntry(candidate, provider, existingModels, fallbackRules, 
     quota_profile: {
       shared_bucket_cost_tier: isLite ? "minimal" : isFast ? "low" : isFrontier ? "high" : "medium",
       relative_weight: isLite ? 0.25 : isFast ? 0.5 : isFrontier ? 3.0 : 1.5,
-      bucket_name: provider === "anthropic" ? "anthropic-api" : "shared-5h-7d-standard",
+      bucket_name: bucketName,
       notes: "Auto-initialized quota profile pending manual review."
     },
     availability: {
-      products: provider === "anthropic" ? ["vertex-ai"] : ["ai-studio"],
+      products,
       plans: ["api"]
     },
     task_fit: {
@@ -226,11 +278,171 @@ function buildLookupIndex(models) {
   return index;
 }
 
+function discoverProviderModels({
+  candidates,
+  provider,
+  nextCurated,
+  nextState,
+  index,
+  fallbackRules,
+  litellmPrices,
+  changes,
+  now
+}) {
+  let changed = false;
+  for (const candidate of candidates) {
+    const key = String(candidate.api_model_id || "").toLowerCase();
+    if (!key || index.has(key)) continue;
+    const normalizedKey = normalizeIdForCatalog(key, provider);
+    if (index.has(normalizedKey)) continue;
+    const newEntry = buildNewModelEntry(candidate, provider, nextCurated.models, fallbackRules, now, litellmPrices);
+    if (index.has(newEntry.id.toLowerCase())) continue;
+    nextCurated.models.push(newEntry);
+    index.set(key, newEntry);
+    index.set(newEntry.id.toLowerCase(), newEntry);
+    nextState.models[newEntry.id] = {
+      missing_streak: 0,
+      last_seen_in_api_at: now
+    };
+    changes.added.push({
+      id: newEntry.id,
+      provider,
+      api_model_id: newEntry.api_model_id,
+      pricing_notes: newEntry.pricing?.notes ?? ""
+    });
+    changed = true;
+  }
+  return changed;
+}
+
+function reconcileSimpleProviderLifecycle({
+  models,
+  provider,
+  apiModelSet,
+  nextState,
+  changes,
+  sourceLabel,
+  officialDocsUrl,
+  now
+}) {
+  let changed = false;
+  const dateStr = now.slice(0, 10);
+  for (const model of models) {
+    if (model.provider !== provider) continue;
+    if (model.lifecycle !== "active" && model.lifecycle !== "preview" && model.lifecycle !== "deprecated") {
+      continue;
+    }
+
+    const candidateKeys = [
+      model.api_model_id,
+      model.id,
+      ...(Array.isArray(model.aliases) ? model.aliases : [])
+    ]
+      .filter(Boolean)
+      .map((k) => String(k).toLowerCase());
+
+    const isPresent = candidateKeys.some((k) => apiModelSet.has(k));
+    const stateEntry = nextState.models[model.id] || {
+      missing_streak: Number(model.missing_streak ?? 0),
+      last_seen_in_api_at: model.last_seen_in_api_at ?? null
+    };
+
+    if (isPresent) {
+      if (stateEntry.missing_streak > 0) {
+        changes.recovered.push({ id: model.id, provider, prev_streak: stateEntry.missing_streak });
+      }
+      stateEntry.missing_streak = 0;
+      stateEntry.last_seen_in_api_at = now;
+      model.missing_streak = 0;
+      model.last_seen_in_api_at = now;
+      nextState.models[model.id] = stateEntry;
+      continue;
+    }
+
+    const nextStreak = Number(stateEntry.missing_streak ?? 0) + 1;
+    stateEntry.missing_streak = nextStreak;
+    nextState.models[model.id] = stateEntry;
+
+    if (nextStreak >= 3) {
+      if (model.lifecycle === "active" || model.lifecycle === "preview") {
+        model.lifecycle = "deprecated";
+        model.deprecated_date = model.deprecated_date || dateStr;
+        model.missing_streak = nextStreak;
+        model.history = Array.isArray(model.history) ? model.history : [];
+        model.history.unshift({
+          date: dateStr,
+          change_type: "deprecated",
+          summary: `No longer listed in ${sourceLabel} (missing_streak >= 3).`,
+          official_source_url: officialDocsUrl
+        });
+        changes.deprecated.push({ id: model.id, provider, missing_streak: nextStreak });
+        changed = true;
+      } else if (model.lifecycle === "deprecated" && nextStreak >= 6 && !model.removed_date) {
+        model.lifecycle = "removed";
+        model.removed_date = dateStr;
+        model.missing_streak = nextStreak;
+        model.history = Array.isArray(model.history) ? model.history : [];
+        model.history.unshift({
+          date: dateStr,
+          change_type: "removed",
+          summary: `Confirmed removed from ${sourceLabel}; historical pricing preserved.`,
+          official_source_url: officialDocsUrl
+        });
+        changes.removed.push({ id: model.id, provider, missing_streak: nextStreak });
+        changed = true;
+      }
+    }
+  }
+  return changed;
+}
+
+export function detectPricingAlerts(models, litellmPrices = {}) {
+  const needsReview = [];
+  const pricingDrifts = [];
+  const eps = 0.0001;
+
+  for (const model of models) {
+    if (model.lifecycle !== "active" && model.lifecycle !== "preview") continue;
+    if (model.needs_review === true) {
+      needsReview.push({
+        id: model.id,
+        provider: model.provider,
+        input: model.pricing?.input_per_1m_usd ?? null,
+        output: model.pricing?.output_per_1m_usd ?? null
+      });
+    }
+
+    const ref = lookupLitellmPrice(
+      [model.api_model_id, model.id, ...(Array.isArray(model.aliases) ? model.aliases : [])],
+      litellmPrices
+    );
+    if (!ref || !model.pricing) continue;
+    const localIn = model.pricing.input_per_1m_usd;
+    const localOut = model.pricing.output_per_1m_usd;
+    if (typeof localIn !== "number" || typeof localOut !== "number") continue;
+
+    const inDiff = Math.abs(localIn - ref.input_per_1m_usd) > eps;
+    const outDiff = Math.abs(localOut - ref.output_per_1m_usd) > eps;
+    if (inDiff || outDiff) {
+      pricingDrifts.push({
+        id: model.id,
+        provider: model.provider,
+        local: { input: localIn, output: localOut },
+        litellm: { input: ref.input_per_1m_usd, output: ref.output_per_1m_usd }
+      });
+    }
+  }
+
+  return { needsReview, pricingDrifts };
+}
+
 export function syncCatalog({
   curatedModels,
   catalogState = { version: 1, updated_at: null, models: {} },
   apiModelsDiff = [],
   anthropicApiModels = [],
+  openaiApiModels = [],
+  litellmPrices = {},
   apiCatalogHealth = {},
   now = new Date().toISOString()
 }) {
@@ -251,49 +463,39 @@ export function syncCatalog({
   const fallbackRules = nextCurated.normalization_rules?.fallback_pricing;
   const index = buildLookupIndex(nextCurated.models);
 
-  // 1. Discover new Google models from /v1beta/models
+  // 1. Discover new Google, Anthropic & OpenAI models
   const googleHealthy = Boolean(
     apiCatalogHealth?.google?.ok &&
     apiCatalogHealth.google.status === 200 &&
     apiModelsDiff.length >= 10
   );
+  const anthropicHealthy = Boolean(
+    apiCatalogHealth?.anthropic?.ok &&
+    apiCatalogHealth.anthropic.status === 200 &&
+    anthropicApiModels.length >= 2
+  );
+  const openaiHealthy = Boolean(
+    apiCatalogHealth?.openai?.ok &&
+    apiCatalogHealth.openai.status === 200 &&
+    openaiApiModels.length >= 2
+  );
 
   const googleApiSet = new Set(apiModelsDiff.map((m) => String(m.api_model_id).toLowerCase()));
+  const anthropicApiSet = new Set(anthropicApiModels.map((m) => String(m.api_model_id).toLowerCase()));
+  const openaiApiSet = new Set(openaiApiModels.map((m) => String(m.api_model_id).toLowerCase()));
 
   if (apiModelsDiff.length > 0) {
-    for (const candidate of apiModelsDiff) {
-      const key = String(candidate.api_model_id || "").toLowerCase();
-      if (!key || index.has(key)) continue;
-      const newEntry = buildNewModelEntry(candidate, "google", nextCurated.models, fallbackRules, now);
-      if (index.has(newEntry.id.toLowerCase())) continue;
-      nextCurated.models.push(newEntry);
-      index.set(key, newEntry);
-      index.set(newEntry.id.toLowerCase(), newEntry);
-      nextState.models[newEntry.id] = {
-        missing_streak: 0,
-        last_seen_in_api_at: now
-      };
-      changes.added.push({ id: newEntry.id, provider: "google", api_model_id: newEntry.api_model_id });
+    if (discoverProviderModels({ candidates: apiModelsDiff, provider: "google", nextCurated, nextState, index, fallbackRules, litellmPrices, changes, now })) {
       curatedChanged = true;
     }
   }
-
-  // 2. Discover new Anthropic models from /v1/models (when configured)
   if (anthropicApiModels.length > 0) {
-    for (const candidate of anthropicApiModels) {
-      const key = String(candidate.api_model_id || "").toLowerCase();
-      if (!key || index.has(key)) continue;
-      const normalizedKey = normalizeIdForCatalog(key, "anthropic");
-      if (index.has(normalizedKey)) continue;
-      const newEntry = buildNewModelEntry(candidate, "anthropic", nextCurated.models, fallbackRules, now);
-      nextCurated.models.push(newEntry);
-      index.set(key, newEntry);
-      index.set(newEntry.id.toLowerCase(), newEntry);
-      nextState.models[newEntry.id] = {
-        missing_streak: 0,
-        last_seen_in_api_at: now
-      };
-      changes.added.push({ id: newEntry.id, provider: "anthropic", api_model_id: newEntry.api_model_id });
+    if (discoverProviderModels({ candidates: anthropicApiModels, provider: "anthropic", nextCurated, nextState, index, fallbackRules, litellmPrices, changes, now })) {
+      curatedChanged = true;
+    }
+  }
+  if (openaiApiModels.length > 0) {
+    if (discoverProviderModels({ candidates: openaiApiModels, provider: "openai", nextCurated, nextState, index, fallbackRules, litellmPrices, changes, now })) {
       curatedChanged = true;
     }
   }
@@ -413,6 +615,52 @@ export function syncCatalog({
     }
   }
 
+  // 3b. Debounced lifecycle transition for Anthropic & OpenAI models
+  if (anthropicHealthy) {
+    if (
+      reconcileSimpleProviderLifecycle({
+        models: nextCurated.models,
+        provider: "anthropic",
+        apiModelSet: anthropicApiSet,
+        nextState,
+        changes,
+        sourceLabel: "Anthropic API /v1/models",
+        officialDocsUrl: "https://docs.anthropic.com/en/docs/about-claude/models",
+        now
+      })
+    ) {
+      curatedChanged = true;
+    }
+  }
+  if (openaiHealthy) {
+    if (
+      reconcileSimpleProviderLifecycle({
+        models: nextCurated.models,
+        provider: "openai",
+        apiModelSet: openaiApiSet,
+        nextState,
+        changes,
+        sourceLabel: "OpenAI API /v1/models",
+        officialDocsUrl: "https://platform.openai.com/docs/models",
+        now
+      })
+    ) {
+      curatedChanged = true;
+    }
+  }
+
+  // 4. Price comparison & needs_review alerts (deduplicated via catalogState digest)
+  const pricingAlerts = detectPricingAlerts(nextCurated.models, litellmPrices);
+  const alertDigest = JSON.stringify({
+    needsReview: pricingAlerts.needsReview.map((m) => m.id),
+    drifts: pricingAlerts.pricingDrifts.map((d) => `${d.id}:${d.local.input}/${d.local.output}->${d.litellm.input}/${d.litellm.output}`)
+  });
+  const hasPricingPayload = pricingAlerts.needsReview.length > 0 || pricingAlerts.pricingDrifts.length > 0;
+  const shouldAlertPricing = hasPricingPayload && nextState.last_pricing_alert_digest !== alertDigest;
+  if (shouldAlertPricing) {
+    nextState.last_pricing_alert_digest = alertDigest;
+  }
+
   nextState.updated_at = now;
   if (curatedChanged) {
     nextCurated.catalog_revision = Number(nextCurated.catalog_revision ?? 0) + 1;
@@ -423,13 +671,17 @@ export function syncCatalog({
     curatedModels: nextCurated,
     catalogState: nextState,
     curatedChanged,
-    changes
+    changes,
+    pricingAlerts,
+    shouldAlertPricing
   };
 }
 
-export function formatTelegramCatalogSummary(changes, revision) {
-  const total = changes.added.length + changes.deprecated.length + changes.removed.length;
-  if (total === 0) return null;
+export function formatTelegramCatalogSummary(changes, revision, pricingAlerts = null, includePricingAlerts = false) {
+  const hasCatalogChanges = changes.added.length + changes.deprecated.length + changes.removed.length > 0;
+  const needsReview = includePricingAlerts && pricingAlerts?.needsReview ? pricingAlerts.needsReview : [];
+  const drifts = includePricingAlerts && pricingAlerts?.pricingDrifts ? pricingAlerts.pricingDrifts : [];
+  if (!hasCatalogChanges && needsReview.length === 0 && drifts.length === 0) return null;
 
   const lines = [`🔄 ModelCraft Catalog Sync (rev ${revision ?? "?"})`];
   if (changes.added.length > 0) {
@@ -440,6 +692,23 @@ export function formatTelegramCatalogSummary(changes, revision) {
   }
   if (changes.removed.length > 0) {
     lines.push(`🗄️ Removed (${changes.removed.length}): ${changes.removed.map((m) => m.id).join(", ")}`);
+  }
+  if (needsReview.length > 0) {
+    lines.push(
+      `📝 Pricing Review Needed (${needsReview.length}): ${needsReview
+        .slice(0, 8)
+        .map((m) => `${m.id} ($${m.input ?? "?"}/$${m.output ?? "?"})`)
+        .join(", ")}`
+    );
+  }
+  if (drifts.length > 0) {
+    lines.push(
+      `💲 LiteLLM Price Drift (${drifts.length}):\n` +
+        drifts
+          .slice(0, 6)
+          .map((d) => `  • ${d.id}: $${d.local.input}/$${d.local.output} → $${d.litellm.input}/$${d.litellm.output}`)
+          .join("\n")
+    );
   }
   lines.push("SSOT: https://modelcraft.dev/data/v1/models.json");
   return lines.join("\n");

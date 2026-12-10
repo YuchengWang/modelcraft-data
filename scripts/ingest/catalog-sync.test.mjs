@@ -221,3 +221,133 @@ test("isolates /v1beta/models missing_streak to gemini_api_key without degrading
   const schemaErrors = validateAgainstSchema(res.curatedModels, schema);
   assert.deepEqual(schemaErrors, []);
 });
+
+test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, and deduplicates Telegram alerts", async () => {
+  const { curated, schema } = await loadFixtures();
+  const litellmPrices = {
+    "gpt-5.3-codex": {
+      input_per_1m_usd: 1.75,
+      output_per_1m_usd: 14,
+      cached_input_per_1m_usd: 0.175,
+      max_input_tokens: 400000,
+      max_output_tokens: 128000
+    },
+    "claude-sonnet-4-5": {
+      input_per_1m_usd: 3.5,
+      output_per_1m_usd: 15,
+      cached_input_per_1m_usd: 0.35
+    }
+  };
+
+  const r1 = syncCatalog({
+    curatedModels: curated,
+    catalogState: { version: 1, updated_at: null, models: {} },
+    openaiApiModels: [
+      { api_model_id: "gpt-5.3-codex", display_name: "gpt-5.3-codex" },
+      { api_model_id: "gpt-5-mini", display_name: "gpt-5-mini" }
+    ],
+    litellmPrices,
+    apiCatalogHealth: {
+      openai: { ok: true, status: 200, count: 2 }
+    },
+    now: "2026-12-11T05:00:00.000Z"
+  });
+
+  assert.equal(r1.curatedChanged, true);
+  assert.equal(r1.changes.added.length, 2);
+
+  const codex = r1.curatedModels.models.find((m) => m.id === "gpt-5.3-codex");
+  assert.ok(codex);
+  assert.equal(codex.provider, "openai");
+  assert.equal(codex.needs_review, true);
+  assert.equal(codex.pricing.input_per_1m_usd, 1.75);
+  assert.equal(codex.pricing.output_per_1m_usd, 14);
+  assert.equal(codex.pricing.cached_input_per_1m_usd, 0.175);
+  assert.deepEqual(codex.availability.products, ["codex-cli"]);
+
+  assert.equal(r1.shouldAlertPricing, true);
+  assert.ok(r1.pricingAlerts.needsReview.some((m) => m.id === "gpt-5.3-codex"));
+  assert.ok(r1.pricingAlerts.pricingDrifts.some((d) => d.id === "claude-sonnet-4-5"));
+
+  const tgText = formatTelegramCatalogSummary(
+    r1.changes,
+    r1.curatedModels.catalog_revision,
+    r1.pricingAlerts,
+    r1.shouldAlertPricing
+  );
+  assert.match(tgText, /Pricing Review Needed/);
+  assert.match(tgText, /LiteLLM Price Drift/);
+
+  const schemaErrors = validateAgainstSchema(r1.curatedModels, schema);
+  assert.deepEqual(schemaErrors, []);
+
+  // Second run with identical state & prices should NOT re-alert Telegram
+  const r2 = syncCatalog({
+    curatedModels: r1.curatedModels,
+    catalogState: r1.catalogState,
+    openaiApiModels: [
+      { api_model_id: "gpt-5.3-codex", display_name: "gpt-5.3-codex" },
+      { api_model_id: "gpt-5-mini", display_name: "gpt-5-mini" }
+    ],
+    litellmPrices,
+    apiCatalogHealth: {
+      openai: { ok: true, status: 200, count: 2 }
+    },
+    now: "2026-12-11T05:30:00.000Z"
+  });
+  assert.equal(r2.curatedChanged, false);
+  assert.equal(r2.shouldAlertPricing, false);
+});
+
+test("debounces missing Anthropic and OpenAI models (streak >= 3 deprecated, >= 6 removed)", async () => {
+  const { curated, schema } = await loadFixtures();
+  // Seed one OpenAI model first
+  const seeded = syncCatalog({
+    curatedModels: curated,
+    catalogState: { version: 1, updated_at: null, models: {} },
+    openaiApiModels: [
+      { api_model_id: "gpt-5.3-codex", display_name: "gpt-5.3-codex" },
+      { api_model_id: "gpt-5-mini", display_name: "gpt-5-mini" }
+    ],
+    apiCatalogHealth: { openai: { ok: true, status: 200, count: 2 } },
+    now: "2026-12-11T04:00:00.000Z"
+  });
+
+  const activeClaude = seeded.curatedModels.models.filter((m) => m.provider === "anthropic");
+  assert.ok(activeClaude.length >= 3);
+  const droppedClaudeId = activeClaude[0].id;
+  const remainingClaude = activeClaude.slice(1).map((m) => ({
+    api_model_id: m.api_model_id,
+    display_name: m.display_name
+  }));
+
+  let curModels = seeded.curatedModels;
+  let curState = seeded.catalogState;
+  let lastRes;
+  for (let step = 1; step <= 6; step += 1) {
+    lastRes = syncCatalog({
+      curatedModels: curModels,
+      catalogState: curState,
+      anthropicApiModels: remainingClaude,
+      openaiApiModels: [
+        { api_model_id: "gpt-5-mini", display_name: "gpt-5-mini" },
+        { api_model_id: "o4-mini", display_name: "o4-mini" }
+      ],
+      apiCatalogHealth: {
+        anthropic: { ok: true, status: 200, count: remainingClaude.length },
+        openai: { ok: true, status: 200, count: 2 }
+      },
+      now: `2026-12-11T05:0${step}:00.000Z`
+    });
+    curModels = lastRes.curatedModels;
+    curState = lastRes.catalogState;
+    if (step === 3) {
+      assert.equal(curModels.models.find((m) => m.id === droppedClaudeId).lifecycle, "deprecated");
+      assert.equal(curModels.models.find((m) => m.id === "gpt-5.3-codex").lifecycle, "deprecated");
+    }
+  }
+
+  assert.equal(curModels.models.find((m) => m.id === droppedClaudeId).lifecycle, "removed");
+  assert.equal(curModels.models.find((m) => m.id === "gpt-5.3-codex").lifecycle, "removed");
+  assert.deepEqual(validateAgainstSchema(curModels, schema), []);
+});

@@ -44,9 +44,13 @@ export async function collectOfficialSources(cache, options = {}) {
       latestVersions,
       apiModelsDiff: [],
       anthropicApiModels: [],
+      openaiApiModels: [],
+      litellmPrices: {},
       apiCatalogHealth: {
         google: { ok: false, status: 0, totalCount: 0, chatCount: 0 },
-        anthropic: { ok: false, status: 0, count: 0 }
+        anthropic: { ok: false, status: 0, count: 0 },
+        openai: { ok: false, status: 0, count: 0 },
+        litellm: { ok: false, status: 0, count: 0 }
       }
     };
   }
@@ -472,11 +476,17 @@ export async function collectOfficialSources(cache, options = {}) {
   // 14. Optional GEMINI_API_KEY v1beta/models catalog check
   const apiModelsDiff = [];
   const anthropicApiModels = [];
+  const openaiApiModels = [];
+  const litellmPrices = {};
   const apiCatalogHealth = {
     google: { ok: false, status: 0, totalCount: 0, chatCount: 0 },
-    anthropic: { ok: false, status: 0, count: 0 }
+    anthropic: { ok: false, status: 0, count: 0 },
+    openai: { ok: false, status: 0, count: 0 },
+    litellm: { ok: false, status: 0, count: 0 }
   };
   const AUXILIARY_MODEL_RE = /(?:embedding|aqa|imagen|veo|chirp|tts|robotics|lyria|bisociative)/i;
+  const OPENAI_CODING_MODEL_RE = /^(?:gpt-4\.1|gpt-4o|gpt-5|o1|o3|o4|codex)/i;
+  const OPENAI_EXCLUDE_RE = /(?:audio|realtime|transcribe|tts|search|image|dall-e|whisper|embedding|moderation|sora)/i;
 
   if (process.env.GEMINI_API_KEY) {
     tasks.push(
@@ -557,6 +567,89 @@ export async function collectOfficialSources(cache, options = {}) {
     );
   }
 
+  // 16. Optional OPENAI_API_KEY /v1/models catalog check (Codex / coding models)
+  if (process.env.OPENAI_API_KEY) {
+    tasks.push(
+      (async () => {
+        const url = "https://api.openai.com/v1/models";
+        const res = await fetchWithCache(url, cache, {
+          accept: "application/json",
+          headers: {
+            Authorization: `Bearer ${process.env.OPENAI_API_KEY}`
+          },
+          cacheBody: false
+        });
+        recordCheck("openai-api-models", url, res);
+        apiCatalogHealth.openai.ok = res.ok;
+        apiCatalogHealth.openai.status = res.status;
+        if (!res.ok || !res.body) return;
+        try {
+          const payload = JSON.parse(res.body);
+          const rawModels = Array.isArray(payload.data) ? payload.data : [];
+          for (const m of rawModels) {
+            const cleanId = String(m.id ?? "").trim();
+            if (!cleanId) continue;
+            if (!OPENAI_CODING_MODEL_RE.test(cleanId) || OPENAI_EXCLUDE_RE.test(cleanId)) {
+              continue;
+            }
+            openaiApiModels.push({
+              api_model_id: cleanId,
+              display_name: cleanId,
+              created_at: typeof m.created === "number" ? new Date(m.created * 1000).toISOString() : null
+            });
+          }
+          apiCatalogHealth.openai.count = openaiApiModels.length;
+        } catch {
+          // Ignore parse errors
+        }
+      })()
+    );
+  }
+
+  // 17. Public LiteLLM community price table for drift comparison & new-model pricing hints
+  tasks.push(
+    (async () => {
+      const url = "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json";
+      const res = await fetchWithCache(url, cache, { accept: "application/json" });
+      recordCheck("litellm-prices", url, res);
+      apiCatalogHealth.litellm.ok = res.ok;
+      apiCatalogHealth.litellm.status = res.status;
+      if (!res.ok || !res.body) return;
+      try {
+        const payload = JSON.parse(res.body);
+        if (!payload || typeof payload !== "object" || Array.isArray(payload)) return;
+        const toPer1M = (v) => (typeof v === "number" && Number.isFinite(v) && v >= 0 ? Number((v * 1_000_000).toFixed(4)) : null);
+        let count = 0;
+        for (const [rawKey, entry] of Object.entries(payload)) {
+          if (!entry || typeof entry !== "object") continue;
+          if (entry.mode && entry.mode !== "chat" && entry.mode !== "responses") continue;
+          const inPer1M = toPer1M(entry.input_cost_per_token);
+          const outPer1M = toPer1M(entry.output_cost_per_token);
+          if (inPer1M === null || outPer1M === null) continue;
+          const cachedPer1M = toPer1M(entry.cache_read_input_token_cost);
+          const priceObj = {
+            input_per_1m_usd: inPer1M,
+            output_per_1m_usd: outPer1M,
+            cached_input_per_1m_usd: cachedPer1M,
+            max_input_tokens: typeof entry.max_input_tokens === "number" ? entry.max_input_tokens : null,
+            max_output_tokens: typeof entry.max_output_tokens === "number" ? entry.max_output_tokens : null,
+            litellm_provider: typeof entry.litellm_provider === "string" ? entry.litellm_provider : null
+          };
+          const lowerKey = rawKey.toLowerCase();
+          litellmPrices[lowerKey] = priceObj;
+          const stripped = lowerKey.replace(/^(?:openai|anthropic|gemini|google)\//, "");
+          if (stripped !== lowerKey && !litellmPrices[stripped]) {
+            litellmPrices[stripped] = priceObj;
+          }
+          count += 1;
+        }
+        apiCatalogHealth.litellm.count = count;
+      } catch {
+        // Ignore parse errors
+      }
+    })()
+  );
+
   await Promise.all(tasks);
 
   // Deduplicate by id and sort newest first
@@ -576,6 +669,8 @@ export async function collectOfficialSources(cache, options = {}) {
     latestVersions,
     apiModelsDiff,
     anthropicApiModels,
+    openaiApiModels,
+    litellmPrices,
     apiCatalogHealth
   };
 }

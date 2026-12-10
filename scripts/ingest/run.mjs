@@ -153,11 +153,18 @@ async function main() {
     latestVersions,
     apiModelsDiff,
     anthropicApiModels,
+    openaiApiModels,
+    litellmPrices,
     apiCatalogHealth
   } = await collectOfficialSources(httpCache, { offline });
 
   let activeCuratedModels = curatedModels;
-  let catalogSyncResult = { curatedChanged: false, changes: { added: [], deprecated: [], removed: [], recovered: [] } };
+  let catalogSyncResult = {
+    curatedChanged: false,
+    shouldAlertPricing: false,
+    pricingAlerts: { needsReview: [], pricingDrifts: [] },
+    changes: { added: [], deprecated: [], removed: [], recovered: [] }
+  };
 
   if (!offline) {
     await saveHttpCache(CACHE_FILE, httpCache);
@@ -167,6 +174,8 @@ async function main() {
       catalogState,
       apiModelsDiff,
       anthropicApiModels,
+      openaiApiModels,
+      litellmPrices,
       apiCatalogHealth,
       now
     });
@@ -279,10 +288,12 @@ async function main() {
   }
 
   await sendTelegramCriticalAlert(activeIncidents);
-  if (catalogSyncResult.curatedChanged) {
+  if (catalogSyncResult.curatedChanged || catalogSyncResult.shouldAlertPricing) {
     const summaryText = formatTelegramCatalogSummary(
       catalogSyncResult.changes,
-      activeCuratedModels.catalog_revision
+      activeCuratedModels.catalog_revision,
+      catalogSyncResult.pricingAlerts,
+      catalogSyncResult.shouldAlertPricing
     );
     await sendTelegramMessage(summaryText);
   }

@@ -78,7 +78,7 @@
         "type": "object",
         "required": ["id", "name", "docs_url"],
         "properties": {
-          "id": { "type": "string", "enum": ["google", "antigravity", "anthropic"] },
+          "id": { "type": "string", "enum": ["google", "antigravity", "anthropic", "openai"] },
           "name": { "type": "string" },
           "docs_url": { "type": "string", "format": "uri" }
         }
@@ -112,7 +112,7 @@
         ],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
-          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic"] },
+          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic", "openai"] },
           "api_model_id": { "type": "string" },
           "aliases": { "type": "array", "items": { "type": "string" } },
           "display_name": { "type": "string" },
@@ -199,7 +199,7 @@
             "properties": {
               "products": {
                 "type": "array",
-                "items": { "type": "string", "enum": ["agy", "gemini-cli", "gemini-web", "ai-studio", "vertex-ai"] }
+                "items": { "type": "string", "enum": ["agy", "gemini-cli", "gemini-web", "ai-studio", "vertex-ai", "claude-code", "codex-cli"] }
               },
               "plans": {
                 "type": "array",
@@ -273,7 +273,7 @@
         "properties": {
           "id": { "type": "string" },
           "name": { "type": "string" },
-          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic"] },
+          "provider": { "type": "string", "enum": ["google", "antigravity", "anthropic", "openai"] },
           "planner_model_id": { "type": "string" },
           "executor_model_id": { "type": "string" },
           "tasks": { "type": "array", "items": { "type": "string" } },
