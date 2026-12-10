@@ -199,7 +199,7 @@
             "properties": {
               "products": {
                 "type": "array",
-                "items": { "type": "string", "enum": ["agy", "gemini-cli", "gemini-web", "ai-studio", "vertex-ai", "claude-code", "codex-cli"] }
+                "items": { "type": "string", "enum": ["agy", "gemini-cli", "gemini-web", "ai-studio", "vertex-ai", "claude-code", "codex-cli", "anthropic-api", "openai-api"] }
               },
               "plans": {
                 "type": "array",

@@ -966,8 +966,7 @@
       "availability": {
         "products": [
           "ai-studio",
-          "vertex-ai",
-          "agy"
+          "vertex-ai"
         ],
         "plans": [
           "free",
@@ -1012,7 +1011,13 @@
       "verified_at": "2026-11-26T04:00:00.000Z",
       "aliases": [
         "gemini-3-6-flash"
-      ]
+      ],
+      "channels": {
+        "google_oauth": {
+          "available": false,
+          "lifecycle": "removed"
+        }
+      }
     },
     {
       "id": "gemini-3.5-flash-lite",
@@ -2858,7 +2863,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -2949,7 +2954,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3040,7 +3045,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3129,7 +3134,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3220,7 +3225,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3309,7 +3314,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3396,7 +3401,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3483,7 +3488,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3570,7 +3575,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3661,7 +3666,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3748,7 +3753,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3839,7 +3844,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -3928,7 +3933,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4019,7 +4024,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4108,7 +4113,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4199,7 +4204,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4290,7 +4295,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4381,7 +4386,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4472,7 +4477,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4561,7 +4566,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4650,7 +4655,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4741,7 +4746,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4830,7 +4835,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -4919,7 +4924,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5010,7 +5015,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5099,7 +5104,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5188,7 +5193,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5279,7 +5284,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5370,7 +5375,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5459,7 +5464,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5550,7 +5555,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5641,7 +5646,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5730,7 +5735,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5819,7 +5824,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5910,7 +5915,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -5997,7 +6002,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -6088,7 +6093,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -6177,7 +6182,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -6268,7 +6273,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -6355,7 +6360,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -6444,7 +6449,7 @@
       },
       "availability": {
         "products": [
-          "codex-cli"
+          "openai-api"
         ],
         "plans": [
           "api"
@@ -6533,8 +6538,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -6621,8 +6625,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -6711,8 +6714,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -6801,8 +6803,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -6891,8 +6892,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -6981,8 +6981,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -7071,8 +7070,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -7161,8 +7159,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -7251,8 +7248,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -7341,8 +7337,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -7431,8 +7426,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"
@@ -7519,8 +7513,7 @@
       },
       "availability": {
         "products": [
-          "claude-code",
-          "vertex-ai"
+          "anthropic-api"
         ],
         "plans": [
           "api"

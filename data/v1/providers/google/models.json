@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T22:13:29.186Z",
+  "generated_at": "2026-12-10T22:43:02.340Z",
   "providers": [
     {
       "id": "google",
@@ -808,8 +808,7 @@
       "availability": {
         "products": [
           "ai-studio",
-          "vertex-ai",
-          "agy"
+          "vertex-ai"
         ],
         "plans": [
           "free",
@@ -854,7 +853,13 @@
       "verified_at": "2026-11-26T04:00:00.000Z",
       "aliases": [
         "gemini-3-6-flash"
-      ]
+      ],
+      "channels": {
+        "google_oauth": {
+          "available": false,
+          "lifecycle": "removed"
+        }
+      }
     },
     {
       "id": "gemini-3.5-flash-lite",

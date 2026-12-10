@@ -182,9 +182,9 @@ function buildNewModelEntry(candidate, provider, existingModels, fallbackRules, 
         : "shared-5h-7d-standard";
   const products =
     provider === "anthropic"
-      ? ["claude-code", "vertex-ai"]
+      ? ["anthropic-api"]
       : provider === "openai"
-        ? ["codex-cli"]
+        ? ["openai-api"]
         : ["ai-studio"];
 
   return {

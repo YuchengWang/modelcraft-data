@@ -225,7 +225,7 @@ test("isolates /v1beta/models missing_streak to gemini_api_key without degrading
 test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, and deduplicates Telegram alerts", async () => {
   const { curated, schema } = await loadFixtures();
   const litellmPrices = {
-    "gpt-5.3-codex": {
+    "gpt-9.9-codex-test": {
       input_per_1m_usd: 1.75,
       output_per_1m_usd: 14,
       cached_input_per_1m_usd: 0.175,
@@ -243,8 +243,8 @@ test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, a
     curatedModels: curated,
     catalogState: { version: 1, updated_at: null, models: {} },
     openaiApiModels: [
-      { api_model_id: "gpt-5.3-codex", display_name: "gpt-5.3-codex" },
-      { api_model_id: "gpt-5-mini", display_name: "gpt-5-mini" }
+      { api_model_id: "gpt-9.9-codex-test", display_name: "gpt-9.9-codex-test" },
+      { api_model_id: "gpt-9.9-mini-test", display_name: "gpt-9.9-mini-test" }
     ],
     litellmPrices,
     apiCatalogHealth: {
@@ -256,17 +256,17 @@ test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, a
   assert.equal(r1.curatedChanged, true);
   assert.equal(r1.changes.added.length, 2);
 
-  const codex = r1.curatedModels.models.find((m) => m.id === "gpt-5.3-codex");
+  const codex = r1.curatedModels.models.find((m) => m.id === "gpt-9.9-codex-test");
   assert.ok(codex);
   assert.equal(codex.provider, "openai");
   assert.equal(codex.needs_review, true);
   assert.equal(codex.pricing.input_per_1m_usd, 1.75);
   assert.equal(codex.pricing.output_per_1m_usd, 14);
   assert.equal(codex.pricing.cached_input_per_1m_usd, 0.175);
-  assert.deepEqual(codex.availability.products, ["codex-cli"]);
+  assert.deepEqual(codex.availability.products, ["openai-api"]);
 
   assert.equal(r1.shouldAlertPricing, true);
-  assert.ok(r1.pricingAlerts.needsReview.some((m) => m.id === "gpt-5.3-codex"));
+  assert.ok(r1.pricingAlerts.needsReview.some((m) => m.id === "gpt-9.9-codex-test"));
   assert.ok(r1.pricingAlerts.pricingDrifts.some((d) => d.id === "claude-sonnet-4-5"));
 
   const tgText = formatTelegramCatalogSummary(
@@ -286,8 +286,8 @@ test("discovers OpenAI Codex models with LiteLLM pricing hints, detects drift, a
     curatedModels: r1.curatedModels,
     catalogState: r1.catalogState,
     openaiApiModels: [
-      { api_model_id: "gpt-5.3-codex", display_name: "gpt-5.3-codex" },
-      { api_model_id: "gpt-5-mini", display_name: "gpt-5-mini" }
+      { api_model_id: "gpt-9.9-codex-test", display_name: "gpt-9.9-codex-test" },
+      { api_model_id: "gpt-9.9-mini-test", display_name: "gpt-9.9-mini-test" }
     ],
     litellmPrices,
     apiCatalogHealth: {
