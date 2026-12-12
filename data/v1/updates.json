@@ -1,21 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-11T21:51:38.200Z",
+  "generated_at": "2026-12-12T11:47:46.283Z",
   "total_count": 52,
   "items": [
-    {
-      "id": "devblog-16eff82eabb1",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
-      "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
-      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-11T21:51:38.865Z",
-      "source": "Google Developers Blog"
-    },
     {
       "id": "devblog-6787b7db3b94",
       "provider": "google",
@@ -26,7 +13,20 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-11T21:51:38.865Z",
+      "published_at": "2026-12-12T11:47:47.012Z",
+      "source": "Google Developers Blog"
+    },
+    {
+      "id": "devblog-16eff82eabb1",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "blog",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "published_at": "2026-12-12T11:47:47.011Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.346",
       "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's…",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-11T21:51:38.395Z",
+      "published_at": "2026-12-12T11:47:46.367Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -52,8 +52,21 @@
       "title": "OpenAI Codex Releases: 0.178.0-alpha.3",
       "summary": "Release 0.178.0-alpha.3",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-11T21:51:38.394Z",
+      "published_at": "2026-12-12T11:47:46.366Z",
       "source": "OpenAI Codex Releases"
+    },
+    {
+      "id": "agy-changelog-5d207c995507",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "release",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Antigravity App v2.40.0 official release",
+      "summary": "Official Antigravity changelog entry for v2.40.0. See full release notes at antigravity.google/docs/changelog.",
+      "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.0",
+      "published_at": "2026-12-12T11:47:46.365Z",
+      "source": "Google Antigravity Changelog"
     },
     {
       "id": "agy-changelog-90927b447d50",
@@ -65,7 +78,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-11T21:51:38.392Z",
+      "published_at": "2026-12-12T11:47:46.365Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +91,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-11T21:51:38.392Z",
+      "published_at": "2026-12-12T11:47:46.365Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,20 +104,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-11T21:51:38.392Z",
-      "source": "Google Antigravity Changelog"
-    },
-    {
-      "id": "agy-changelog-a860694e8a03",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "release",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Antigravity App v2.36.0 official release",
-      "summary": "Official Antigravity changelog entry for v2.36.0. See full release notes at antigravity.google/docs/changelog.",
-      "url": "https://antigravity.google/docs/changelog#rel-hub-2.36.0",
-      "published_at": "2026-12-11T21:51:38.392Z",
+      "published_at": "2026-12-12T11:47:46.365Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -115,88 +115,101 @@
       "severity": "normal",
       "trust_level": "official",
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
-      "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261211.g3b93d2ada.",
+      "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261212.g2ecf9dce4.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-11T21:51:38.379Z",
+      "published_at": "2026-12-12T11:47:46.356Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-e8e36441e39e",
+      "id": "forum-agy-a036c513f284",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Windows] language_server.exe crashes repeatedly with exit code 2",
-      "summary": "AG is resetting the screen randomly but many times a day. We ran a log capture and Gemini 4 suggested this. Environment Antigravity App Version: 2.39.0 (also occurred on 2.35.2 , 2.36.0 , 2.37.0 , and 2.38.0 ) Operating…",
-      "url": "https://discuss.ai.google.dev/t/windows-language-server-exe-crashes-repeatedly-with-exit-code-2/212627",
-      "published_at": "2026-12-11T21:45:27.000Z",
+      "title": "Persistent 'Reload for update' banner loop on window focus (macOS App & Mobile)",
+      "summary": "The ‘Reload for update’ toast repeatedly reappears every time the Antigravity app regains window focus or wakes from the background, even after updating to the latest build and clearing all local caches. Environment: ma…",
+      "url": "https://discuss.ai.google.dev/t/persistent-reload-for-update-banner-loop-on-window-focus-macos-app-mobile/212833",
+      "published_at": "2026-12-12T11:45:59.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-857e3ba2217d",
+      "id": "forum-agy-e188baea95c4",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Bug - Antigravity doesn't recognize my credits",
-      "summary": "I submitted a bug report from within the app about this same issue. I have 2500 credits, AI Pro plan, but Antigravity will not access them. I tried the things mentioned in other forums (sign out, restart, revoke permiss…",
-      "url": "https://discuss.ai.google.dev/t/bug-antigravity-doesnt-recognize-my-credits/212626",
-      "published_at": "2026-12-11T21:32:26.000Z",
+      "title": "[Appeal follow-up] Antigravity 403 ToS suspension - appeal submitted Dec 3, still no response (paid Google AI Pro 5TB)",
+      "summary": "Hi Antigravity team, My account has been blocked with the following error since early December, and the appeal I filed through the in-app Submit Appeal button has not received any human response: HTTP 403 PERMISSION_DEN…",
+      "url": "https://discuss.ai.google.dev/t/appeal-follow-up-antigravity-403-tos-suspension-appeal-submitted-dec-3-still-no-response-paid-google-ai-pro-5tb/212832",
+      "published_at": "2026-12-12T11:43:57.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-6543dd1d318b",
+      "id": "forum-agy-1603c8fe7345",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug] Dec 5–6 Global Gemini Reset Overwrote My Original Weekly Reset Date (Google AI Pro)",
-      "summary": "Hi Antigravity Team, I activated my Google AI Pro subscription on December 3, 2026 (12:23 PM CST) , so my 7-day weekly reset should occur on Thursdays. My Claude and GPT models weekly quota reset right on schedule (Dec…",
-      "url": "https://discuss.ai.google.dev/t/bug-dec-5-6-global-gemini-reset-overwrote-my-original-weekly-reset-date-google-ai-pro/212619",
-      "published_at": "2026-12-11T20:18:25.000Z",
+      "title": "Computer science students",
+      "summary": "My name ibrar Ahmad khattak karak 1 post - 1 participant Read full topic",
+      "url": "https://discuss.ai.google.dev/t/computer-science-students/212824",
+      "published_at": "2026-12-12T11:28:27.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-49535776b8f0",
+      "id": "forum-agy-3094a6deb6d5",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Google AI Studio verification loop – Permission denied when creating projects",
-      "summary": "Hello Google AI Studio Support Team, I am using Google AI Studio from the Democratic Republic of the Congo on an Android phone. My account is blocked by an unusual activity verification requirement. When I click “Verify…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-studio-verification-loop-permission-denied-when-creating-projects/212617",
-      "published_at": "2026-12-11T19:54:34.000Z",
+      "title": "Have problem in verify account",
+      "summary": "Hello, I have been using Antigravity for a long time without any issues. However, when I recently tried to open the application, it prompted me to sign in. After signing in, it asked me to verify my account. Although I…",
+      "url": "https://discuss.ai.google.dev/t/have-problem-in-verify-account/212817",
+      "published_at": "2026-12-12T11:11:08.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-c50d0358d448",
+      "id": "forum-agy-804d44d07f21",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Ultra 20x Bug] Entitlement desync: 2:1 weekly Claude quota drain in under 2h & 0% Gemini weekly quota",
-      "summary": "Hi Antigravity Team, I am on an active Google AI Ultra (20x) plan and experiencing what appears to be a backend entitlement desync / quota metering issue on my account as of December 11, 2026 . Issue Summary Abnormal 2:…",
-      "url": "https://discuss.ai.google.dev/t/ultra-20x-bug-entitlement-desync-2-1-weekly-claude-quota-drain-in-under-2h-0-gemini-weekly-quota/212616",
-      "published_at": "2026-12-11T19:53:19.000Z",
+      "title": "Jio Google AI Pro Subscription Shows Trial Status in Antigravity with Restricted Models and Disproportionate Weekly Quota Consumption",
+      "summary": "I have an active Google AI Pro subscription through the official Jio 18-month promotional offer. However, when I sign in to Google Antigravity using the same Google account, my subscription is displayed as Google AI Pro…",
+      "url": "https://discuss.ai.google.dev/t/jio-google-ai-pro-subscription-shows-trial-status-in-antigravity-with-restricted-models-and-disproportionate-weekly-quota-consumption/212813",
+      "published_at": "2026-12-12T10:53:11.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-919565829a84",
+      "id": "forum-agy-307194d73a47",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Google AI Ultra Subscribers: Restore Usable Antigravity & Gemini 4 Carbon Quotas for Real Engineering Work",
-      "summary": "As a long-term paying Google AI Ultra subscriber, I do not want a refund or to cancel my subscription—I want the professional development capacity I have been paying for to work as promised. Since the early December quo…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-ultra-subscribers-restore-usable-antigravity-gemini-4-carbon-quotas-for-real-engineering-work/212615",
-      "published_at": "2026-12-11T19:52:30.000Z",
+      "title": "Standard-tier (Google AI Pro) account rejected because of a free-tier entry in ineligibleTiers",
+      "summary": "Environment Antigravity v2.40.0 Windows 11 Account: kennmorrison591@gmail.com — has an active Google AI Pro subscription Egress IP tested from both Hong Kong and the United States; identical result Summary loadCodeAssis…",
+      "url": "https://discuss.ai.google.dev/t/standard-tier-google-ai-pro-account-rejected-because-of-a-free-tier-entry-in-ineligibletiers/212811",
+      "published_at": "2026-12-12T10:12:00.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "gh-cli-e82805147d56",
+      "provider": "google",
+      "product": "gemini-cli",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "gemini-cli Release v0.75.0-nightly.20261212.g2ecf9dce4",
+      "summary": "What's Changed fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in #30731 fix(core): recognize symlinked agent markdown files by @duvanka-prasad in #30722 fi…",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+      "published_at": "2026-12-12T01:16:46.000Z",
+      "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
       "id": "gh-cli-dadb2b2fb3d9",
@@ -303,19 +316,6 @@
       "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
-      "id": "gh-cli-224620cc2088",
-      "provider": "google",
-      "product": "gemini-cli",
-      "category": "release",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "gemini-cli Release v0.73.0",
-      "summary": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for…",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
-      "published_at": "2026-12-08T22:45:44.000Z",
-      "source": "GitHub Releases (google-gemini/gemini-cli)"
-    },
-    {
       "id": "gh-cli-328a21ac8a0c",
       "provider": "google",
       "product": "gemini-cli",
@@ -381,19 +381,6 @@
       "source": "Google AI Studio Changelog"
     },
     {
-      "id": "gem-ent-e0d26dfd295d",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "December 07, 2026",
-      "summary": "v1 Feature Gemini Enterprise: Monitor AI developer tools with the Developer tools metrics dashboard The Developer tools metrics dashboard in Gemini Enterprise is generally available (GA) with a three-tab layout to monit…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_07_2026",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
-    },
-    {
       "id": "vertex-eed0092b7880",
       "provider": "google",
       "product": "vertex-ai",
@@ -405,6 +392,19 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_07_2026",
       "published_at": "2026-12-07T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
+    },
+    {
+      "id": "gem-ent-e0d26dfd295d",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "December 07, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Monitor AI developer tools with the Developer tools metrics dashboard The Developer tools metrics dashboard in Gemini Enterprise is generally available (GA) with a three-tab layout to monit…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_07_2026",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "gem-ent-32993381311c",
