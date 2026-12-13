@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T04:13:21.024Z",
+  "generated_at": "2026-12-13T19:26:36.371Z",
   "total_count": 52,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-13T04:13:21.691Z",
+      "published_at": "2026-12-13T19:26:37.192Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-13T04:13:21.691Z",
+      "published_at": "2026-12-13T19:26:37.192Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.346",
       "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's…",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-13T04:13:21.140Z",
+      "published_at": "2026-12-13T19:26:36.457Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -52,7 +52,7 @@
       "title": "OpenAI Codex Releases: 0.178.0-alpha.5",
       "summary": "Release 0.178.0-alpha.5",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-13T04:13:21.140Z",
+      "published_at": "2026-12-13T19:26:36.456Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.40.0 official release",
       "summary": "Official Antigravity changelog entry for v2.40.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.0",
-      "published_at": "2026-12-13T04:13:21.138Z",
+      "published_at": "2026-12-13T19:26:36.455Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-13T04:13:21.138Z",
+      "published_at": "2026-12-13T19:26:36.455Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-13T04:13:21.138Z",
+      "published_at": "2026-12-13T19:26:36.455Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-13T04:13:21.138Z",
+      "published_at": "2026-12-13T19:26:36.455Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,85 +117,85 @@
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261213.g2ecf9dce4.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-13T04:13:21.126Z",
+      "published_at": "2026-12-13T19:26:36.448Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-5b33013393a2",
+      "id": "forum-agy-b069652bb9d1",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Privacy Concerns & Alternative Account Verification Methods",
-      "summary": "Title: Privacy Concerns Regarding Mandatory Face Verification and SMS Authentication I would like to express my concerns and dissatisfaction with the current verification process. 1. Face Verification and User Privacy I…",
-      "url": "https://discuss.ai.google.dev/t/privacy-concerns-alternative-account-verification-methods/213074",
-      "published_at": "2026-12-13T04:11:27.000Z",
+      "title": "Antigravity license_required – Personal Gmail in India blocked despite successful age verification",
+      "summary": "My personal Google account is unable to access Antigravity despite successful age verification and authentication. Environment OS: Windows 11 Country: India Account type: Personal Gmail Troubleshooting completed Age ver…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-license-required-personal-gmail-in-india-blocked-despite-successful-age-verification/213349",
+      "published_at": "2026-12-13T19:15:25.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-4ea221fe491b",
+      "id": "forum-agy-0c7092aabd06",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Google AI Ultra (20x) account hit with 403 ToS suspension after trying the official Pi pilot",
-      "summary": "Hi team, I’m a paid Google AI Ultra (20x) subscriber. My Antigravity access was recently suspended (403 / ToS violation notice) shortly after I tried connecting Pi through the official Ultra pilot program. I did not sha…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-ultra-20x-account-hit-with-403-tos-suspension-after-trying-the-official-pi-pilot/213071",
-      "published_at": "2026-12-13T04:03:23.000Z",
+      "title": "Feature Request: Confirmation prompt before closing",
+      "summary": "Please add an optional confirmation dialog before closing Antigravity (e.g., “Are you sure you want to exit?” ), especially when active agent sessions, tasks, or unsaved changes are running. Accidentally hitting the clo…",
+      "url": "https://discuss.ai.google.dev/t/feature-request-confirmation-prompt-before-closing/213348",
+      "published_at": "2026-12-13T19:11:51.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-feec449d99c1",
+      "id": "forum-agy-256e34a9ad00",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Claude/GPT weekly quota shows 100% used, but I never used Claude models (Antigravity Pro)",
-      "summary": "Summary My Claude and GPT models weekly quota ( 3p-weekly ) in Google Antigravity suddenly dropped to 0.00% remaining , even though I have never used Claude or GPT models in Antigravity (I have a separate direct Claude…",
-      "url": "https://discuss.ai.google.dev/t/claude-gpt-weekly-quota-shows-100-used-but-i-never-used-claude-models-antigravity-pro/213070",
-      "published_at": "2026-12-13T03:59:16.000Z",
+      "title": "Google AI Ultra active, stuck on \"Verify your account\" (HTTP 500 & unreachable +3197001002001 SMS gateway) — Case ID 7-3551000042327",
+      "summary": "Hi Antigravity team, I upgraded from Pro to Google AI Ultra via the Apple App Store. My Ultra plan is active across Google One and Gemini web, and age verification was already completed previously. However, Antigravity…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-ultra-active-stuck-on-verify-your-account-http-500-unreachable-3197001002001-sms-gateway-case-id-7-3551000042327/213336",
+      "published_at": "2026-12-13T18:06:28.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-ef71a76c2e8f",
+      "id": "forum-agy-b535e32b4b97",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity CLI (agy) suspended – appeal submitted Dec 12, requesting manual review (403)",
-      "summary": "Hi Antigravity team, My Antigravity access has been suspended for a Terms of Service violation, and I have submitted an appeal via Google Antigravity today (Dec 12, 2026). Account: the Google account I’m posting from (…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-cli-agy-suspended-appeal-submitted-dec-12-requesting-manual-review-403/213062",
-      "published_at": "2026-12-13T03:42:31.000Z",
+      "title": "Antigravity panel in Gemini for macOS quits when clicking UI (model selector, View Usage, embedded browser) during voice recording or a tool call",
+      "summary": "Environment Host app: Gemini for macOS 1.153.4.1690 ( com.google.GeminiMacOS ), hosting the Antigravity panel Standalone app: Antigravity 2.40.0 ( com.google.antigravity ), auto-updated from 2.39.0 on 12 Dec 2026 OS / H…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-panel-in-gemini-for-macos-quits-when-clicking-ui-model-selector-view-usage-embedded-browser-during-voice-recording-or-a-tool-call/213335",
+      "published_at": "2026-12-13T17:54:29.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-02cd189bdf63",
+      "id": "forum-agy-7b749f9d1681",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Backend Entitlement Desync] Portal confirms Antigravity access is active, but chat still returns \"This service has been disabled\"",
-      "summary": "Hi Google Antigravity Team, I am experiencing a backend entitlement desync on my Google Account where the access portal confirms my account is active, yet the model backend blocks every conversation request. Issue Summa…",
-      "url": "https://discuss.ai.google.dev/t/backend-entitlement-desync-portal-confirms-antigravity-access-is-active-but-chat-still-returns-this-service-has-been-disabled/213060",
-      "published_at": "2026-12-13T03:38:49.000Z",
+      "title": "Antigravity ToS appeal stuck \"Under Review\" for 6 days",
+      "summary": "Hi team @Rebbanpalli_Naveen @Jagadeesh_Vadapalli My account was suspended from Antigravity about 6 days ago (around Dec 7–8) after connecting a session through Claude Code. I have completely disconnected the third-party…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-tos-appeal-stuck-under-review-for-6-days/213330",
+      "published_at": "2026-12-13T17:41:49.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-2c63c79c1b01",
+      "id": "forum-agy-1abedc79df38",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Just registered in Google Ultra x5 weekly quote is draining as much as session quota",
-      "summary": "Look at this image, I’m barely 10 turns, I dont even use it to code yet just check my medium-sized repo: I had Pro on my other account, its better than this, is this really how antigravity works now? I’m already regrett…",
-      "url": "https://discuss.ai.google.dev/t/just-registered-in-google-ultra-x5-weekly-quote-is-draining-as-much-as-session-quota/213056",
-      "published_at": "2026-12-13T03:25:39.000Z",
+      "title": "Ultra account disabled, verification deadlock — password/authenticator/passkey pass, only SMS to unknown number ending 90, cannot reach Start Appeal",
+      "summary": "My account kkxyytech@gmail.com was disabled Dec 13, 2026. I can pass password, recovery email, authenticator app and passkey, then sign-in only offers SMS to a phone ending in 90 that I never added. On Sep 18, 2026 at 1…",
+      "url": "https://discuss.ai.google.dev/t/ultra-account-disabled-verification-deadlock-password-authenticator-passkey-pass-only-sms-to-unknown-number-ending-90-cannot-reach-start-appeal/213329",
+      "published_at": "2026-12-13T17:41:25.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
