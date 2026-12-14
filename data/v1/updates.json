@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T19:26:36.371Z",
-  "total_count": 52,
+  "generated_at": "2026-12-14T08:43:55.941Z",
+  "total_count": 53,
   "items": [
     {
       "id": "devblog-16eff82eabb1",
@@ -13,7 +13,7 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-13T19:26:37.192Z",
+      "published_at": "2026-12-14T08:43:56.621Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,21 +26,8 @@
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like th…",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "published_at": "2026-12-13T19:26:37.192Z",
+      "published_at": "2026-12-14T08:43:56.621Z",
       "source": "Google Developers Blog"
-    },
-    {
-      "id": "claude-code-releases-705d18fb3c9f",
-      "provider": "anthropic",
-      "product": "claude-code",
-      "category": "release",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Anthropic Claude Code Releases: v2.1.346",
-      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's…",
-      "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-13T19:26:36.457Z",
-      "source": "Anthropic Claude Code Releases"
     },
     {
       "id": "codex-cli-releases-6b522d124dcf",
@@ -52,8 +39,21 @@
       "title": "OpenAI Codex Releases: 0.178.0-alpha.5",
       "summary": "Release 0.178.0-alpha.5",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-13T19:26:36.456Z",
+      "published_at": "2026-12-14T08:43:56.049Z",
       "source": "OpenAI Codex Releases"
+    },
+    {
+      "id": "claude-code-releases-705d18fb3c9f",
+      "provider": "anthropic",
+      "product": "claude-code",
+      "category": "release",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Anthropic Claude Code Releases: v2.1.346",
+      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's…",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "published_at": "2026-12-14T08:43:56.049Z",
+      "source": "Anthropic Claude Code Releases"
     },
     {
       "id": "agy-changelog-5d207c995507",
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.40.0 official release",
       "summary": "Official Antigravity changelog entry for v2.40.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.0",
-      "published_at": "2026-12-13T19:26:36.455Z",
+      "published_at": "2026-12-14T08:43:56.047Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-13T19:26:36.455Z",
+      "published_at": "2026-12-14T08:43:56.047Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.38.0 official release",
       "summary": "Official Antigravity changelog entry for v2.38.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.38.0",
-      "published_at": "2026-12-13T19:26:36.455Z",
+      "published_at": "2026-12-14T08:43:56.047Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.37.0 official release",
       "summary": "Official Antigravity changelog entry for v2.37.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
-      "published_at": "2026-12-13T19:26:36.455Z",
+      "published_at": "2026-12-14T08:43:56.047Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -115,88 +115,114 @@
       "severity": "normal",
       "trust_level": "official",
       "title": "@google/gemini-cli v0.73.0 (npm latest)",
-      "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261213.g2ecf9dce4.",
+      "summary": "Current npm dist-tags: latest=0.73.0, preview=0.74.0-preview.0, nightly=0.75.0-nightly.20261214.g1ae374fd5.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0",
-      "published_at": "2026-12-13T19:26:36.448Z",
+      "published_at": "2026-12-14T08:43:56.034Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-b069652bb9d1",
+      "id": "forum-agy-36e9b7ed8ad7",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity license_required – Personal Gmail in India blocked despite successful age verification",
-      "summary": "My personal Google account is unable to access Antigravity despite successful age verification and authentication. Environment OS: Windows 11 Country: India Account type: Personal Gmail Troubleshooting completed Age ver…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-license-required-personal-gmail-in-india-blocked-despite-successful-age-verification/213349",
-      "published_at": "2026-12-13T19:15:25.000Z",
+      "title": "Request for Manual Review – Google Antigravity Account Suspended, Appeal Still Under Review",
+      "summary": "Dear Google Antigravity Team, I am writing to respectfully request your assistance regarding the suspension of my Google Antigravity account. I have already submitted an appeal through the official appeal portal. Howeve…",
+      "url": "https://discuss.ai.google.dev/t/request-for-manual-review-google-antigravity-account-suspended-appeal-still-under-review/213776",
+      "published_at": "2026-12-14T08:39:00.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-0c7092aabd06",
+      "id": "forum-agy-0166c1515e73",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Feature Request: Confirmation prompt before closing",
-      "summary": "Please add an optional confirmation dialog before closing Antigravity (e.g., “Are you sure you want to exit?” ), especially when active agent sessions, tasks, or unsaved changes are running. Accidentally hitting the clo…",
-      "url": "https://discuss.ai.google.dev/t/feature-request-confirmation-prompt-before-closing/213348",
-      "published_at": "2026-12-13T19:11:51.000Z",
+      "title": "Antigravity Backend Desync: App/CLI shows ToS disabled, but Appeal portal shows Active (Appealed Dec 10)",
+      "summary": "Hi team, My Antigravity access is stuck in a backend desync state. Issue: Both the GUI app and agy CLI show “This service has been disabled in this account for violation of Terms of Service.” Appeal Portal: Clicking “Su…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-backend-desync-app-cli-shows-tos-disabled-but-appeal-portal-shows-active-appealed-dec-10/213775",
+      "published_at": "2026-12-14T08:28:25.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-256e34a9ad00",
+      "id": "forum-agy-284b0e5213f5",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Google AI Ultra active, stuck on \"Verify your account\" (HTTP 500 & unreachable +3197001002001 SMS gateway) — Case ID 7-3551000042327",
-      "summary": "Hi Antigravity team, I upgraded from Pro to Google AI Ultra via the Apple App Store. My Ultra plan is active across Google One and Gemini web, and age verification was already completed previously. However, Antigravity…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-ultra-active-stuck-on-verify-your-account-http-500-unreachable-3197001002001-sms-gateway-case-id-7-3551000042327/213336",
-      "published_at": "2026-12-13T18:06:28.000Z",
+      "title": "Subject: Escalation Request – Unresolved Antigravity Account Suspension (Case ID:2-7779000041370)",
+      "summary": "Hello Google One Support Team, I am following up on my existing support ticket ( Case ID :2-7779000041370 ). During my previous live chat, I was informed that I would receive an email update within 24 hours, but I have…",
+      "url": "https://discuss.ai.google.dev/t/subject-escalation-request-unresolved-antigravity-account-suspension-case-id-2-7779000041370/213762",
+      "published_at": "2026-12-14T08:14:43.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-b535e32b4b97",
+      "id": "forum-agy-446ec37a601d",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity panel in Gemini for macOS quits when clicking UI (model selector, View Usage, embedded browser) during voice recording or a tool call",
-      "summary": "Environment Host app: Gemini for macOS 1.153.4.1690 ( com.google.GeminiMacOS ), hosting the Antigravity panel Standalone app: Antigravity 2.40.0 ( com.google.antigravity ), auto-updated from 2.39.0 on 12 Dec 2026 OS / H…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-panel-in-gemini-for-macos-quits-when-clicking-ui-model-selector-view-usage-embedded-browser-during-voice-recording-or-a-tool-call/213335",
-      "published_at": "2026-12-13T17:54:29.000Z",
+      "title": "Antigravity stuck in \"Further action is required\" verification loop after successful authentication (Google AI Plus account)",
+      "summary": "My Google account has an active Google AI Plus plan (trial, benefits until 2027-01-13; auto-renew already cancelled). OAuth authentication completes successfully and the browser page says “Authentication successful”, li…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-stuck-in-further-action-is-required-verification-loop-after-successful-authentication-google-ai-plus-account/213760",
+      "published_at": "2026-12-14T08:00:01.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-7b749f9d1681",
+      "id": "forum-agy-e6e58ca4f708",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity ToS appeal stuck \"Under Review\" for 6 days",
-      "summary": "Hi team @Rebbanpalli_Naveen @Jagadeesh_Vadapalli My account was suspended from Antigravity about 6 days ago (around Dec 7–8) after connecting a session through Claude Code. I have completely disconnected the third-party…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-tos-appeal-stuck-under-review-for-6-days/213330",
-      "published_at": "2026-12-13T17:41:49.000Z",
+      "title": "Antigravity Appeal Stuck \"Under Review\" Since Dec 11 - Google AI Pro Subscriber Requesting Manual Review",
+      "summary": "Hi @Rebbanpalli_Naveen @Jagadeesh_Vadapalli , My Google Antigravity access was disabled with the message “This service has been disabled in this account for violation of Terms of Service.” I submitted the official appea…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-appeal-stuck-under-review-since-dec-11-google-ai-pro-subscriber-requesting-manual-review/213755",
+      "published_at": "2026-12-14T07:52:45.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-1abedc79df38",
+      "id": "forum-agy-1fa6b8b098c5",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Ultra account disabled, verification deadlock — password/authenticator/passkey pass, only SMS to unknown number ending 90, cannot reach Start Appeal",
-      "summary": "My account kkxyytech@gmail.com was disabled Dec 13, 2026. I can pass password, recovery email, authenticator app and passkey, then sign-in only offers SMS to a phone ending in 90 that I never added. On Sep 18, 2026 at 1…",
-      "url": "https://discuss.ai.google.dev/t/ultra-account-disabled-verification-deadlock-password-authenticator-passkey-pass-only-sms-to-unknown-number-ending-90-cannot-reach-start-appeal/213329",
-      "published_at": "2026-12-13T17:41:25.000Z",
+      "title": "Request for Manual Review: Antigravity Service Disabled (Appeal Pending)",
+      "summary": "Hi Google Antigravity Team, My account’s access to Antigravity was recently disabled for a Terms of Service violation. I previously tested a third-party reverse proxy once without realizing it violated the ToS, and I si…",
+      "url": "https://discuss.ai.google.dev/t/request-for-manual-review-antigravity-service-disabled-appeal-pending/213754",
+      "published_at": "2026-12-14T07:51:12.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "gh-cli-3c3e63e184f1",
+      "provider": "google",
+      "product": "gemini-cli",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "gemini-cli Release v0.75.0-nightly.20261214.g1ae374fd5",
+      "summary": "What's Changed fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in #30748 Full Changelog : v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374f…",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+      "published_at": "2026-12-14T01:16:10.000Z",
+      "source": "GitHub Releases (google-gemini/gemini-cli)"
+    },
+    {
+      "id": "openai-inc-959ceb2b3ed1",
+      "provider": "openai",
+      "product": "openai-api",
+      "category": "incident",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "Elevated error rates in ChatGPT, Codex",
+      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "url": "https://status.openai.com/",
+      "published_at": "2026-12-13T21:56:13Z",
+      "source": "OpenAI Status"
     },
     {
       "id": "gh-cli-0576741ce87b",
@@ -314,19 +340,6 @@
       "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_09_2026",
       "published_at": "2026-12-09T08:00:00.000Z",
       "source": "Gemini Enterprise Release Notes"
-    },
-    {
-      "id": "gh-cli-7a72aef598f5",
-      "provider": "google",
-      "product": "gemini-cli",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "gemini-cli Release v0.73.0-nightly.20261209.g47337ee16",
-      "summary": "What's Changed chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in #30672 Full Changelog : v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16",
-      "published_at": "2026-12-09T01:26:13.000Z",
-      "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
       "id": "aiblog-c876d96cc3a8",
