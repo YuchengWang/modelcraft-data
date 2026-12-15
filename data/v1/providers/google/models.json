@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T08:43:55.941Z",
+  "generated_at": "2026-12-15T06:27:23.375Z",
   "providers": [
     {
       "id": "google",
@@ -136,7 +136,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -297,7 +297,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -449,7 +449,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -729,7 +729,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -975,7 +975,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -2051,7 +2051,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2149,7 +2149,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2245,7 +2245,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2341,7 +2341,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2437,7 +2437,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2535,7 +2535,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2633,7 +2633,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2729,7 +2729,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2827,7 +2827,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2925,7 +2925,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3023,7 +3023,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3119,7 +3119,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3215,7 +3215,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3311,7 +3311,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3409,7 +3409,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3507,7 +3507,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3605,7 +3605,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3703,7 +3703,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3799,7 +3799,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3897,7 +3897,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3993,7 +3993,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4091,7 +4091,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4189,7 +4189,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4287,7 +4287,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4385,7 +4385,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4481,7 +4481,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4579,7 +4579,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4677,7 +4677,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4775,7 +4775,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4873,7 +4873,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4971,7 +4971,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-13T04:13:21.024Z"
+          "last_seen_at": "2026-12-15T06:27:23.375Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
