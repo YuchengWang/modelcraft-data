@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T14:08:49.617Z",
+  "generated_at": "2026-12-16T22:18:22.547Z",
   "providers": [
     {
       "id": "google",
@@ -136,7 +136,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -297,7 +297,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -449,7 +449,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -729,7 +729,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -975,7 +975,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -2051,7 +2051,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2149,7 +2149,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2245,7 +2245,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2341,7 +2341,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2437,7 +2437,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2535,7 +2535,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2633,7 +2633,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2729,7 +2729,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2827,7 +2827,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2925,7 +2925,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3023,7 +3023,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3119,7 +3119,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3215,7 +3215,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3311,7 +3311,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3409,7 +3409,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3507,7 +3507,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3605,7 +3605,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3703,7 +3703,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3799,7 +3799,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3897,7 +3897,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3993,7 +3993,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4091,7 +4091,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4189,7 +4189,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4287,7 +4287,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4385,7 +4385,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4481,7 +4481,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4579,7 +4579,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4677,7 +4677,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4775,7 +4775,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4873,7 +4873,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4971,10 +4971,202 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-15T06:27:23.375Z"
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
+    },
+    {
+      "id": "gemini-live-1",
+      "provider": "google",
+      "api_model_id": "gemini-live-1",
+      "aliases": [],
+      "display_name": "Gemini Live 1",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-16T22:18:22.547Z",
+      "last_seen_in_api_at": "2026-12-16T22:18:22.547Z",
+      "missing_streak": 0,
+      "summary": "Gemini Live 1",
+      "specs": {
+        "context_window_tokens": 131072,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-flash-latest. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-live-1 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
+        }
+      },
+      "verified_at": "2026-12-16T22:18:22.547Z"
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "provider": "google",
+      "api_model_id": "gemini-live-duplex-1",
+      "aliases": [],
+      "display_name": "Gemini Live Duplex 1",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-16T22:18:22.547Z",
+      "last_seen_in_api_at": "2026-12-16T22:18:22.547Z",
+      "missing_streak": 0,
+      "summary": "Gemini Live Duplex 1",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-flash-latest. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-live-duplex-1 via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-16T22:18:22.547Z"
+        }
+      },
+      "verified_at": "2026-12-16T22:18:22.547Z"
     }
   ],
   "orchestrator_recipes": [
