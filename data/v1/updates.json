@@ -1,21 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T02:35:37.939Z",
-  "total_count": 53,
+  "generated_at": "2026-12-16T14:08:49.617Z",
+  "total_count": 51,
   "items": [
-    {
-      "id": "devblog-16eff82eabb1",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
-      "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
-      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-16T02:35:38.363Z",
-      "source": "Google Developers Blog"
-    },
     {
       "id": "devblog-c36486aaeadd",
       "provider": "google",
@@ -26,7 +13,20 @@
       "title": "Google AI Studio: Publish more, see your data, track usage",
       "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Publ…",
       "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-      "published_at": "2026-12-16T02:35:38.362Z",
+      "published_at": "2026-12-16T14:08:50.236Z",
+      "source": "Google Developers Blog"
+    },
+    {
+      "id": "devblog-16eff82eabb1",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "blog",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "published_at": "2026-12-16T14:08:50.236Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.348",
       "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+…",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-16T02:35:38.096Z",
+      "published_at": "2026-12-16T14:08:49.686Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -49,10 +49,10 @@
       "category": "release",
       "severity": "normal",
       "trust_level": "official",
-      "title": "OpenAI Codex Releases: 0.179.0-alpha.5",
-      "summary": "Release 0.179.0-alpha.5",
+      "title": "OpenAI Codex Releases: 0.180.0-alpha.2",
+      "summary": "Release 0.180.0-alpha.2",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-16T02:35:38.095Z",
+      "published_at": "2026-12-16T14:08:49.685Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Antigravity App v2.41.1 official release",
       "summary": "Official Antigravity changelog entry for v2.41.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.1",
-      "published_at": "2026-12-16T02:35:38.094Z",
+      "published_at": "2026-12-16T14:08:49.684Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Antigravity App v2.40.1 official release",
       "summary": "Official Antigravity changelog entry for v2.40.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.1",
-      "published_at": "2026-12-16T02:35:38.094Z",
+      "published_at": "2026-12-16T14:08:49.684Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.40.0 official release",
       "summary": "Official Antigravity changelog entry for v2.40.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.0",
-      "published_at": "2026-12-16T02:35:38.094Z",
+      "published_at": "2026-12-16T14:08:49.684Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.39.0 official release",
       "summary": "Official Antigravity changelog entry for v2.39.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
-      "published_at": "2026-12-16T02:35:38.094Z",
+      "published_at": "2026-12-16T14:08:49.684Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,72 +117,85 @@
       "title": "@google/gemini-cli v0.74.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.74.0, preview=0.75.0-preview.0, nightly=0.76.0-nightly.20261216.g92fd5619b.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.74.0",
-      "published_at": "2026-12-16T02:35:38.085Z",
+      "published_at": "2026-12-16T14:08:49.677Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-735661460a4d",
+      "id": "forum-agy-50fdd60f870c",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Gemini Desktop macOS：Add 'Turbo Mode' (Auto-Approval) for Task Mode on Gemini Desktop for Mac",
-      "summary": "Hi team, I’ve been using Task Mode on the Gemini Desktop app for Mac, and it’s been super helpful for streamlining workflows. However, having to manually approve every single step slows down the process significantly. I…",
-      "url": "https://discuss.ai.google.dev/t/gemini-desktop-macos-add-turbo-mode-auto-approval-for-task-mode-on-gemini-desktop-for-mac/214510",
-      "published_at": "2026-12-16T02:23:23.000Z",
+      "title": "Request for manual review: Antigravity ToS suspension pending for 4 days (since Dec 12)",
+      "summary": "Hi Antigravity Team, I am requesting a manual review of my Antigravity account suspension. I submitted the official Appeal Form 4 days ago and have not seen any status update yet. Account & Incident Details: Error ID: d…",
+      "url": "https://discuss.ai.google.dev/t/request-for-manual-review-antigravity-tos-suspension-pending-for-4-days-since-dec-12/214810",
+      "published_at": "2026-12-16T14:00:41.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-d933de5a7f2b",
+      "id": "forum-agy-e445ca2e4cb4",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity Account Suspended – Request for Review and Reinstatement",
-      "summary": "Dear Google Antigravity Team, My access to Google Antigravity has recently been suspended due to an alleged violation of the Terms of Service. I am a graduate student majoring in Information and Communication Engineerin…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-account-suspended-request-for-review-and-reinstatement/214505",
-      "published_at": "2026-12-16T02:00:54.000Z",
+      "title": "Antigravity CLI 1.5.32 on Windows hangs on AskQuestion tool (Waiting... forever)",
+      "summary": "Environment: - OS: Windows (PowerShell 7.7.1 standalone and Orca PTY) - Antigravity CLI: 1.5.32 (agy.exe) - Model: Gemini 4 Hydrogen (Medium) / Gemini 4 Neon (High) Steps to reproduce: 1. Run `agy` in PowerShell 7.7.1.…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-cli-1-5-32-on-windows-hangs-on-askquestion-tool-waiting-forever/214809",
+      "published_at": "2026-12-16T13:57:27.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-9c38dbb48e88",
+      "id": "forum-agy-6e47a9273063",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "The account is restricted on Gemini Web and Antigravity (displaying prompts like \"Model not available\" or \"Something went wrong\"), but it works as expected in Google AI Studio",
-      "summary": "Issue Summary: My personal Google account is currently unable to access the Gemini web interface (“This account cannot use Gemini”) and fails to load models in the official Google Antigravity client (Model unavailable,…",
-      "url": "https://discuss.ai.google.dev/t/the-account-is-restricted-on-gemini-web-and-antigravity-displaying-prompts-like-model-not-available-or-something-went-wrong-but-it-works-as-expected-in-google-ai-studio/214504",
-      "published_at": "2026-12-16T01:58:30.000Z",
+      "title": "Claude quota timer stuck on \"refresh in less than a minute\"",
+      "summary": "Hi, I’m on Google AI Ultra and the quota countdown for Claude models has been broken on my account for the past few days. At first, only the 5-hour limit was stuck saying “it will fully refresh in less than a minute” wh…",
+      "url": "https://discuss.ai.google.dev/t/claude-quota-timer-stuck-on-refresh-in-less-than-a-minute/214808",
+      "published_at": "2026-12-16T13:42:54.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "openai-inc-99812435aeaa",
-      "provider": "openai",
-      "product": "openai-api",
-      "category": "incident",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Some private plugin skills may not load in ChatGPT",
-      "summary": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
-      "url": "https://status.openai.com/",
-      "published_at": "2026-12-16T01:56:12Z",
-      "source": "OpenAI Status"
-    },
-    {
-      "id": "forum-agy-4003c15c5114",
+      "id": "forum-agy-a44a934f3a44",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Ai studio recursive workspace re-indexing bug",
-      "summary": "AI Studio export to Antigravity failed to transfer conversation context cleanly, causing recursive workspace re-indexing and nearly burning my entire 5-hour quota within minutes (both on Gemini and after switching to Cl…",
-      "url": "https://discuss.ai.google.dev/t/ai-studio-recursive-workspace-re-indexing-bug/214494",
-      "published_at": "2026-12-16T01:14:28.000Z",
+      "title": "Limits just vanishing (caused by downloading it in Drive D )",
+      "summary": "so downloaded my antigravity in Local Disc D and after i launched it there was a note saying that i wasted all of my limits and also I have the pro subscription.It is strange that i used all my limits without even havin…",
+      "url": "https://discuss.ai.google.dev/t/limits-just-vanishing-caused-by-downloading-it-in-drive-d/214807",
+      "published_at": "2026-12-16T13:41:12.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-15497a1ed8a3",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Reset my antigravity weekly usage",
+      "summary": "hi there my antigravity limits are hit very very fast, and even when i decide to use claude model my limit hits 0% my error ID: Error: Your AI credits balance is too low to continue. (Error ID: 8ca6ede9-b34b-438b-a22a-7…",
+      "url": "https://discuss.ai.google.dev/t/reset-my-antigravity-weekly-usage/214801",
+      "published_at": "2026-12-16T13:09:55.000Z",
+      "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "forum-agy-81e7fe6d2a23",
+      "provider": "antigravity",
+      "product": "agy",
+      "category": "forum",
+      "severity": "info",
+      "trust_level": "community",
+      "title": "Feature Request: Better Quota & Refresh Cycle for Google AI Plus Subscribers in Antigravity",
+      "summary": "Hello Antigravity Team, I am a Google AI Plus subscriber and I enjoy using Antigravity for my daily development workflow. However, I am writing to share my frustration regarding the current usage limits for the Plus tie…",
+      "url": "https://discuss.ai.google.dev/t/feature-request-better-quota-refresh-cycle-for-google-ai-plus-subscribers-in-antigravity/214795",
+      "published_at": "2026-12-16T12:56:36.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
@@ -197,32 +210,6 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b",
       "published_at": "2026-12-16T01:12:04.000Z",
       "source": "GitHub Releases (google-gemini/gemini-cli)"
-    },
-    {
-      "id": "forum-agy-bf0e25195917",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Resuming an old session after restarting Antigravity is extremely slow (<10 tps), new sessions are normal",
-      "summary": "Steps to reproduce: Start a new session (Gemini 4 Neon) and send a single short message. Speed is normal. Quit Antigravity completely. Reopen Antigravity and resume that same session. Send another short message. Actual:…",
-      "url": "https://discuss.ai.google.dev/t/resuming-an-old-session-after-restarting-antigravity-is-extremely-slow-10-tps-new-sessions-are-normal/214493",
-      "published_at": "2026-12-16T01:10:22.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
-    },
-    {
-      "id": "forum-agy-03cb0c8ef825",
-      "provider": "antigravity",
-      "product": "agy",
-      "category": "forum",
-      "severity": "info",
-      "trust_level": "community",
-      "title": "Windows desktop stuck on Select plan verification loop after auth_success_gemini",
-      "summary": "Personal Gmail account, account country United States, free personal Antigravity plan, Windows desktop app. Updated from 2.40.0 to the latest official build on Dec 16, 2026, issue persists. OAuth sign-in succeeds and th…",
-      "url": "https://discuss.ai.google.dev/t/windows-desktop-stuck-on-select-plan-verification-loop-after-auth-success-gemini/214492",
-      "published_at": "2026-12-16T01:08:31.000Z",
-      "source": "Google AI Developers Forum (Antigravity)"
     },
     {
       "id": "gh-cli-95f30a1809aa",
@@ -290,19 +277,6 @@
       "source": "Gemini Enterprise Release Notes"
     },
     {
-      "id": "openai-inc-fd63f01e48db",
-      "provider": "openai",
-      "product": "openai-api",
-      "category": "incident",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "Delays opening and sharing files in ChatGPT",
-      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-      "url": "https://status.openai.com/",
-      "published_at": "2026-12-15T01:35:11Z",
-      "source": "OpenAI Status"
-    },
-    {
       "id": "gh-cli-6ae923bb2a94",
       "provider": "google",
       "product": "gemini-cli",
@@ -329,14 +303,14 @@
       "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
-      "id": "aistudio-cl-61017af230f4",
+      "id": "aistudio-cl-909ee2401cbd",
       "provider": "google",
       "product": "gemini-api",
       "category": "model",
       "severity": "normal",
       "trust_level": "official",
-      "title": "Gemini Decision 2 (`gemini-decision-2`) (December 15, 2026)",
-      "summary": "Released",
+      "title": "Gemini 4 Argon deprecation (December 15, 2026)",
+      "summary": "`gemini-4-argon` is",
       "url": "https://aistudio.google.com/docs/changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "source": "Google AI Studio Changelog"
