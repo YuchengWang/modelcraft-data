@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T09:31:59.436Z",
+  "generated_at": "2026-12-17T16:24:47.231Z",
   "total_count": 53,
   "items": [
     {
@@ -13,7 +13,20 @@
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Dir…",
       "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-      "published_at": "2026-12-17T09:31:59.972Z",
+      "published_at": "2026-12-17T16:24:48.027Z",
+      "source": "Google Developers Blog"
+    },
+    {
+      "id": "devblog-887cb5480b04",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "blog",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…",
+      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "published_at": "2026-12-17T16:24:48.026Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +39,7 @@
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
-      "published_at": "2026-12-17T09:31:59.971Z",
+      "published_at": "2026-12-17T16:24:48.026Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +52,7 @@
       "title": "Google AI Studio: Publish more, see your data, track usage",
       "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Publ…",
       "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-      "published_at": "2026-12-17T09:31:59.971Z",
+      "published_at": "2026-12-17T16:24:48.026Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +65,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.351",
       "summary": "What's changed Bug fixes and reliability improvements",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-17T09:31:59.546Z",
+      "published_at": "2026-12-17T16:24:47.299Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -65,7 +78,7 @@
       "title": "OpenAI Codex Releases: 0.179.0-alpha.5.1",
       "summary": "Release 0.179.0-alpha.5.1",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-17T09:31:59.545Z",
+      "published_at": "2026-12-17T16:24:47.298Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -78,7 +91,7 @@
       "title": "Antigravity App v2.41.2 official release",
       "summary": "Official Antigravity changelog entry for v2.41.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.2",
-      "published_at": "2026-12-17T09:31:59.543Z",
+      "published_at": "2026-12-17T16:24:47.297Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -91,7 +104,7 @@
       "title": "Antigravity App v2.41.1 official release",
       "summary": "Official Antigravity changelog entry for v2.41.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.1",
-      "published_at": "2026-12-17T09:31:59.543Z",
+      "published_at": "2026-12-17T16:24:47.297Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +117,7 @@
       "title": "Antigravity App v2.40.1 official release",
       "summary": "Official Antigravity changelog entry for v2.40.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.1",
-      "published_at": "2026-12-17T09:31:59.543Z",
+      "published_at": "2026-12-17T16:24:47.297Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +130,7 @@
       "title": "Antigravity App v2.40.0 official release",
       "summary": "Official Antigravity changelog entry for v2.40.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.0",
-      "published_at": "2026-12-17T09:31:59.543Z",
+      "published_at": "2026-12-17T16:24:47.297Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -130,85 +143,85 @@
       "title": "@google/gemini-cli v0.74.0 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.74.0, preview=0.75.0-preview.0, nightly=0.76.0-nightly.20261217.g34a994f4e.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.74.0",
-      "published_at": "2026-12-17T09:31:59.532Z",
+      "published_at": "2026-12-17T16:24:47.290Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-8697e4d11c45",
+      "id": "forum-agy-27627674d6c0",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Auth Bug] Active Paid Google AI Pro Subscriber Stuck in \"Too Many Verification Attempts\" Loop on AI Studio & Antigravity",
-      "summary": "Hello Google AI / Antigravity Team, I am an active paid Google AI Pro (5 TB) subscriber (subscription just renewed via Google Play on December 15, 2026), and my account is currently locked in a persistent “too many veri…",
-      "url": "https://discuss.ai.google.dev/t/auth-bug-active-paid-google-ai-pro-subscriber-stuck-in-too-many-verification-attempts-loop-on-ai-studio-antigravity/215178",
-      "published_at": "2026-12-17T09:25:42.000Z",
+      "title": "Claude Opus 5.5 Medium – One Prompt Exhausted 100% of 5-Hour Quota and 50% of Weekly Quota in Antigravity",
+      "summary": "I can confirm that I experienced exactly the same issue. I used Claude Opus 5.5 Medium for just ONE prompt in Google Antigravity. Immediately afterward: 5-hour Claude/GPT quota: 100% → 0% Weekly Claude/GPT quota: 100% →…",
+      "url": "https://discuss.ai.google.dev/t/claude-opus-5-5-medium-one-prompt-exhausted-100-of-5-hour-quota-and-50-of-weekly-quota-in-antigravity/215307",
+      "published_at": "2026-12-17T16:06:40.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-59b00b643788",
+      "id": "forum-agy-9dda598dfa02",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Ultra] Weekly limit exhausted in ~2 days since Dec 1 - other labs at the same price last 4-5 days",
-      "summary": "I am a paying Google AI Ultra subscriber (about 500 PLN per month) and I use up my whole allowance in about 2 days. With comparable subscriptions from Anthropic and OpenAI at a similar price, the earliest I could ever h…",
-      "url": "https://discuss.ai.google.dev/t/ultra-weekly-limit-exhausted-in-2-days-since-dec-1-other-labs-at-the-same-price-last-4-5-days/215168",
-      "published_at": "2026-12-17T09:16:51.000Z",
+      "title": "Google .... Are you even looking at the issues, that People are facing?",
+      "summary": "Hi team, I’m experiencing an abnormally fast weekly quota drain on my Google AI Pro subscription inside Google Antigravity . Details: Subscription: Google AI Pro Model: Gemini 4 Hydrogen (Medium) Issue: My weekly limit…",
+      "url": "https://discuss.ai.google.dev/t/google-are-you-even-looking-at-the-issues-that-people-are-facing/215306",
+      "published_at": "2026-12-17T16:02:37.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-01f32ba0d5a5",
+      "id": "forum-agy-291fff3d8e7c",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Appeal Form Has No Text Box – Requesting Manual Review After Account Compromise (Error ID: 37b739a8-ba56-44ef-8ed6-b0eb3be348eb-10)",
-      "summary": "Hi Antigravity Team, My Google Antigravity access was recently restricted. I submitted an appeal through the official prompt link, but the form did not include a text box for me to explain what happened. I am posting he…",
-      "url": "https://discuss.ai.google.dev/t/appeal-form-has-no-text-box-requesting-manual-review-after-account-compromise-error-id-37b739a8-ba56-44ef-8ed6-b0eb3be348eb-10/215165",
-      "published_at": "2026-12-17T08:55:25.000Z",
+      "title": "Windows: Antigravity 2.41.2 stuck on \"Sign into Google\" — callback_received logged, then sign-in never completes (multiple accounts)",
+      "summary": "Environment Antigravity 2.41.2 (auto-updater reports this is the latest) Windows (desktop app, not WSL), Microsoft Edge as default browser No proxy (WinINET, WinHTTP and env vars all empty), Windows Defender only (netwo…",
+      "url": "https://discuss.ai.google.dev/t/windows-antigravity-2-41-2-stuck-on-sign-into-google-callback-received-logged-then-sign-in-never-completes-multiple-accounts/215305",
+      "published_at": "2026-12-17T16:00:47.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-81a11a5ac66c",
+      "id": "forum-agy-7bcc99c73db1",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Title: [Entitlement Sync Issue] Antigravity IDE stuck on expired \"Google AI Pro · Trial\" after joining active Pro Family Plan Body: Hi team, My Student Pro trial expired after Dec…",
-      "summary": "Hi team, My Student Pro trial expired after December 9, and I have since joined an active paid Google One Pro Family plan. Google One: Confirms “Google Antigravity” (with access to Gemini 4 Carbon and Opus 5.5) is activ…",
-      "url": "https://discuss.ai.google.dev/t/title-entitlement-sync-issue-antigravity-ide-stuck-on-expired-google-ai-pro-trial-after-joining-active-pro-family-plan-body-hi-team-my-student-pro-trial-expired-after-december-9-and-i-have-since-joined-an-active-paid-google-one-pro-family-plan/215162",
-      "published_at": "2026-12-17T08:54:38.000Z",
+      "title": "Appeal for Service Restriction – False Positive – Account shallumoir@gmail.com",
+      "summary": "Dear Google Support / Trust & Safety Team, I am writing to appeal the restriction on my account shallumoir@gmail.com for the Gemini/Antigravity service. The error message states: “This service has been disabled in this…",
+      "url": "https://discuss.ai.google.dev/t/appeal-for-service-restriction-false-positive-account-shallumoir-gmail-com/215303",
+      "published_at": "2026-12-17T15:46:27.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-b78b2497fd32",
+      "id": "forum-agy-2dd9b817cb69",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug] Gemini 4 Neon (XHigh) upstream prompt cache collapses to ~6% (~20k tokens) above ~250k context on Ultra 20x",
-      "summary": "Hi Antigravity team, I’m on Google AI Ultra 20x and just hit the same persistent upstream prompt caching collapse on Gemini 4 Neon (XHigh) that others have been reporting recently. What happened: In a single continuous…",
-      "url": "https://discuss.ai.google.dev/t/bug-gemini-4-neon-xhigh-upstream-prompt-cache-collapses-to-6-20k-tokens-above-250k-context-on-ultra-20x/215160",
-      "published_at": "2026-12-17T08:42:06.000Z",
+      "title": "Entitlement Desync Family Member",
+      "summary": "Hi team, My Google account is a non-manager member of a paid Google One AI Pro family group, and Google Antigravity is still classifying my plan as “Google AI Pro · Trial”, blocking access to Gemini 4 Neon and paid quot…",
+      "url": "https://discuss.ai.google.dev/t/entitlement-desync-family-member/215302",
+      "published_at": "2026-12-17T15:35:43.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-666293358cad",
+      "id": "forum-agy-a37c30345eb2",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[AI Ultra Subscriber] Second ToS Appeal Pending After Revoking Leftover Hermes OAuth (Error ID: 39794845-9e71-4b03-9623-b8bcca5a13c7-3071)",
-      "summary": "Hi Antigravity Team, I am a personal Google AI Ultra subscriber using the official Antigravity macOS client. Today (December 17, 2026), my Antigravity access was disabled due to a misunderstanding of the Hermes Agent OA…",
-      "url": "https://discuss.ai.google.dev/t/ai-ultra-subscriber-second-tos-appeal-pending-after-revoking-leftover-hermes-oauth-error-id-39794845-9e71-4b03-9623-b8bcca5a13c7-3071/215155",
-      "published_at": "2026-12-17T08:38:22.000Z",
+      "title": "[Entitlement Desync] Google AI Ultra account only showing Gemini 4 Hydrogen in T3 Code (Antigravity)",
+      "summary": "Hi everyone, I’m experiencing an entitlement desync with Google Antigravity on my Google AI Ultra account. Plan: Google AI Ultra (active, personal account) Region: Germany Client: T3 Code (native Antigravity provider /…",
+      "url": "https://discuss.ai.google.dev/t/entitlement-desync-google-ai-ultra-account-only-showing-gemini-4-hydrogen-in-t3-code-antigravity/215301",
+      "published_at": "2026-12-17T15:23:24.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
@@ -457,19 +470,6 @@
       "url": "https://aistudio.google.com/docs/changelog",
       "published_at": "2026-12-10T00:00:00.000Z",
       "source": "Google AI Studio Changelog"
-    },
-    {
-      "id": "aiblog-24af17d4f6e9",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "published_at": "2026-12-09T22:30:00.000Z",
-      "source": "Google AI Blog"
     },
     {
       "id": "gem-ent-a188d1bb0102",
