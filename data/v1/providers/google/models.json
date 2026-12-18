@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T12:25:24.975Z",
+  "generated_at": "2026-12-18T17:49:41.295Z",
   "providers": [
     {
       "id": "google",
@@ -66,7 +66,6 @@
       },
       "availability": {
         "products": [
-          "agy",
           "gemini-cli",
           "ai-studio",
           "vertex-ai"
@@ -126,8 +125,8 @@
       ],
       "channels": {
         "google_oauth": {
-          "available": true,
-          "lifecycle": "active",
+          "available": false,
+          "lifecycle": "removed",
           "billing_mode": "shared_bucket",
           "missing_streak": 0
         },
@@ -136,7 +135,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -219,7 +218,6 @@
       },
       "availability": {
         "products": [
-          "agy",
           "gemini-cli",
           "gemini-web",
           "ai-studio",
@@ -287,8 +285,8 @@
       ],
       "channels": {
         "google_oauth": {
-          "available": true,
-          "lifecycle": "active",
+          "available": false,
+          "lifecycle": "removed",
           "billing_mode": "shared_bucket",
           "missing_streak": 0
         },
@@ -297,7 +295,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -380,7 +378,6 @@
       },
       "availability": {
         "products": [
-          "agy",
           "gemini-cli",
           "gemini-web",
           "ai-studio",
@@ -439,8 +436,8 @@
       ],
       "channels": {
         "google_oauth": {
-          "available": true,
-          "lifecycle": "active",
+          "available": false,
+          "lifecycle": "removed",
           "billing_mode": "shared_bucket",
           "missing_streak": 0
         },
@@ -449,7 +446,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -729,7 +726,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -975,7 +972,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         },
         "gcp_vertex_adc": {
           "available": true,
@@ -2051,7 +2048,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2149,7 +2146,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2245,7 +2242,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2341,7 +2338,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2437,7 +2434,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2535,7 +2532,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2633,7 +2630,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2729,7 +2726,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2827,7 +2824,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -2925,7 +2922,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3023,7 +3020,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3119,7 +3116,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3215,7 +3212,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3311,7 +3308,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3409,7 +3406,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3507,7 +3504,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3605,7 +3602,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3703,7 +3700,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3799,7 +3796,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3897,7 +3894,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -3993,7 +3990,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4091,7 +4088,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4189,7 +4186,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4287,7 +4284,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4385,7 +4382,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4481,7 +4478,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4579,7 +4576,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4677,7 +4674,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4775,7 +4772,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4873,7 +4870,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -4971,7 +4968,7 @@
           "lifecycle": "preview",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-10T23:15:05.876Z"
@@ -5067,7 +5064,7 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-16T22:18:22.547Z"
@@ -5163,10 +5160,212 @@
           "lifecycle": "active",
           "billing_mode": "tiered_api_key",
           "missing_streak": 0,
-          "last_seen_at": "2026-12-16T22:18:22.547Z"
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
         }
       },
       "verified_at": "2026-12-16T22:18:22.547Z"
+    },
+    {
+      "id": "gemini-helium",
+      "provider": "google",
+      "api_model_id": "gemini-helium",
+      "aliases": [],
+      "display_name": "Gemini Helium",
+      "family": "Gemini",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-18T17:49:41.295Z",
+      "last_seen_in_api_at": "2026-12-18T17:49:41.295Z",
+      "missing_streak": 0,
+      "summary": "Gemini Helium",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 0.75,
+        "output_per_1m_usd": 3.75,
+        "cached_input_per_1m_usd": 0.075,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-flash-latest. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio",
+          "agy"
+        ],
+        "plans": [
+          "api",
+          "free",
+          "pro",
+          "ultra"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-helium via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
+        },
+        "google_oauth": {
+          "available": true,
+          "lifecycle": "active",
+          "last_seen_at": "2026-12-18T17:49:41.295Z",
+          "missing_streak": 0
+        }
+      },
+      "verified_at": "2026-12-18T17:49:41.295Z"
+    },
+    {
+      "id": "gemini-4-helium",
+      "provider": "google",
+      "api_model_id": "gemini-4-helium",
+      "aliases": [],
+      "display_name": "Gemini 4 Helium",
+      "family": "Gemini 4",
+      "codename": null,
+      "lifecycle": "active",
+      "deprecated_date": null,
+      "replacement_model_id": null,
+      "featured": false,
+      "needs_review": true,
+      "pricing_source": "estimated",
+      "first_seen_at": "2026-12-18T17:49:41.295Z",
+      "last_seen_in_api_at": "2026-12-18T17:49:41.295Z",
+      "missing_streak": 0,
+      "summary": "Gemini 4 Helium",
+      "specs": {
+        "context_window_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "supports_thinking": false,
+        "thinking_levels": [
+          "off"
+        ],
+        "implicit_cache_min_tokens": 4096,
+        "speed_tier": "ultra-fast",
+        "reasoning_tier": "lightweight",
+        "modalities_in": [
+          "text",
+          "image"
+        ],
+        "modalities_out": [
+          "text",
+          "code"
+        ]
+      },
+      "pricing": {
+        "input_per_1m_usd": 2,
+        "output_per_1m_usd": 10,
+        "cached_input_per_1m_usd": 0.1,
+        "thinking_billed_as_output": true,
+        "currency": "USD",
+        "pricing_source": "estimated",
+        "notes": "Estimated from same-family peer gemini-4-carbon. Pending manual pricing verification."
+      },
+      "quota_profile": {
+        "shared_bucket_cost_tier": "minimal",
+        "relative_weight": 0.25,
+        "bucket_name": "shared-5h-7d-standard",
+        "notes": "Auto-initialized quota profile pending manual review."
+      },
+      "availability": {
+        "products": [
+          "ai-studio"
+        ],
+        "plans": [
+          "api"
+        ]
+      },
+      "task_fit": {
+        "architecture": 2,
+        "multi_file_execution": 3,
+        "long_context": 4,
+        "batch_api": 5,
+        "quick_qa": 5
+      },
+      "best_for": [
+        "Auto-detected Gemini 4 workloads pending manual curation"
+      ],
+      "not_recommended_for": [
+        "Unverified production billing until pricing is manually confirmed"
+      ],
+      "orchestrator_pairings": [],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change_type": "added",
+          "summary": "Auto-discovered gemini-4-helium via official API catalog sync.",
+          "official_source_url": "https://ai.google.dev/gemini-api/docs/models"
+        }
+      ],
+      "official_source_urls": [
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      "channels": {
+        "gemini_api_key": {
+          "available": true,
+          "lifecycle": "active",
+          "billing_mode": "tiered_api_key",
+          "missing_streak": 0,
+          "last_seen_at": "2026-12-18T17:49:41.295Z"
+        }
+      },
+      "verified_at": "2026-12-18T17:49:41.295Z"
     }
   ],
   "orchestrator_recipes": [
