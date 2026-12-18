@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T20:43:28.597Z",
-  "overall_status": "operational",
+  "generated_at": "2026-12-18T00:22:05.697Z",
+  "overall_status": "degraded",
   "surfaces": [
     {
       "id": "gemini-web",
@@ -11,17 +11,17 @@
       "summary": "No active official outages reported.",
       "source_url": "https://www.google.com/appsstatus/dashboard/",
       "trust_level": "official",
-      "updated_at": "2026-12-17T20:43:28.597Z"
+      "updated_at": "2026-12-18T00:22:05.697Z"
     },
     {
       "id": "gemini-cli",
       "provider": "google",
       "name": "Gemini CLI",
       "status": "operational",
-      "summary": "Operational · npm latest v0.74.0",
+      "summary": "Operational · npm latest v0.74.1",
       "source_url": "https://github.com/google-gemini/gemini-cli",
       "trust_level": "official",
-      "updated_at": "2026-12-17T20:43:28.597Z"
+      "updated_at": "2026-12-18T00:22:05.697Z"
     },
     {
       "id": "agy",
@@ -31,7 +31,7 @@
       "summary": "Operational · monitoring official AGY docs, CLI script, and forum.",
       "source_url": "https://antigravity.google/",
       "trust_level": "official",
-      "updated_at": "2026-12-17T20:43:28.597Z"
+      "updated_at": "2026-12-18T00:22:05.697Z"
     },
     {
       "id": "gemini-api",
@@ -41,7 +41,7 @@
       "summary": "Operational · no active Google Cloud AI incidents.",
       "source_url": "https://status.cloud.google.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-17T20:43:28.597Z"
+      "updated_at": "2026-12-18T00:22:05.697Z"
     },
     {
       "id": "anthropic-api",
@@ -51,7 +51,7 @@
       "summary": "All Systems Operational",
       "source_url": "https://status.claude.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-17T19:39:41.039Z"
+      "updated_at": "2026-12-17T23:23:25.848Z"
     },
     {
       "id": "openai-api",
@@ -61,14 +61,26 @@
       "summary": "All Systems Operational",
       "source_url": "https://status.openai.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-10T17:49:04Z"
+      "updated_at": "2026-12-18T00:02:26Z"
     }
   ],
-  "active_incidents": [],
+  "active_incidents": [
+    {
+      "id": "01MA37A2APHTRAC9CNQQN6MNJP",
+      "provider": "openai",
+      "title": "Issue creating new support requests",
+      "severity": "low",
+      "status": "investigating",
+      "started_at": "2026-12-18T00:02:26Z",
+      "updated_at": "2026-12-18T00:02:26Z",
+      "source_url": "https://status.openai.com/",
+      "trust_level": "official"
+    }
+  ],
   "latest_versions": {
     "gemini_cli": {
-      "latest": "0.74.0",
-      "preview": "0.75.0-preview.0",
+      "latest": "0.74.1",
+      "preview": "0.75.0-preview.1",
       "nightly": "0.76.0-nightly.20261217.g34a994f4e",
       "source_url": "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags"
     },
@@ -78,13 +90,13 @@
       "source_url": "https://pypi.org/rss/project/google-genai/releases.xml"
     },
     "agy_cli_script": {
-      "etag": "\"6b24435e-1ddb\"",
-      "last_modified": "Thu, 17 Dec 2026 20:17:34 GMT",
+      "etag": "\"6b2477b3-1ddb\"",
+      "last_modified": "Fri, 18 Dec 2026 00:00:51 GMT",
       "version_hint": null,
       "source_url": "https://antigravity.google/cli/install.sh"
     },
     "codex_cli": {
-      "latest": "rust-v0.180.0-alpha.3",
+      "latest": "0.180.0-alpha.3",
       "published_at": null,
       "source_url": "https://github.com/openai/codex/releases.atom"
     },
@@ -102,34 +114,7 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-17T20:43:28.659Z",
-      "error": null
-    },
-    {
-      "id": "cloud-status",
-      "url": "https://status.cloud.google.com/incidents.json",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.629Z",
-      "error": null
-    },
-    {
-      "id": "npm-gemini-cli",
-      "url": "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.658Z",
-      "error": null
-    },
-    {
-      "id": "vertex-ai-xml",
-      "url": "https://docs.cloud.google.com/feeds/vertex-ai-product-group-release-notes.xml",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.660Z",
+      "checked_at": "2026-12-18T00:22:05.897Z",
       "error": null
     },
     {
@@ -138,16 +123,25 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.659Z",
+      "checked_at": "2026-12-18T00:22:05.896Z",
       "error": null
     },
     {
-      "id": "agy-cli-install",
-      "url": "https://antigravity.google/cli/install.sh",
+      "id": "npm-gemini-cli",
+      "url": "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.664Z",
+      "checked_at": "2026-12-18T00:22:05.894Z",
+      "error": null
+    },
+    {
+      "id": "cloud-status",
+      "url": "https://status.cloud.google.com/incidents.json",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-18T00:22:05.749Z",
       "error": null
     },
     {
@@ -156,16 +150,25 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.661Z",
+      "checked_at": "2026-12-18T00:22:05.899Z",
       "error": null
     },
     {
-      "id": "agy-changelog",
-      "url": "https://antigravity.google/docs/changelog",
+      "id": "vertex-ai-xml",
+      "url": "https://docs.cloud.google.com/feeds/vertex-ai-product-group-release-notes.xml",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.665Z",
+      "checked_at": "2026-12-18T00:22:05.898Z",
+      "error": null
+    },
+    {
+      "id": "agy-cli-install",
+      "url": "https://antigravity.google/cli/install.sh",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-18T00:22:05.903Z",
       "error": null
     },
     {
@@ -174,25 +177,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.666Z",
-      "error": null
-    },
-    {
-      "id": "aistudio-changelog",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.666Z",
-      "error": null
-    },
-    {
-      "id": "agy-models-docs",
-      "url": "https://antigravity.google/docs/models.md",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.667Z",
+      "checked_at": "2026-12-18T00:22:05.905Z",
       "error": null
     },
     {
@@ -201,7 +186,16 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.668Z",
+      "checked_at": "2026-12-18T00:22:05.907Z",
+      "error": null
+    },
+    {
+      "id": "aistudio-changelog",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-18T00:22:05.904Z",
       "error": null
     },
     {
@@ -210,16 +204,25 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.668Z",
+      "checked_at": "2026-12-18T00:22:05.908Z",
       "error": null
     },
     {
-      "id": "gemini-api-models",
-      "url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "id": "agy-changelog",
+      "url": "https://antigravity.google/docs/changelog",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.669Z",
+      "checked_at": "2026-12-18T00:22:05.904Z",
+      "error": null
+    },
+    {
+      "id": "agy-models-docs",
+      "url": "https://antigravity.google/docs/models.md",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-18T00:22:05.907Z",
       "error": null
     },
     {
@@ -228,16 +231,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.670Z",
-      "error": null
-    },
-    {
-      "id": "codex-models-docs",
-      "url": "https://developers.openai.com/codex/models.md",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.668Z",
+      "checked_at": "2026-12-18T00:22:05.910Z",
       "error": null
     },
     {
@@ -246,25 +240,16 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.662Z",
+      "checked_at": "2026-12-18T00:22:05.900Z",
       "error": null
     },
     {
-      "id": "google-devs-blog",
-      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
+      "id": "gemini-api-models",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.661Z",
-      "error": null
-    },
-    {
-      "id": "openai-status",
-      "url": "https://status.openai.com/api/v2/summary.json",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.669Z",
+      "checked_at": "2026-12-18T00:22:05.909Z",
       "error": null
     },
     {
@@ -273,25 +258,52 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.669Z",
+      "checked_at": "2026-12-18T00:22:05.909Z",
       "error": null
     },
     {
-      "id": "github-gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+      "id": "openai-status",
+      "url": "https://status.openai.com/api/v2/summary.json",
       "ok": true,
-      "http_status": 304,
-      "not_modified": true,
-      "checked_at": "2026-12-17T20:43:28.665Z",
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-18T00:22:05.909Z",
+      "error": null
+    },
+    {
+      "id": "google-devs-blog",
+      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-18T00:22:05.899Z",
       "error": null
     },
     {
       "id": "claude-code-releases",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
       "ok": true,
+      "http_status": 304,
+      "not_modified": true,
+      "checked_at": "2026-12-18T00:22:05.906Z",
+      "error": null
+    },
+    {
+      "id": "codex-models-docs",
+      "url": "https://developers.openai.com/codex/models.md",
+      "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.667Z",
+      "checked_at": "2026-12-18T00:22:05.907Z",
+      "error": null
+    },
+    {
+      "id": "github-gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-18T00:22:05.903Z",
       "error": null
     },
     {
@@ -300,7 +312,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.663Z",
+      "checked_at": "2026-12-18T00:22:05.901Z",
       "error": null
     },
     {
@@ -309,7 +321,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.666Z",
+      "checked_at": "2026-12-18T00:22:05.906Z",
       "error": null
     },
     {
@@ -318,7 +330,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-17T20:43:28.670Z",
+      "checked_at": "2026-12-18T00:22:05.910Z",
       "error": null
     }
   ]
