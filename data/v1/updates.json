@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T01:07:21.654Z",
+  "generated_at": "2026-12-19T06:51:21.063Z",
   "total_count": 53,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "published_at": "2026-12-19T01:07:22.447Z",
+      "published_at": "2026-12-19T06:51:21.559Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
       "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…",
       "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "published_at": "2026-12-19T01:07:22.447Z",
+      "published_at": "2026-12-19T06:51:21.559Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
-      "published_at": "2026-12-19T01:07:22.447Z",
+      "published_at": "2026-12-19T06:51:21.559Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,21 +52,8 @@
       "title": "Google AI Studio: Publish more, see your data, track usage",
       "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Publ…",
       "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-      "published_at": "2026-12-19T01:07:22.447Z",
+      "published_at": "2026-12-19T06:51:21.559Z",
       "source": "Google Developers Blog"
-    },
-    {
-      "id": "codex-cli-releases-6b522d124dcf",
-      "provider": "openai",
-      "product": "codex-cli",
-      "category": "release",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "OpenAI Codex Releases: rust-v0.180.0-alpha.9",
-      "summary": "Release 0.180.0-alpha.9",
-      "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-19T01:07:21.722Z",
-      "source": "OpenAI Codex Releases"
     },
     {
       "id": "claude-code-releases-705d18fb3c9f",
@@ -78,8 +65,21 @@
       "title": "Anthropic Claude Code Releases: v2.1.353",
       "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny…",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-19T01:07:21.722Z",
+      "published_at": "2026-12-19T06:51:21.150Z",
       "source": "Anthropic Claude Code Releases"
+    },
+    {
+      "id": "codex-cli-releases-6b522d124dcf",
+      "provider": "openai",
+      "product": "codex-cli",
+      "category": "release",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "OpenAI Codex Releases: rust-v0.180.0-alpha.9",
+      "summary": "Release 0.180.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "published_at": "2026-12-19T06:51:21.149Z",
+      "source": "OpenAI Codex Releases"
     },
     {
       "id": "agy-changelog-08fee5b29541",
@@ -91,7 +91,7 @@
       "title": "Antigravity App v2.42.0 official release",
       "summary": "Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.42.0",
-      "published_at": "2026-12-19T01:07:21.721Z",
+      "published_at": "2026-12-19T06:51:21.148Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.41.3 official release",
       "summary": "Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.3",
-      "published_at": "2026-12-19T01:07:21.721Z",
+      "published_at": "2026-12-19T06:51:21.148Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +117,7 @@
       "title": "Antigravity App v2.41.2 official release",
       "summary": "Official Antigravity changelog entry for v2.41.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.2",
-      "published_at": "2026-12-19T01:07:21.721Z",
+      "published_at": "2026-12-19T06:51:21.148Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -130,7 +130,7 @@
       "title": "Antigravity App v2.41.1 official release",
       "summary": "Official Antigravity changelog entry for v2.41.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.1",
-      "published_at": "2026-12-19T01:07:21.721Z",
+      "published_at": "2026-12-19T06:51:21.148Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -143,85 +143,85 @@
       "title": "@google/gemini-cli v0.74.1 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20261218.gd2cc59adf.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1",
-      "published_at": "2026-12-19T01:07:21.714Z",
+      "published_at": "2026-12-19T06:51:21.137Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-a2a7453f3f77",
+      "id": "forum-agy-e3b2e02feb37",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Feature Request] Let Antigravity Remote Control work even when the host computer is asleep",
-      "summary": "Hi Antigravity team, I would love to be able to start and manage tasks from my iPhone even when my Windows PC is asleep, without having to keep it awake 24/7. The experience I’m looking for is similar to Codex Cloud, wh…",
-      "url": "https://discuss.ai.google.dev/t/feature-request-let-antigravity-remote-control-work-even-when-the-host-computer-is-asleep/215839",
-      "published_at": "2026-12-19T00:47:49.000Z",
+      "title": "Antigravity access lost after installing a language patch — request for clarification and review",
+      "summary": "Hello Antigravity team, I appear to have lost access to Antigravity. I would appreciate help understanding the reason and whether my access can be restored. My environment: OS: Windows 11 Client version before uninstall…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-access-lost-after-installing-a-language-patch-request-for-clarification-and-review/215917",
+      "published_at": "2026-12-19T06:35:31.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-40419692301a",
+      "id": "forum-agy-fb2fb3a83f95",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Regression 2.41.3] False-positive over-refusals on legitimate ISO/IEC 29147 firmware/WebKit defensive auditing (works cleanly on 2.39.0)",
-      "summary": "Environment: OS: Debian Linux x86_64 Affected build: Antigravity App 2.41.3 (reproducible with High/default classifier profile) Known-good baseline: Antigravity App 2.39.0 (pinned via \"update.mode\": \"none\" ) Summary: St…",
-      "url": "https://discuss.ai.google.dev/t/regression-2-41-3-false-positive-over-refusals-on-legitimate-iso-iec-29147-firmware-webkit-defensive-auditing-works-cleanly-on-2-39-0/215838",
-      "published_at": "2026-12-19T00:46:56.000Z",
+      "title": "Windows taskbar pin is removed on every auto-update (NSIS `WinShell.dll` / `UninstShortcut`)",
+      "summary": "Environment: Windows 11 Pro (26300), Google Antigravity per-user install ( %LOCALAPPDATA%\\Programs\\antigravity ), updated from 2.41.3 to 2.42.0 via electron-updater . Issue: Every time Antigravity auto-updates on Window…",
+      "url": "https://discuss.ai.google.dev/t/windows-taskbar-pin-is-removed-on-every-auto-update-nsis-winshell-dll-uninstshortcut/215914",
+      "published_at": "2026-12-19T06:20:42.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-0b306c8f1a17",
+      "id": "forum-agy-890d07d69254",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Bug] Stuck in \"Further action is required\" loop on Windows (v2.39.0) — OAuth succeeds, loadCodeAssist returns failure_kind=ineligible (US ToS / HK Payments",
-      "summary": "Hi Antigravity team, My personal Google account is stuck in an infinite “Further action is required to use Antigravity” sign-in loop on Windows despite completing all account verification steps. Environment: OS: Windows…",
-      "url": "https://discuss.ai.google.dev/t/bug-stuck-in-further-action-is-required-loop-on-windows-v2-39-0-oauth-succeeds-loadcodeassist-returns-failure-kind-ineligible-us-tos-hk-payments/215836",
-      "published_at": "2026-12-19T00:35:29.000Z",
+      "title": "[Open Source] agy-doctor: Zero-dependency Go Antigravity Plugin + embedded MCP App side pane for auditing & auto-fixing customizations",
+      "summary": "Hi everyone! Since Antigravity’s own core runtime ( localharness ) is written in Go, I wanted to see how clean it feels to build a native, single-binary Antigravity Plugin + MCP App completely in Go — zero Python venv,…",
+      "url": "https://discuss.ai.google.dev/t/open-source-agy-doctor-zero-dependency-go-antigravity-plugin-embedded-mcp-app-side-pane-for-auditing-auto-fixing-customizations/215913",
+      "published_at": "2026-12-19T05:55:48.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-78d293ac4f7c",
+      "id": "forum-agy-2b608cfe0c1a",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Revoking third-party Antigravity OAuth credentials when the client ID is shared with official clients",
-      "summary": "While auditing my infrastructure, I discovered that VibeProxy appears to use the same OAuth client ID as the official Antigravity CLI and desktop application. There’s only one Google Antigravity entry in my Google Accou…",
-      "url": "https://discuss.ai.google.dev/t/revoking-third-party-antigravity-oauth-credentials-when-the-client-id-is-shared-with-official-clients/215835",
-      "published_at": "2026-12-19T00:35:01.000Z",
+      "title": "My antigravity has been suspended ><?",
+      "summary": "I do not understand why this action was taken against my account. I have not utilized any third-party software, tools, or services to access Antigravity, such as OpenClaw via Antigravity OAuth. 1 post - 1 participant Re…",
+      "url": "https://discuss.ai.google.dev/t/my-antigravity-has-been-suspended/215907",
+      "published_at": "2026-12-19T05:43:34.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-7219024c2481",
+      "id": "forum-agy-8b7b9d040998",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Request for Account Review & Clarification on ACP Client Login vs. OAuth Policy",
-      "summary": "Hi Google Antigravity Team, I am writing to respectfully ask for a review of my Antigravity account suspension. I fully respect Google’s Terms of Service and the integrity of the platform, and I believe this issue arose…",
-      "url": "https://discuss.ai.google.dev/t/request-for-account-review-clarification-on-acp-client-login-vs-oauth-policy/215834",
-      "published_at": "2026-12-19T00:21:23.000Z",
+      "title": "Google AI Pro (Managed by Jio) classified as Trial in Antigravity – Paid models locked",
+      "summary": "Hello Antigravity Team, My Google account has an active Google AI Pro (5 TB) subscription Managed by Jio. It shows correctly as Google AI Pro on one.google.com and works normally in the Gemini app. However, inside the A…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-pro-managed-by-jio-classified-as-trial-in-antigravity-paid-models-locked/215882",
+      "published_at": "2026-12-19T03:34:49.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-89ce40d5b654",
+      "id": "forum-agy-2b0748b52b6d",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Showcase] agy-connector: Porting Corsen AI's Hermes Connector to agy CLI (MCP + PreToolUse HMAC scoping)",
-      "summary": "I ported and adapted Corsen AI’s Hermes Connector ( CorsenAI/hermes-connector , MIT License) for agy CLI as agy-connector — a local-first Chrome Manifest V3 extension + native agy plugin ( plugin.json , mcp_config.json…",
-      "url": "https://discuss.ai.google.dev/t/showcase-agy-connector-porting-corsen-ais-hermes-connector-to-agy-cli-mcp-pretooluse-hmac-scoping/215833",
-      "published_at": "2026-12-19T00:15:14.000Z",
+      "title": "Antigravity account still disabled after more than a week",
+      "summary": "Hello Google team, My Antigravity access was disabled for a Terms of Service violation. I submitted the appeal ( Google Antigravity ) over a week ago and I have not gotten any change when attempting to send messages usi…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-account-still-disabled-after-more-than-a-week/215872",
+      "published_at": "2026-12-19T02:59:44.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
@@ -446,19 +446,6 @@
       "source": "Google AI Studio Changelog"
     },
     {
-      "id": "vertex-4f5bf5b48245",
-      "provider": "google",
-      "product": "vertex-ai",
-      "category": "model",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "December 14, 2026",
-      "summary": "Agent Platform Workbench v2 Change 20261213.00_p0 Release Change Installed latest packages from upstream dependencies. Change Updated the managed end-user credentials JupyterLab extension so the re-authentication page l…",
-      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_14_2026",
-      "published_at": "2026-12-14T08:00:00.000Z",
-      "source": "Vertex AI Release Notes"
-    },
-    {
       "id": "gem-ent-3341e2083335",
       "provider": "google",
       "product": "ecosystem",
@@ -470,6 +457,19 @@
       "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_14_2026",
       "published_at": "2026-12-14T08:00:00.000Z",
       "source": "Gemini Enterprise Release Notes"
+    },
+    {
+      "id": "vertex-4f5bf5b48245",
+      "provider": "google",
+      "product": "vertex-ai",
+      "category": "model",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "December 14, 2026",
+      "summary": "Agent Platform Workbench v2 Change 20261213.00_p0 Release Change Installed latest packages from upstream dependencies. Change Updated the managed end-user credentials JupyterLab extension so the re-authentication page l…",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_14_2026",
+      "published_at": "2026-12-14T08:00:00.000Z",
+      "source": "Vertex AI Release Notes"
     },
     {
       "id": "vertex-cc79ca4ec1ef",
