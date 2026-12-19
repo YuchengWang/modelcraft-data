@@ -5,7 +5,7 @@
   <subtitle>Independent community tracker for model specs, chronicle diffs, quotas, and official releases.</subtitle>
   <link href="https://modelcraft.dev/feed.atom" rel="self" type="application/atom+xml" />
   <link href="https://modelcraft.dev" rel="alternate" type="text/html" />
-  <updated>2026-12-19T17:48:53.878Z</updated>
+  <updated>2026-12-19T21:06:33.838Z</updated>
   <author>
     <name>ModelCraft Community (Independent, not affiliated with Google)</name>
   </author>
@@ -13,7 +13,7 @@
     <id>https://modelcraft.dev/updates#devblog-fc949c15edcd</id>
     <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
     <link href="https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/" rel="alternate" />
-    <updated>2026-12-19T17:48:54.632Z</updated>
+    <updated>2026-12-19T21:06:34.478Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform&apos;s…</summary>
   </entry>
@@ -21,7 +21,7 @@
     <id>https://modelcraft.dev/updates#devblog-c36486aaeadd</id>
     <title>Google AI Studio: Publish more, see your data, track usage</title>
     <link href="https://developers.googleblog.com/publish-more-apps-google-ai-studio/" rel="alternate" />
-    <updated>2026-12-19T17:48:54.632Z</updated>
+    <updated>2026-12-19T21:06:34.478Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Publ…</summary>
   </entry>
@@ -29,7 +29,7 @@
     <id>https://modelcraft.dev/updates#devblog-b0a6136f3719</id>
     <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
     <link href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/" rel="alternate" />
-    <updated>2026-12-19T17:48:54.631Z</updated>
+    <updated>2026-12-19T21:06:34.477Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] We expand Google Antigravity&apos;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.</summary>
   </entry>
@@ -37,7 +37,7 @@
     <id>https://modelcraft.dev/updates#devblog-887cb5480b04</id>
     <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
     <link href="https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/" rel="alternate" />
-    <updated>2026-12-19T17:48:54.631Z</updated>
+    <updated>2026-12-19T21:06:34.477Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…</summary>
   </entry>
@@ -45,7 +45,7 @@
     <id>https://modelcraft.dev/updates#claude-code-releases-705d18fb3c9f</id>
     <title>Anthropic Claude Code Releases: v2.1.353</title>
     <link href="https://github.com/anthropics/claude-code/releases.atom" rel="alternate" />
-    <updated>2026-12-19T17:48:53.942Z</updated>
+    <updated>2026-12-19T21:06:33.933Z</updated>
     <category term="release" />
     <summary type="text">[anthropic · release · official] What&apos;s changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny…</summary>
   </entry>
@@ -53,7 +53,7 @@
     <id>https://modelcraft.dev/updates#codex-cli-releases-6b522d124dcf</id>
     <title>OpenAI Codex Releases: rust-v0.180.0-alpha.10</title>
     <link href="https://github.com/openai/codex/releases.atom" rel="alternate" />
-    <updated>2026-12-19T17:48:53.942Z</updated>
+    <updated>2026-12-19T21:06:33.933Z</updated>
     <category term="release" />
     <summary type="text">[openai · release · official] Release 0.180.0-alpha.10</summary>
   </entry>
@@ -61,7 +61,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-08fee5b29541</id>
     <title>Antigravity App v2.42.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.42.0" rel="alternate" />
-    <updated>2026-12-19T17:48:53.941Z</updated>
+    <updated>2026-12-19T21:06:33.931Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -69,7 +69,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-546d7cd8828f</id>
     <title>Antigravity App v2.41.3 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.41.3" rel="alternate" />
-    <updated>2026-12-19T17:48:53.941Z</updated>
+    <updated>2026-12-19T21:06:33.931Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -77,7 +77,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-e3ddc7260b98</id>
     <title>Antigravity App v2.41.2 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.41.2" rel="alternate" />
-    <updated>2026-12-19T17:48:53.941Z</updated>
+    <updated>2026-12-19T21:06:33.931Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.41.2. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -85,7 +85,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-0305e7917cda</id>
     <title>Antigravity App v2.41.1 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.41.1" rel="alternate" />
-    <updated>2026-12-19T17:48:53.941Z</updated>
+    <updated>2026-12-19T21:06:33.931Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.41.1. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -93,9 +93,49 @@
     <id>https://modelcraft.dev/updates#npm-cli-c2658a216221</id>
     <title>@google/gemini-cli v0.74.1 (npm latest)</title>
     <link href="https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1" rel="alternate" />
-    <updated>2026-12-19T17:48:53.934Z</updated>
+    <updated>2026-12-19T21:06:33.922Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20261218.gd2cc59adf.</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#forum-agy-81e984b713c5</id>
+    <title>Personal Gmail account gets HTTP 403 SUBSCRIPTION_REQUIRED (#3501) in Antigravity</title>
+    <link href="https://discuss.ai.google.dev/t/personal-gmail-account-gets-http-403-subscription-required-3501-in-antigravity/216114" rel="alternate" />
+    <updated>2026-12-19T21:02:22.000Z</updated>
+    <category term="forum" />
+    <summary type="text">[antigravity · forum · community] Hello, I am trying to use Antigravity with my personal @gmail.com account (not an enterprise or Workspace account), but every request fails with HTTP 403 Forbidden / #3501 ( SUBSCRIPTION_REQUIRED ). I have already tried…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#forum-agy-9b121efbb9ad</id>
+    <title>Instant 0% depletion on both 5-hour and Weekly quotas (Antigravity / Claude Opus 5.5 low &amp; Gemini Neon) — Requesting Investigation &amp; Quota Reset</title>
+    <link href="https://discuss.ai.google.dev/t/instant-0-depletion-on-both-5-hour-and-weekly-quotas-antigravity-claude-opus-5-5-low-gemini-neon-requesting-investigation-quota-reset/216113" rel="alternate" />
+    <updated>2026-12-19T20:59:22.000Z</updated>
+    <category term="forum" />
+    <summary type="text">[antigravity · forum · community] Hi team, I am a Google AI Pro subscriber and I am writing to report a severe quota-tracking bug while using Antigravity and Claude Models . Please note that I am not requesting a refund,I want to remain on my plan. I am…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#anthropic-inc-c47526326cfd</id>
+    <title>Some users unable to sign in with Apple on the Claude iOS app</title>
+    <link href="https://stspg.io/l42xrw8rf59h" rel="alternate" />
+    <updated>2026-12-19T19:56:07.586Z</updated>
+    <category term="incident" />
+    <summary type="text">[anthropic · incident · official] We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible.</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#forum-agy-17fc30cc2977</id>
+    <title>[Possible False Positive] Antigravity Suspended Again Just Hours After Successful Reinstatement — Official Client Only, No Proxies</title>
+    <link href="https://discuss.ai.google.dev/t/possible-false-positive-antigravity-suspended-again-just-hours-after-successful-reinstatement-official-client-only-no-proxies/216095" rel="alternate" />
+    <updated>2026-12-19T19:16:58.000Z</updated>
+    <category term="forum" />
+    <summary type="text">[antigravity · forum · community] Dear Google Antigravity Support Team, I would sincerely appreciate your assistance in investigating a possible false positive involving my Antigravity account. Account history My previous suspension was lifted following…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#forum-agy-972edad51dec</id>
+    <title>Feedback on quota consumption / courtesy reset request</title>
+    <link href="https://discuss.ai.google.dev/t/feedback-on-quota-consumption-courtesy-reset-request/216090" rel="alternate" />
+    <updated>2026-12-19T18:40:10.000Z</updated>
+    <category term="forum" />
+    <summary type="text">[antigravity · forum · community] Hi Antigravity team, I hit my token limit after working on just a single project and now have a 22-hour reset timer. I understand the quota was used naturally, but it drained much faster than expected, and I really need…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#forum-agy-d94003725a9c</id>
@@ -112,38 +152,6 @@
     <updated>2026-12-19T16:33:39.000Z</updated>
     <category term="forum" />
     <summary type="text">[antigravity · forum · community] Hello Antigravity Support Team, My account has an active Google AI Pro subscription, but Antigravity returns HTTP 403 PERMISSION_DENIED with a Terms of Service violation notice. The notice does not explain which specifi…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-f0d3eaca70a4</id>
-    <title>Request for Manual Review: Antigravity Account Disabled (Appeal Pending) – Third-Party Proxy Removed</title>
-    <link href="https://discuss.ai.google.dev/t/request-for-manual-review-antigravity-account-disabled-appeal-pending-third-party-proxy-removed/216068" rel="alternate" />
-    <updated>2026-12-19T16:20:34.000Z</updated>
-    <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hello Google Antigravity Team, My Google Antigravity account was recently disabled due to a Terms of Service violation. I submitted an appeal via the official form, and it has been pending for 2 weeks without an update.…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-bea77a18a539</id>
-    <title>Im 16 and maintain an npm package with millions of weekly downloads but i cant use Antigravity</title>
-    <link href="https://discuss.ai.google.dev/t/im-16-and-maintain-an-npm-package-with-millions-of-weekly-downloads-but-i-cant-use-antigravity/216067" rel="alternate" />
-    <updated>2026-12-19T16:15:30.000Z</updated>
-    <category term="forum" />
-    <summary type="text">[antigravity · forum · community] hey Antigravity team im 16 and a maintainer of eslint-plugin-jsdoc (~8M weekly downloads). im also working on LLM compression research and have been accepted into both Claude for OSS and Codex for OSS i was excited to t…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-b521f4d2aca5</id>
-    <title>[Appeal Pending] Antigravity access suspended - requesting manual review</title>
-    <link href="https://discuss.ai.google.dev/t/appeal-pending-antigravity-access-suspended-requesting-manual-review/216066" rel="alternate" />
-    <updated>2026-12-19T16:05:26.000Z</updated>
-    <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hi Google team, My Antigravity access was temporarily suspended due to a Terms of Service violation. I have already submitted my appeal via Google Antigravity , and it is currently still under review. I have revoked all…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-7855f0de628c</id>
-    <title>[Appeal] Paid Pixel Promo Account — Antigravity Still Suspended 72+ Hours After Official Form Submission (Case ID: 9-6171000042043)</title>
-    <link href="https://discuss.ai.google.dev/t/appeal-paid-pixel-promo-account-antigravity-still-suspended-72-hours-after-official-form-submission-case-id-9-6171000042043/216063" rel="alternate" />
-    <updated>2026-12-19T15:47:39.000Z</updated>
-    <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hi Antigravity team, My paid Google account’s access to Antigravity has been temporarily suspended for a Terms of Service violation since early December, and I have not received any confirmation email or status update d…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#pypi-e950cfa4c260</id>
@@ -240,13 +248,5 @@
     <updated>2026-12-16T01:12:04.000Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] What&apos;s Changed Changelog for v0.75.0-preview.0 by @gemini-cli-robot in #30852 Changelog for v0.74.0 by @gemini-cli-robot in #30853 chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#aistudio-cl-089b9bba902a</id>
-    <title>Gemini Live 1 (`gemini-live-1`) generally available (GA) (December 16, 2026)</title>
-    <link href="https://aistudio.google.com/docs/changelog" rel="alternate" />
-    <updated>2026-12-16T00:00:00.000Z</updated>
-    <category term="model" />
-    <summary type="text">[google · model · official] Released</summary>
   </entry>
 </feed>
