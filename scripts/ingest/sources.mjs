@@ -594,6 +594,8 @@ export async function collectOfficialSources(cache, options = {}) {
               const cols = line.split("|").map((c) => c.trim()).filter((_, i, a) => i > 0 && i < a.length - 1);
               if (cols.length < 5) continue;
               if (/^Model$/i.test(cols[0]) || /^-+$/.test(cols[0])) continue;
+              const blogSlugMatch = cols[0].match(/\]\(\/blog\/([a-z0-9.-]+)-in-google-antigravity\b/i);
+              const urlSlug = blogSlugMatch ? blogSlugMatch[1].toLowerCase() : null;
               const rawName = cols[0]
                 .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
                 .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
@@ -601,9 +603,12 @@ export async function collectOfficialSources(cache, options = {}) {
                 .replace(/\([^)]*\)/g, "")
                 .trim();
               if (!rawName || /^Orchestrator$/i.test(rawName)) continue;
-              const slug = rawName.toLowerCase().replace(/[^a-z0-9.]+/g, "-").replace(/^-+|-+$/g, "");
+              const displaySlug = rawName.toLowerCase().replace(/[^a-z0-9.]+/g, "-").replace(/^-+|-+$/g, "");
+              const slug = urlSlug || displaySlug;
+              const aliases = urlSlug && urlSlug !== displaySlug ? [displaySlug] : [];
               agyDocsMatrix.push({
                 id: slug,
+                aliases,
                 name: rawName,
                 free: cols[1].includes("✅"),
                 pro: cols[2].includes("✅"),

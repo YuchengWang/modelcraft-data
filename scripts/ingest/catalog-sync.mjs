@@ -653,20 +653,46 @@ export function syncCatalog({
   }
 
   // 4. Sync Antigravity consumer plan availability from official docs matrix (models.md)
+  // Guarded with missing_streak debounce and bulk-removal circuit breaker so doc wording
+  // changes (e.g. "Gemini 4 Hydrogen" -> "Gemini Hydrogen") never strip live models in one run.
+  const AGY_REMOVE_THRESHOLD = 3;
   if (Array.isArray(agyDocsMatrix) && agyDocsMatrix.length >= 4) {
     const agyMap = new Map();
     for (const row of agyDocsMatrix) {
-      agyMap.set(row.id.toLowerCase(), row);
-      agyMap.set(row.id.toLowerCase().replace(/\./g, "-"), row);
+      const rowKeys = [row.id, ...(Array.isArray(row.aliases) ? row.aliases : [])].filter(Boolean);
+      for (const rk of rowKeys) {
+        const lower = String(rk).toLowerCase();
+        agyMap.set(lower, row);
+        agyMap.set(lower.replace(/\./g, "-"), row);
+      }
     }
+    const missingAgyCandidates = [];
     for (const model of nextCurated.models) {
-      const keys = [model.id, model.api_model_id, ...(Array.isArray(model.aliases) ? model.aliases : [])]
-        .filter(Boolean)
-        .map((k) => String(k).toLowerCase());
-      const row = keys.map((k) => agyMap.get(k)).find(Boolean);
+      const keySet = new Set(
+        [model.id, model.api_model_id, ...(Array.isArray(model.aliases) ? model.aliases : [])]
+          .filter(Boolean)
+          .map((k) => String(k).toLowerCase())
+      );
+      if (model.provider === "google" && model.codename) {
+        keySet.add(`gemini-${String(model.codename).toLowerCase().replace(/[^a-z0-9.]+/g, "-")}`);
+      }
+      const row = Array.from(keySet).map((k) => agyMap.get(k)).find(Boolean);
       const products = Array.isArray(model.availability?.products) ? [...model.availability.products] : [];
       const hasAgy = products.includes("agy");
       const consumerAvailable = Boolean(row && (row.free || row.pro || row.ultra));
+
+      const stateEntry = nextState.models[model.id] || {
+        missing_streak: Number(model.missing_streak ?? 0),
+        last_seen_in_api_at: model.last_seen_in_api_at ?? null,
+        channels: {}
+      };
+      if (!stateEntry.channels || typeof stateEntry.channels !== "object") {
+        stateEntry.channels = {};
+      }
+      const oauthState = stateEntry.channels.google_oauth || {
+        missing_streak: Number(model.channels?.google_oauth?.missing_streak ?? 0),
+        last_seen_at: model.channels?.google_oauth?.last_seen_at ?? null
+      };
 
       if (consumerAvailable) {
         if (!hasAgy) {
@@ -682,8 +708,15 @@ export function syncCatalog({
           model.availability.plans = nextPlans;
           curatedChanged = true;
         }
+        if (oauthState.missing_streak > 0) {
+          changes.recovered.push({ id: model.id, channel: "google_oauth", prev_streak: oauthState.missing_streak });
+        }
+        oauthState.missing_streak = 0;
+        oauthState.last_seen_at = now;
+        stateEntry.channels.google_oauth = oauthState;
+        nextState.models[model.id] = stateEntry;
         model.channels = model.channels || {};
-        if (!model.channels.google_oauth || model.channels.google_oauth.available !== true || model.channels.google_oauth.lifecycle !== "active") {
+        if (!model.channels.google_oauth || model.channels.google_oauth.available !== true || model.channels.google_oauth.lifecycle !== "active" || model.channels.google_oauth.missing_streak !== 0) {
           model.channels.google_oauth = {
             ...(model.channels.google_oauth || {}),
             available: true,
@@ -694,14 +727,33 @@ export function syncCatalog({
           curatedChanged = true;
         }
       } else if (hasAgy) {
-        model.availability.products = products.filter((p) => p !== "agy");
+        missingAgyCandidates.push({ model, products, stateEntry, oauthState });
+      }
+    }
+
+    // Circuit breaker: refuse bulk removal when 2+ active agy models vanish in a single sync
+    if (missingAgyCandidates.length >= 2) {
+      console.warn(
+        `[catalog-sync] AGY circuit breaker tripped: ${missingAgyCandidates.length} active agy models unmatched in docs matrix (${missingAgyCandidates.map((c) => c.model.id).join(", ")}); skipping removal.`
+      );
+    } else {
+      for (const { model, products, stateEntry, oauthState } of missingAgyCandidates) {
+        const nextStreak = Number(oauthState.missing_streak ?? 0) + 1;
+        oauthState.missing_streak = nextStreak;
+        stateEntry.channels.google_oauth = oauthState;
+        nextState.models[model.id] = stateEntry;
         model.channels = model.channels || {};
         model.channels.google_oauth = {
           ...(model.channels.google_oauth || {}),
-          available: false,
-          lifecycle: "removed"
+          missing_streak: nextStreak
         };
-        curatedChanged = true;
+        if (nextStreak >= AGY_REMOVE_THRESHOLD) {
+          model.availability.products = products.filter((p) => p !== "agy");
+          model.channels.google_oauth.available = false;
+          model.channels.google_oauth.lifecycle = "removed";
+          changes.removed.push({ id: model.id, channel: "google_oauth", missing_streak: nextStreak });
+          curatedChanged = true;
+        }
       }
     }
   }

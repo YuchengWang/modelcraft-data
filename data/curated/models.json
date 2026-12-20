@@ -224,6 +224,7 @@
       },
       "availability": {
         "products": [
+          "agy",
           "gemini-cli",
           "ai-studio",
           "vertex-ai"
@@ -283,8 +284,8 @@
       ],
       "channels": {
         "google_oauth": {
-          "available": false,
-          "lifecycle": "removed",
+          "available": true,
+          "lifecycle": "active",
           "billing_mode": "shared_bucket",
           "missing_streak": 0
         },
@@ -317,7 +318,10 @@
           "missing_streak": 0
         }
       },
-      "verified_at": "2026-11-26T04:00:00.000Z"
+      "verified_at": "2026-11-26T04:00:00.000Z",
+      "aliases": [
+        "gemini-carbon"
+      ]
     },
     {
       "id": "gemini-4-neon",
@@ -376,6 +380,7 @@
       },
       "availability": {
         "products": [
+          "agy",
           "gemini-cli",
           "gemini-web",
           "ai-studio",
@@ -443,8 +448,8 @@
       ],
       "channels": {
         "google_oauth": {
-          "available": false,
-          "lifecycle": "removed",
+          "available": true,
+          "lifecycle": "active",
           "billing_mode": "shared_bucket",
           "missing_streak": 0
         },
@@ -477,7 +482,10 @@
           "missing_streak": 0
         }
       },
-      "verified_at": "2026-11-26T04:00:00.000Z"
+      "verified_at": "2026-11-26T04:00:00.000Z",
+      "aliases": [
+        "gemini-neon"
+      ]
     },
     {
       "id": "gemini-4-hydrogen",
@@ -536,6 +544,7 @@
       },
       "availability": {
         "products": [
+          "agy",
           "gemini-cli",
           "gemini-web",
           "ai-studio",
@@ -594,8 +603,8 @@
       ],
       "channels": {
         "google_oauth": {
-          "available": false,
-          "lifecycle": "removed",
+          "available": true,
+          "lifecycle": "active",
           "billing_mode": "shared_bucket",
           "missing_streak": 0
         },
@@ -631,7 +640,8 @@
       },
       "verified_at": "2026-11-26T04:00:00.000Z",
       "aliases": [
-        "agy-hydrogen"
+        "agy-hydrogen",
+        "gemini-hydrogen"
       ]
     },
     {

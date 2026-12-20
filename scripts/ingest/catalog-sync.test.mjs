@@ -440,3 +440,72 @@ test("syncs Claude Code and Codex CLI subscription products from official docs",
   }
   assert.deepEqual(validateAgainstSchema(res.curatedModels, schema), []);
 });
+
+test("matches AGY docs matrix via aliases/codename and debounces removal with bulk circuit breaker", async () => {
+  const { curated, schema } = await loadFixtures();
+  // Ensure gemini-4-carbon/neon/hydrogen all start with agy active
+  for (const id of ["gemini-4-carbon", "gemini-4-neon", "gemini-4-hydrogen"]) {
+    const m = curated.models.find((x) => x.id === id);
+    if (!m.availability.products.includes("agy")) m.availability.products.unshift("agy");
+    m.channels = m.channels || {};
+    m.channels.google_oauth = { available: true, lifecycle: "active", billing_mode: "shared_bucket", missing_streak: 0 };
+  }
+
+  // 1. Short display slugs without "-4-" must still match gemini-4-* models
+  const shortSlugMatrix = [
+    { id: "gemini-4-neon", aliases: ["gemini-neon"], name: "Gemini Neon", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-carbon", name: "Gemini Carbon", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-hydrogen", name: "Gemini Hydrogen", free: true, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-3.6-flash", name: "Gemini 3.6 Flash", free: false, pro: false, ultra: false, enterprise: true }
+  ];
+  const r1 = syncCatalog({
+    curatedModels: curated,
+    catalogState: { version: 1, updated_at: null, models: {} },
+    agyDocsMatrix: shortSlugMatrix,
+    now: "2026-12-20T03:00:00.000Z"
+  });
+  for (const id of ["gemini-4-carbon", "gemini-4-neon", "gemini-4-hydrogen"]) {
+    const m = r1.curatedModels.models.find((x) => x.id === id);
+    assert.ok(m.availability.products.includes("agy"), `${id} should keep agy tag`);
+    assert.equal(m.channels.google_oauth.lifecycle, "active");
+    assert.equal(m.channels.google_oauth.missing_streak, 0);
+  }
+
+  // 2. Bulk removal (2+ active agy models missing in one sync) trips circuit breaker
+  const bulkMissingMatrix = [
+    { id: "gemini-4-neon", name: "Gemini Neon", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-3.6-flash", name: "Gemini 3.6 Flash", free: false, pro: false, ultra: false, enterprise: true },
+    { id: "gemini-3.7-flash", name: "Gemini 3.7 Flash", free: false, pro: false, ultra: false, enterprise: true },
+    { id: "gemini-3.8-flash", name: "Gemini 3.8 Flash", free: false, pro: false, ultra: false, enterprise: true }
+  ];
+  const rBulk = syncCatalog({
+    curatedModels: r1.curatedModels,
+    catalogState: r1.catalogState,
+    agyDocsMatrix: bulkMissingMatrix,
+    now: "2026-12-20T04:00:00.000Z"
+  });
+  assert.ok(rBulk.curatedModels.models.find((x) => x.id === "gemini-4-carbon").availability.products.includes("agy"));
+  assert.ok(rBulk.curatedModels.models.find((x) => x.id === "gemini-4-hydrogen").availability.products.includes("agy"));
+
+  // 3. Single missing model debounces for 2 runs and removes agy only on the 3rd consecutive miss
+  const singleMissingMatrix = [
+    { id: "gemini-4-neon", name: "Gemini Neon", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-4-hydrogen", name: "Gemini Hydrogen", free: true, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-helium", name: "Gemini Helium", free: true, pro: true, ultra: true, enterprise: true },
+    { id: "gemini-3.6-flash", name: "Gemini 3.6 Flash", free: false, pro: false, ultra: false, enterprise: true },
+    { id: "claude-sonnet-5-5", name: "Claude Sonnet 5.5", free: false, pro: true, ultra: true, enterprise: true },
+    { id: "claude-opus-5-5", name: "Claude Opus 5.5", free: false, pro: true, ultra: true, enterprise: true }
+  ];
+  const m1 = syncCatalog({ curatedModels: r1.curatedModels, catalogState: r1.catalogState, agyDocsMatrix: singleMissingMatrix, now: "2026-12-20T05:00:00.000Z" });
+  assert.ok(m1.curatedModels.models.find((x) => x.id === "gemini-4-carbon").availability.products.includes("agy"));
+  assert.equal(m1.curatedModels.models.find((x) => x.id === "gemini-4-carbon").channels.google_oauth.missing_streak, 1);
+
+  const m2 = syncCatalog({ curatedModels: m1.curatedModels, catalogState: m1.catalogState, agyDocsMatrix: singleMissingMatrix, now: "2026-12-20T06:00:00.000Z" });
+  assert.ok(m2.curatedModels.models.find((x) => x.id === "gemini-4-carbon").availability.products.includes("agy"));
+  assert.equal(m2.curatedModels.models.find((x) => x.id === "gemini-4-carbon").channels.google_oauth.missing_streak, 2);
+
+  const m3 = syncCatalog({ curatedModels: m2.curatedModels, catalogState: m2.catalogState, agyDocsMatrix: singleMissingMatrix, now: "2026-12-20T07:00:00.000Z" });
+  assert.equal(m3.curatedModels.models.find((x) => x.id === "gemini-4-carbon").availability.products.includes("agy"), false);
+  assert.equal(m3.curatedModels.models.find((x) => x.id === "gemini-4-carbon").channels.google_oauth.lifecycle, "removed");
+  assert.deepEqual(validateAgainstSchema(m3.curatedModels, schema), []);
+});

@@ -280,6 +280,12 @@ export async function validateAll({ target = "public" } = {}) {
         for (const alias of ch.aliases) validChannelIds.add(alias);
       }
     }
+    const activeAgyModels = (modelsData.models ?? []).filter(
+      (m) => m.lifecycle === "active" && Array.isArray(m.availability?.products) && m.availability.products.includes("agy")
+    );
+    if (activeAgyModels.length < 1) {
+      allErrors.push(`${modelsRel}: expected at least 1 active model with availability.products including "agy"`);
+    }
     for (const m of modelsData.models ?? []) {
       if (m.channels && typeof m.channels === "object") {
         for (const chKey of Object.keys(m.channels)) {
