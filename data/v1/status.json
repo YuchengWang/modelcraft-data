@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T23:58:16.027Z",
+  "generated_at": "2026-12-20T04:46:10.502Z",
   "overall_status": "degraded",
   "surfaces": [
     {
@@ -11,7 +11,7 @@
       "summary": "No active official outages reported.",
       "source_url": "https://www.google.com/appsstatus/dashboard/",
       "trust_level": "official",
-      "updated_at": "2026-12-19T23:58:16.027Z"
+      "updated_at": "2026-12-20T04:46:10.502Z"
     },
     {
       "id": "gemini-cli",
@@ -21,7 +21,7 @@
       "summary": "Operational · npm latest v0.74.1",
       "source_url": "https://github.com/google-gemini/gemini-cli",
       "trust_level": "official",
-      "updated_at": "2026-12-19T23:58:16.027Z"
+      "updated_at": "2026-12-20T04:46:10.502Z"
     },
     {
       "id": "agy",
@@ -31,7 +31,7 @@
       "summary": "Operational · monitoring official AGY docs, CLI script, and forum.",
       "source_url": "https://antigravity.google/",
       "trust_level": "official",
-      "updated_at": "2026-12-19T23:58:16.027Z"
+      "updated_at": "2026-12-20T04:46:10.502Z"
     },
     {
       "id": "gemini-api",
@@ -41,7 +41,7 @@
       "summary": "Operational · no active Google Cloud AI incidents.",
       "source_url": "https://status.cloud.google.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-19T23:58:16.027Z"
+      "updated_at": "2026-12-20T04:46:10.502Z"
     },
     {
       "id": "anthropic-api",
@@ -51,7 +51,7 @@
       "summary": "Partially Degraded Service",
       "source_url": "https://status.claude.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-19T23:49:13.644Z"
+      "updated_at": "2026-12-20T04:11:30.614Z"
     },
     {
       "id": "openai-api",
@@ -72,7 +72,7 @@
       "severity": "medium",
       "status": "investigating",
       "started_at": "2026-12-19T17:55:43.002Z",
-      "updated_at": "2026-12-19T19:56:07.586Z",
+      "updated_at": "2026-12-20T04:11:30.598Z",
       "source_url": "https://stspg.io/l42xrw8rf59h",
       "trust_level": "official"
     }
@@ -105,7 +105,7 @@
       "published_at": null,
       "source_url": "https://github.com/anthropics/claude-code/releases.atom"
     },
-    "agycraft_mcp": "0.4.7"
+    "agycraft_mcp": "0.4.8"
   },
   "sources_checked": [
     {
@@ -114,7 +114,7 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-19T23:58:16.092Z",
+      "checked_at": "2026-12-20T04:46:10.718Z",
       "error": null
     },
     {
@@ -123,25 +123,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.061Z",
-      "error": null
-    },
-    {
-      "id": "npm-agycraft-mcp",
-      "url": "https://registry.npmjs.org/-/package/agycraft-mcp/dist-tags",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.091Z",
-      "error": null
-    },
-    {
-      "id": "npm-gemini-cli",
-      "url": "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.090Z",
+      "checked_at": "2026-12-20T04:46:10.543Z",
       "error": null
     },
     {
@@ -150,7 +132,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.094Z",
+      "checked_at": "2026-12-20T04:46:10.720Z",
       "error": null
     },
     {
@@ -159,7 +141,25 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.093Z",
+      "checked_at": "2026-12-20T04:46:10.719Z",
+      "error": null
+    },
+    {
+      "id": "npm-agycraft-mcp",
+      "url": "https://registry.npmjs.org/-/package/agycraft-mcp/dist-tags",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.717Z",
+      "error": null
+    },
+    {
+      "id": "npm-gemini-cli",
+      "url": "https://registry.npmjs.org/-/package/@google/gemini-cli/dist-tags",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.716Z",
       "error": null
     },
     {
@@ -168,7 +168,7 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-19T23:58:16.097Z",
+      "checked_at": "2026-12-20T04:46:10.724Z",
       "error": null
     },
     {
@@ -177,52 +177,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.099Z",
-      "error": null
-    },
-    {
-      "id": "claude-code-model-docs",
-      "url": "https://code.claude.com/docs/en/model-config.md",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.101Z",
-      "error": null
-    },
-    {
-      "id": "agy-models-docs",
-      "url": "https://antigravity.google/docs/models.md",
-      "ok": true,
-      "http_status": 304,
-      "not_modified": true,
-      "checked_at": "2026-12-19T23:58:16.101Z",
-      "error": null
-    },
-    {
-      "id": "anthropic-status",
-      "url": "https://status.claude.com/api/v2/summary.json",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.102Z",
-      "error": null
-    },
-    {
-      "id": "litellm-prices",
-      "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-      "ok": true,
-      "http_status": 304,
-      "not_modified": true,
-      "checked_at": "2026-12-19T23:58:16.104Z",
-      "error": null
-    },
-    {
-      "id": "gemini-api-models",
-      "url": "https://generativelanguage.googleapis.com/v1beta/models",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.103Z",
+      "checked_at": "2026-12-20T04:46:10.726Z",
       "error": null
     },
     {
@@ -231,7 +186,25 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.098Z",
+      "checked_at": "2026-12-20T04:46:10.725Z",
+      "error": null
+    },
+    {
+      "id": "claude-code-model-docs",
+      "url": "https://code.claude.com/docs/en/model-config.md",
+      "ok": true,
+      "http_status": 304,
+      "not_modified": true,
+      "checked_at": "2026-12-20T04:46:10.728Z",
+      "error": null
+    },
+    {
+      "id": "agy-models-docs",
+      "url": "https://antigravity.google/docs/models.md",
+      "ok": true,
+      "http_status": 304,
+      "not_modified": true,
+      "checked_at": "2026-12-20T04:46:10.728Z",
       "error": null
     },
     {
@@ -240,7 +213,34 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.099Z",
+      "checked_at": "2026-12-20T04:46:10.725Z",
+      "error": null
+    },
+    {
+      "id": "anthropic-status",
+      "url": "https://status.claude.com/api/v2/summary.json",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.729Z",
+      "error": null
+    },
+    {
+      "id": "litellm-prices",
+      "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+      "ok": true,
+      "http_status": 304,
+      "not_modified": true,
+      "checked_at": "2026-12-20T04:46:10.732Z",
+      "error": null
+    },
+    {
+      "id": "gemini-api-models",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.730Z",
       "error": null
     },
     {
@@ -249,34 +249,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.095Z",
-      "error": null
-    },
-    {
-      "id": "openai-status",
-      "url": "https://status.openai.com/api/v2/summary.json",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.102Z",
-      "error": null
-    },
-    {
-      "id": "codex-models-docs",
-      "url": "https://developers.openai.com/codex/models.md",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.101Z",
-      "error": null
-    },
-    {
-      "id": "anthropic-api-models",
-      "url": "https://api.anthropic.com/v1/models",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.103Z",
+      "checked_at": "2026-12-20T04:46:10.721Z",
       "error": null
     },
     {
@@ -285,7 +258,7 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-19T23:58:16.100Z",
+      "checked_at": "2026-12-20T04:46:10.727Z",
       "error": null
     },
     {
@@ -294,16 +267,7 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-19T23:58:16.098Z",
-      "error": null
-    },
-    {
-      "id": "google-devs-blog",
-      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.094Z",
+      "checked_at": "2026-12-20T04:46:10.724Z",
       "error": null
     },
     {
@@ -312,7 +276,43 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-19T23:58:16.100Z",
+      "checked_at": "2026-12-20T04:46:10.726Z",
+      "error": null
+    },
+    {
+      "id": "codex-models-docs",
+      "url": "https://developers.openai.com/codex/models.md",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.729Z",
+      "error": null
+    },
+    {
+      "id": "google-devs-blog",
+      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.721Z",
+      "error": null
+    },
+    {
+      "id": "anthropic-api-models",
+      "url": "https://api.anthropic.com/v1/models",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.731Z",
+      "error": null
+    },
+    {
+      "id": "openai-status",
+      "url": "https://status.openai.com/api/v2/summary.json",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-20T04:46:10.730Z",
       "error": null
     },
     {
@@ -321,7 +321,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.096Z",
+      "checked_at": "2026-12-20T04:46:10.722Z",
       "error": null
     },
     {
@@ -330,7 +330,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-19T23:58:16.103Z",
+      "checked_at": "2026-12-20T04:46:10.731Z",
       "error": null
     }
   ]
