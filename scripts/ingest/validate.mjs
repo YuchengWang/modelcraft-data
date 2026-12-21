@@ -181,28 +181,36 @@ export async function validateJsonFile(dataPath, schemaPath) {
     }
   }
 
-  validateNoCjkInPrimaryFields(data, "$", errors);
+  const isUpdatesSchema = schemaPath.endsWith("updates.schema.json");
+  const exemptCjk = isUpdatesSchema ? (pointer) => /^\$\.items\[\d+\]\.(title|summary)$/.test(pointer) : null;
+  validateNoCjkInPrimaryFields(data, "$", errors, false, exemptCjk);
 
   return errors;
 }
 
-export function validateNoCjkInPrimaryFields(value, pointer = "$", errors = [], inZhField = false) {
+export function validateNoCjkInPrimaryFields(
+  value,
+  pointer = "$",
+  errors = [],
+  inZhField = false,
+  exemptFn = null
+) {
   if (typeof value === "string") {
-    if (!inZhField && CJK_RE.test(value)) {
+    if (!inZhField && !(exemptFn && exemptFn(pointer)) && CJK_RE.test(value)) {
       errors.push(`${pointer}: non-*_zh primary field contains CJK characters`);
     }
     return errors;
   }
   if (Array.isArray(value)) {
     for (let i = 0; i < value.length; i += 1) {
-      validateNoCjkInPrimaryFields(value[i], `${pointer}[${i}]`, errors, inZhField);
+      validateNoCjkInPrimaryFields(value[i], `${pointer}[${i}]`, errors, inZhField, exemptFn);
     }
     return errors;
   }
   if (value !== null && typeof value === "object") {
     for (const [key, val] of Object.entries(value)) {
       const childInZh = inZhField || key.endsWith("_zh");
-      validateNoCjkInPrimaryFields(val, `${pointer}.${key}`, errors, childInZh);
+      validateNoCjkInPrimaryFields(val, `${pointer}.${key}`, errors, childInZh, exemptFn);
     }
   }
   return errors;
