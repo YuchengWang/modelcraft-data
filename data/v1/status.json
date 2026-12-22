@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-21T22:05:33.514Z",
+  "generated_at": "2026-12-22T03:12:28.548Z",
   "overall_status": "operational",
   "surfaces": [
     {
@@ -11,7 +11,7 @@
       "summary": "No active official outages reported.",
       "source_url": "https://www.google.com/appsstatus/dashboard/",
       "trust_level": "official",
-      "updated_at": "2026-12-21T22:05:33.514Z"
+      "updated_at": "2026-12-22T03:12:28.548Z"
     },
     {
       "id": "gemini-cli",
@@ -21,7 +21,7 @@
       "summary": "Operational · npm latest v0.74.1",
       "source_url": "https://github.com/google-gemini/gemini-cli",
       "trust_level": "official",
-      "updated_at": "2026-12-21T22:05:33.514Z"
+      "updated_at": "2026-12-22T03:12:28.548Z"
     },
     {
       "id": "agy",
@@ -31,7 +31,7 @@
       "summary": "Operational · monitoring official AGY docs, CLI script, and forum.",
       "source_url": "https://antigravity.google/",
       "trust_level": "official",
-      "updated_at": "2026-12-21T22:05:33.514Z"
+      "updated_at": "2026-12-22T03:12:28.548Z"
     },
     {
       "id": "gemini-api",
@@ -41,7 +41,7 @@
       "summary": "Operational · no active Google Cloud AI incidents.",
       "source_url": "https://status.cloud.google.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-21T22:05:33.514Z"
+      "updated_at": "2026-12-22T03:12:28.548Z"
     },
     {
       "id": "anthropic-api",
@@ -51,7 +51,7 @@
       "summary": "All Systems Operational",
       "source_url": "https://status.claude.com/",
       "trust_level": "official",
-      "updated_at": "2026-12-21T19:55:31.847Z"
+      "updated_at": "2026-12-22T01:47:05.210Z"
     },
     {
       "id": "openai-api",
@@ -78,13 +78,13 @@
       "source_url": "https://pypi.org/rss/project/google-genai/releases.xml"
     },
     "agy_cli_script": {
-      "etag": "\"6b297d1b-1ddb\"",
-      "last_modified": "Mon, 21 Dec 2026 19:25:15 GMT",
+      "etag": "\"6b29de52-1eba\"",
+      "last_modified": "Tue, 22 Dec 2026 02:20:02 GMT",
       "version_hint": null,
       "source_url": "https://antigravity.google/cli/install.sh"
     },
     "codex_cli": {
-      "latest": "0.180.0-alpha.19",
+      "latest": "rust-v0.180.0-alpha.21",
       "published_at": null,
       "source_url": "https://github.com/openai/codex/releases.atom"
     },
@@ -102,7 +102,7 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-21T22:05:33.617Z",
+      "checked_at": "2026-12-22T03:12:28.647Z",
       "error": null
     },
     {
@@ -111,7 +111,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.570Z",
+      "checked_at": "2026-12-22T03:12:28.600Z",
       "error": null
     },
     {
@@ -120,7 +120,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.615Z",
+      "checked_at": "2026-12-22T03:12:28.645Z",
       "error": null
     },
     {
@@ -129,16 +129,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.616Z",
-      "error": null
-    },
-    {
-      "id": "vertex-ai-xml",
-      "url": "https://docs.cloud.google.com/feeds/vertex-ai-product-group-release-notes.xml",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.618Z",
+      "checked_at": "2026-12-22T03:12:28.646Z",
       "error": null
     },
     {
@@ -147,7 +138,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.620Z",
+      "checked_at": "2026-12-22T03:12:28.650Z",
       "error": null
     },
     {
@@ -156,7 +147,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.625Z",
+      "checked_at": "2026-12-22T03:12:28.655Z",
       "error": null
     },
     {
@@ -165,16 +156,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.628Z",
-      "error": null
-    },
-    {
-      "id": "aistudio-changelog",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.627Z",
+      "checked_at": "2026-12-22T03:12:28.658Z",
       "error": null
     },
     {
@@ -183,16 +165,16 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.630Z",
+      "checked_at": "2026-12-22T03:12:28.660Z",
       "error": null
     },
     {
-      "id": "agy-changelog",
-      "url": "https://antigravity.google/docs/changelog",
+      "id": "vertex-ai-xml",
+      "url": "https://docs.cloud.google.com/feeds/vertex-ai-product-group-release-notes.xml",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.627Z",
+      "checked_at": "2026-12-22T03:12:28.648Z",
       "error": null
     },
     {
@@ -201,7 +183,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.632Z",
+      "checked_at": "2026-12-22T03:12:28.662Z",
       "error": null
     },
     {
@@ -210,61 +192,16 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.631Z",
+      "checked_at": "2026-12-22T03:12:28.661Z",
       "error": null
     },
     {
-      "id": "litellm-prices",
-      "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+      "id": "aistudio-changelog",
+      "url": "https://aistudio.google.com/docs/changelog",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.635Z",
-      "error": null
-    },
-    {
-      "id": "gemini-api-models",
-      "url": "https://generativelanguage.googleapis.com/v1beta/models",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.633Z",
-      "error": null
-    },
-    {
-      "id": "google-ai-blog",
-      "url": "https://blog.google/technology/ai/rss/",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.622Z",
-      "error": null
-    },
-    {
-      "id": "openai-status",
-      "url": "https://status.openai.com/api/v2/summary.json",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.632Z",
-      "error": null
-    },
-    {
-      "id": "google-devs-blog",
-      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.621Z",
-      "error": null
-    },
-    {
-      "id": "anthropic-api-models",
-      "url": "https://api.anthropic.com/v1/models",
-      "ok": true,
-      "http_status": 200,
-      "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.634Z",
+      "checked_at": "2026-12-22T03:12:28.658Z",
       "error": null
     },
     {
@@ -273,7 +210,52 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.631Z",
+      "checked_at": "2026-12-22T03:12:28.661Z",
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-22T03:12:28.652Z",
+      "error": null
+    },
+    {
+      "id": "gemini-api-models",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-22T03:12:28.663Z",
+      "error": null
+    },
+    {
+      "id": "openai-status",
+      "url": "https://status.openai.com/api/v2/summary.json",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-22T03:12:28.663Z",
+      "error": null
+    },
+    {
+      "id": "agy-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-22T03:12:28.657Z",
+      "error": null
+    },
+    {
+      "id": "litellm-prices",
+      "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-22T03:12:28.665Z",
       "error": null
     },
     {
@@ -282,7 +264,7 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.629Z",
+      "checked_at": "2026-12-22T03:12:28.659Z",
       "error": null
     },
     {
@@ -291,16 +273,34 @@
       "ok": true,
       "http_status": 304,
       "not_modified": true,
-      "checked_at": "2026-12-21T22:05:33.626Z",
+      "checked_at": "2026-12-22T03:12:28.656Z",
       "error": null
     },
     {
-      "id": "discourse-antigravity",
-      "url": "https://discuss.ai.google.dev/c/antigravity.rss",
+      "id": "anthropic-api-models",
+      "url": "https://api.anthropic.com/v1/models",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.623Z",
+      "checked_at": "2026-12-22T03:12:28.664Z",
+      "error": null
+    },
+    {
+      "id": "google-devs-blog",
+      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
+      "ok": true,
+      "http_status": 200,
+      "not_modified": false,
+      "checked_at": "2026-12-22T03:12:28.651Z",
+      "error": null
+    },
+    {
+      "id": "claude-code-releases",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "ok": true,
+      "http_status": 304,
+      "not_modified": true,
+      "checked_at": "2026-12-22T03:12:28.659Z",
       "error": null
     },
     {
@@ -309,16 +309,16 @@
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.634Z",
+      "checked_at": "2026-12-22T03:12:28.664Z",
       "error": null
     },
     {
-      "id": "claude-code-releases",
-      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "id": "discourse-antigravity",
+      "url": "https://discuss.ai.google.dev/c/antigravity.rss",
       "ok": true,
       "http_status": 200,
       "not_modified": false,
-      "checked_at": "2026-12-21T22:05:33.629Z",
+      "checked_at": "2026-12-22T03:12:28.653Z",
       "error": null
     }
   ]
