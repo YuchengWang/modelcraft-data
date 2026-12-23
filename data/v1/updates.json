@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T17:48:12.168Z",
+  "generated_at": "2026-12-23T22:45:48.818Z",
   "total_count": 55,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
       "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…",
       "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-      "published_at": "2026-12-23T17:48:12.812Z",
+      "published_at": "2026-12-23T22:45:49.492Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
       "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform o…",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "published_at": "2026-12-23T17:48:12.812Z",
+      "published_at": "2026-12-23T22:45:49.492Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "published_at": "2026-12-23T17:48:12.812Z",
+      "published_at": "2026-12-23T22:45:49.492Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
       "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…",
       "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "published_at": "2026-12-23T17:48:12.812Z",
+      "published_at": "2026-12-23T22:45:49.492Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
-      "published_at": "2026-12-23T17:48:12.812Z",
+      "published_at": "2026-12-23T22:45:49.492Z",
       "source": "Google Developers Blog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.357",
       "summary": "What's changed Bug fixes and reliability improvements",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-23T17:48:12.283Z",
+      "published_at": "2026-12-23T22:45:48.891Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -88,10 +88,10 @@
       "category": "release",
       "severity": "normal",
       "trust_level": "official",
-      "title": "OpenAI Codex Releases: 0.181.0-alpha.10",
-      "summary": "Release 0.181.0-alpha.10",
+      "title": "OpenAI Codex Releases: rust-v0.181.0-alpha.13",
+      "summary": "Release 0.181.0-alpha.13",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-23T17:48:12.283Z",
+      "published_at": "2026-12-23T22:45:48.891Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.43.0 official release",
       "summary": "Official Antigravity changelog entry for v2.43.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.0",
-      "published_at": "2026-12-23T17:48:12.281Z",
+      "published_at": "2026-12-23T22:45:48.890Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +117,7 @@
       "title": "Antigravity App v2.42.0 official release",
       "summary": "Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.42.0",
-      "published_at": "2026-12-23T17:48:12.281Z",
+      "published_at": "2026-12-23T22:45:48.890Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -130,7 +130,7 @@
       "title": "Antigravity App v2.41.3 official release",
       "summary": "Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.3",
-      "published_at": "2026-12-23T17:48:12.281Z",
+      "published_at": "2026-12-23T22:45:48.890Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -143,7 +143,7 @@
       "title": "Antigravity App v2.41.2 official release",
       "summary": "Official Antigravity changelog entry for v2.41.2. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.2",
-      "published_at": "2026-12-23T17:48:12.281Z",
+      "published_at": "2026-12-23T22:45:48.890Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -156,85 +156,85 @@
       "title": "@google/gemini-cli v0.74.1 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20261218.gd2cc59adf.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1",
-      "published_at": "2026-12-23T17:48:12.269Z",
+      "published_at": "2026-12-23T22:45:48.882Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-bc87ae5c31ad",
+      "id": "forum-agy-7557e064a124",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug / Quota Reset Request] Gemini Weekly Quota Dropped to 1% Right After Reset with Zero Usage (Google AI Pro Family Plan)",
-      "summary": "Hi team, I’m a Google AI Pro (Family Plan) subscriber reporting an unexpected Gemini weekly quota drain in Antigravity Desktop on macOS. What happened: My new weekly quota cycle started about 21 hours ago, and I have no…",
-      "url": "https://discuss.ai.google.dev/t/bug-quota-reset-request-gemini-weekly-quota-dropped-to-1-right-after-reset-with-zero-usage-google-ai-pro-family-plan/217361",
-      "published_at": "2026-12-23T16:50:42.000Z",
+      "title": "AI Pro weekly quota: same token usage costs ~3.9x more after mid-December (paid student promotion)",
+      "summary": "Title: AI Pro weekly quota: same token usage costs ~3.9x more after mid-December (paid student promotion) Hi Antigravity team, Between Dec 14 and Dec 19, 2026, the same amount of usage started costing about 3.9x more of…",
+      "url": "https://discuss.ai.google.dev/t/ai-pro-weekly-quota-same-token-usage-costs-3-9x-more-after-mid-december-paid-student-promotion/217401",
+      "published_at": "2026-12-23T22:36:02.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-9d89898b402b",
+      "id": "forum-agy-a6519a5ad880",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Appeal for Account Reinstatement – Sincere Apology and Request for Review",
-      "summary": "Dear Google AI Team, I hope this email finds you well. I am writing to sincerely appeal the suspension of my access to Antigravity . First, I want to express my genuine regret if any of my actions inadvertently violated…",
-      "url": "https://discuss.ai.google.dev/t/appeal-for-account-reinstatement-sincere-apology-and-request-for-review/217357",
-      "published_at": "2026-12-23T16:32:46.000Z",
+      "title": "Voice input automatically lowers Windows OS microphone level (WebRTC AGC) with no option to disable",
+      "summary": "When using voice input in the Antigravity Desktop App on Windows, the client automatically lowers the global Windows OS microphone input volume in real time while speaking (e.g. 100% → 65% → 47% → 41%). There is current…",
+      "url": "https://discuss.ai.google.dev/t/voice-input-automatically-lowers-windows-os-microphone-level-webrtc-agc-with-no-option-to-disable/217388",
+      "published_at": "2026-12-23T21:22:44.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-32d6a5ceb450",
+      "id": "forum-agy-ac581c032425",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug]: Inline MCP App cards get collapsed into \"Worked for Xs >\" and unmounted mid-polling in multi-step agent turns",
-      "summary": "Originally filed as google-antigravity/antigravity-cli#2770 and moved here per maintainer @manirajc ’s guidance since this affects Antigravity Desktop rather than the CLI. Environment Host: Antigravity Desktop ( antigra…",
-      "url": "https://discuss.ai.google.dev/t/bug-inline-mcp-app-cards-get-collapsed-into-worked-for-xs-and-unmounted-mid-polling-in-multi-step-agent-turns/217343",
-      "published_at": "2026-12-23T16:05:19.000Z",
+      "title": "Service is very slow/not Working",
+      "summary": "cli just spins on reading and never progesses app is very very slow and some of my existing chats just simply arent getting passed the first working update confirmed by Google Antigravity Status. Check if Google Antigra…",
+      "url": "https://discuss.ai.google.dev/t/service-is-very-slow-not-working/217387",
+      "published_at": "2026-12-23T21:07:36.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-1f8b6be9b78c",
+      "id": "forum-agy-44d0147d1f64",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[MCP Store] Request listing for Referly - remote MCP server for running affiliate programs (OAuth)",
-      "summary": "Hello Antigravity team, I’d like to request Referly’s MCP server for inclusion in the Antigravity MCP Store. Product Referly is affiliate and referral program software for SaaS and ecommerce businesses (Stripe, Shopify,…",
-      "url": "https://discuss.ai.google.dev/t/mcp-store-request-listing-for-referly-remote-mcp-server-for-running-affiliate-programs-oauth/217338",
-      "published_at": "2026-12-23T15:18:28.000Z",
+      "title": "Antigravity suspension appeal – no response",
+      "summary": "My Antigravity access has been suspended since at least 17 December 2026. I submitted the appeal at Google Antigravity , but the page returns to the initial form and I have received no response. I had used a third-party…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-suspension-appeal-no-response/217373",
+      "published_at": "2026-12-23T19:17:41.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-ceae1c413b27",
+      "id": "forum-agy-7c7dab4de550",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Google AI Pro] Antigravity appeal stuck on \"Reactivate your access\" for 8+ days with no response",
-      "summary": "Hello Google Antigravity team, I am an active Google AI Pro subscriber. My access to Antigravity was suspended, and I submitted my appeal via https://antigravity.google.com/appeal more than 8 days ago . I have already c…",
-      "url": "https://discuss.ai.google.dev/t/google-ai-pro-antigravity-appeal-stuck-on-reactivate-your-access-for-8-days-with-no-response/217336",
-      "published_at": "2026-12-23T15:07:11.000Z",
+      "title": "Clarification on scheduled agent workflows using the official Antigravity ACP interface",
+      "summary": "I would appreciate an official clarification regarding Section 6 of the Google Antigravity Additional Terms of Service. I use a third-party application, OpenBot, with the following technical configuration: The official,…",
+      "url": "https://discuss.ai.google.dev/t/clarification-on-scheduled-agent-workflows-using-the-official-antigravity-acp-interface/217372",
+      "published_at": "2026-12-23T18:59:11.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-4813293786cf",
+      "id": "forum-agy-eb18c5254829",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "AI pro usage quota in antigravity easily used up after gemini 4 helium release",
-      "summary": "todays quota usage was terrible. as soon i swithced to helium by quota started reducing rapidly… idk why but even with orchestrator neon high n hydrogen high i used to have pretty good quota which actually used to last…",
-      "url": "https://discuss.ai.google.dev/t/ai-pro-usage-quota-in-antigravity-easily-used-up-after-gemini-4-helium-release/217335",
-      "published_at": "2026-12-23T15:02:29.000Z",
+      "title": "[Windows 11] language_server.exe crashes with exit code 2 (log.Fatalf on acceptex ERROR_OPERATION_ABORTED) across v2.33.0–v2.43.0 + sidecar zombie leak",
+      "summary": "Summary On Windows 11, language_server.exe crashes frequently with exit code 2 . Electron then triggers [Auto-Restart] Port changed! Reloading all windows with URL: https://127.0.0.1: / , which wipes any unsent message…",
+      "url": "https://discuss.ai.google.dev/t/windows-11-language-server-exe-crashes-with-exit-code-2-log-fatalf-on-acceptex-error-operation-aborted-across-v2-33-0-v2-43-0-sidecar-zombie-leak/217370",
+      "published_at": "2026-12-23T18:40:07.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
