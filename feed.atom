@@ -5,23 +5,15 @@
   <subtitle>Independent community tracker for model specs, chronicle diffs, quotas, and official releases.</subtitle>
   <link href="https://modelcraft.dev/feed.atom" rel="self" type="application/atom+xml" />
   <link href="https://modelcraft.dev" rel="alternate" type="text/html" />
-  <updated>2026-12-23T03:13:44.459Z</updated>
+  <updated>2026-12-23T10:45:05.655Z</updated>
   <author>
     <name>ModelCraft Community (Independent, not affiliated with Google)</name>
   </author>
   <entry>
-    <id>https://modelcraft.dev/updates#devblog-92845e6906c4</id>
-    <title>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</title>
-    <link href="https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/" rel="alternate" />
-    <updated>2026-12-23T03:13:45.336Z</updated>
-    <category term="blog" />
-    <summary type="text">[google · blog · official] This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…</summary>
-  </entry>
-  <entry>
     <id>https://modelcraft.dev/updates#devblog-44c2a97e0d11</id>
     <title>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</title>
     <link href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/" rel="alternate" />
-    <updated>2026-12-23T03:13:45.336Z</updated>
+    <updated>2026-12-23T10:45:06.298Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Reconciling 100+ data sources across Google&apos;s data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform o…</summary>
   </entry>
@@ -29,7 +21,7 @@
     <id>https://modelcraft.dev/updates#devblog-b0a6136f3719</id>
     <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
     <link href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/" rel="alternate" />
-    <updated>2026-12-23T03:13:45.336Z</updated>
+    <updated>2026-12-23T10:45:06.298Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] We expand Google Antigravity&apos;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.</summary>
   </entry>
@@ -37,7 +29,7 @@
     <id>https://modelcraft.dev/updates#devblog-887cb5480b04</id>
     <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
     <link href="https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/" rel="alternate" />
-    <updated>2026-12-23T03:13:45.336Z</updated>
+    <updated>2026-12-23T10:45:06.298Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…</summary>
   </entry>
@@ -45,31 +37,39 @@
     <id>https://modelcraft.dev/updates#devblog-fc949c15edcd</id>
     <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
     <link href="https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/" rel="alternate" />
-    <updated>2026-12-23T03:13:45.336Z</updated>
+    <updated>2026-12-23T10:45:06.298Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform&apos;s…</summary>
+  </entry>
+  <entry>
+    <id>https://modelcraft.dev/updates#devblog-92845e6906c4</id>
+    <title>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</title>
+    <link href="https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/" rel="alternate" />
+    <updated>2026-12-23T10:45:06.297Z</updated>
+    <category term="blog" />
+    <summary type="text">[google · blog · official] This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#claude-code-releases-705d18fb3c9f</id>
     <title>Anthropic Claude Code Releases: v2.1.357</title>
     <link href="https://github.com/anthropics/claude-code/releases.atom" rel="alternate" />
-    <updated>2026-12-23T03:13:44.797Z</updated>
+    <updated>2026-12-23T10:45:05.769Z</updated>
     <category term="release" />
     <summary type="text">[anthropic · release · official] What&apos;s changed Bug fixes and reliability improvements</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#codex-cli-releases-6b522d124dcf</id>
-    <title>OpenAI Codex Releases: 0.181.0-alpha.4</title>
+    <title>OpenAI Codex Releases: rust-v0.181.0-alpha.8</title>
     <link href="https://github.com/openai/codex/releases.atom" rel="alternate" />
-    <updated>2026-12-23T03:13:44.797Z</updated>
+    <updated>2026-12-23T10:45:05.768Z</updated>
     <category term="release" />
-    <summary type="text">[openai · release · official] Release 0.181.0-alpha.4</summary>
+    <summary type="text">[openai · release · official] Release 0.181.0-alpha.8</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#agy-changelog-59ee7d22badb</id>
     <title>Antigravity App v2.43.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.43.0" rel="alternate" />
-    <updated>2026-12-23T03:13:44.795Z</updated>
+    <updated>2026-12-23T10:45:05.766Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.43.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -77,7 +77,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-08fee5b29541</id>
     <title>Antigravity App v2.42.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.42.0" rel="alternate" />
-    <updated>2026-12-23T03:13:44.795Z</updated>
+    <updated>2026-12-23T10:45:05.766Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -85,7 +85,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-546d7cd8828f</id>
     <title>Antigravity App v2.41.3 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.41.3" rel="alternate" />
-    <updated>2026-12-23T03:13:44.795Z</updated>
+    <updated>2026-12-23T10:45:05.766Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -93,7 +93,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-e3ddc7260b98</id>
     <title>Antigravity App v2.41.2 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.41.2" rel="alternate" />
-    <updated>2026-12-23T03:13:44.795Z</updated>
+    <updated>2026-12-23T10:45:05.766Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.41.2. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -101,57 +101,57 @@
     <id>https://modelcraft.dev/updates#npm-cli-c2658a216221</id>
     <title>@google/gemini-cli v0.74.1 (npm latest)</title>
     <link href="https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1" rel="alternate" />
-    <updated>2026-12-23T03:13:44.782Z</updated>
+    <updated>2026-12-23T10:45:05.754Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20261218.gd2cc59adf.</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-8999b3289562</id>
-    <title>Support Gemini Live (Two-Way Voice Mode) in Antigravity Mobile for Desktop Remote Contro</title>
-    <link href="https://discuss.ai.google.dev/t/support-gemini-live-two-way-voice-mode-in-antigravity-mobile-for-desktop-remote-contro/217133" rel="alternate" />
-    <updated>2026-12-23T02:43:44.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-005cf281b183</id>
+    <title>Potential quota consumption bug: Orchestrator (Neon Medium + Helium Medium) consumes significantly more quota than standalone Neon Medium</title>
+    <link href="https://discuss.ai.google.dev/t/potential-quota-consumption-bug-orchestrator-neon-medium-helium-medium-consumes-significantly-more-quota-than-standalone-neon-medium/217263" rel="alternate" />
+    <updated>2026-12-23T10:39:29.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Please add full two-way Gemini Live voice conversation support to the Android and iOS Antigravity apps, specifically when connected to a local home desktop via Remote Control. Current Behavior Currently, Antigravity Mob…</summary>
+    <summary type="text">[antigravity · forum · community] Hi everyone, I’ve been monitoring my Google Antigravity quota consumption over the past few days and noticed a significant difference between Orchestrator and standalone Gemini Neon Medium. My previous configuration: Or…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-a45de5e9fb61</id>
-    <title>Stuck in &quot;Further action is required to use Antigravity&quot; verification loop (selfie locked 30 days, age verification not required)</title>
-    <link href="https://discuss.ai.google.dev/t/stuck-in-further-action-is-required-to-use-antigravity-verification-loop-selfie-locked-30-days-age-verification-not-required/217126" rel="alternate" />
-    <updated>2026-12-23T02:40:26.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-69dc2a166588</id>
+    <title>[v2.43.0 Windows] gdrive plugin CLI always times out after ~12s (&quot;getting a token for gdrive from the server: context deadline exceeded&quot;), while gslides works and Web Remote Agent…</title>
+    <link href="https://discuss.ai.google.dev/t/v2-43-0-windows-gdrive-plugin-cli-always-times-out-after-12s-getting-a-token-for-gdrive-from-the-server-context-deadline-exceeded-while-gslides-works-and-web-remote-agents-works/217259" rel="alternate" />
+    <updated>2026-12-23T10:22:07.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hi Antigravity team, My personal Google account (with active Google AI Pro subscription) is stuck on the “Further action is required to use Antigravity. Please verify your account, then sign in again to continue” screen…</summary>
+    <summary type="text">[antigravity · forum · community] Environment: Antigravity Desktop App v2.43.0 on Windows (auto-updated from v2.42.0 on 2026-12-23) Plugin: official Google Drive plugin (gdrive v0.0.13) Account: personal Google Account, cloud-synced sign-in (remote_auth…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-8c2e78bc03c9</id>
-    <title>Google AI Pro — Antigravity stuck in account verification loop after successful authentication</title>
-    <link href="https://discuss.ai.google.dev/t/google-ai-pro-antigravity-stuck-in-account-verification-loop-after-successful-authentication/217122" rel="alternate" />
-    <updated>2026-12-23T02:36:06.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-965698ce5db7</id>
+    <title>Add a global default model &amp; thinking level setting for all projects and new conversations</title>
+    <link href="https://discuss.ai.google.dev/t/add-a-global-default-model-thinking-level-setting-for-all-projects-and-new-conversations/217242" rel="alternate" />
+    <updated>2026-12-23T09:10:15.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hello Google Antigravity Support, I have an active Google AI Pro subscription, but I cannot use Antigravity Remote Agents because of a repeated account verification error. I successfully connected my GitHub repository a…</summary>
+    <summary type="text">[antigravity · forum · community] In the Antigravity desktop app (macOS, v2.42.0), there is no global setting in Settings to choose a default model and thinking level (e.g., Gemini Neon Medium) across all projects and new conversations. Having to manual…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-758af32dbc3d</id>
-    <title>Account reactivation appeal stuck for over 7 days (Terms of Service suspension)</title>
-    <link href="https://discuss.ai.google.dev/t/account-reactivation-appeal-stuck-for-over-7-days-terms-of-service-suspension/217115" rel="alternate" />
-    <updated>2026-12-23T01:36:26.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-f98059d05e9d</id>
+    <title>[Feedback v2.43] Native HTML File Viewer can&apos;t load local relative assets or play / — any plan for an opt-in workspace mode?</title>
+    <link href="https://discuss.ai.google.dev/t/feedback-v2-43-native-html-file-viewer-cant-load-local-relative-assets-or-play-audio-video-any-plan-for-an-opt-in-workspace-mode/217241" rel="alternate" />
+    <updated>2026-12-23T09:07:34.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hi Antigravity Team, My Antigravity access was temporarily suspended last week due to a Terms of Service violation (third-party client OAuth usage). Before submitting my reactivation appeal, I had already: Revoked all t…</summary>
+    <summary type="text">[antigravity · forum · community] Really appreciate the new Enhanced File Viewer in v2.43.0 — having a built-in Preview / Code toggle for .html and .svg files removes a lot of friction for self-contained pages. However, when working on multi-file local…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-4559e46f24ab</id>
-    <title>I just bought Google AI Ultra (20x) and got my account frozen on my first Antigravity login. I haven&apos;t used it once</title>
-    <link href="https://discuss.ai.google.dev/t/i-just-bought-google-ai-ultra-20x-and-got-my-account-frozen-on-my-first-antigravity-login-i-havent-used-it-once/217109" rel="alternate" />
-    <updated>2026-12-23T01:11:56.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-4973f600e2f9</id>
+    <title>Antigravity disabled immediately after subscription</title>
+    <link href="https://discuss.ai.google.dev/t/antigravity-disabled-immediately-after-subscription/217240" rel="alternate" />
+    <updated>2026-12-23T09:00:34.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] I just subscribed to Google AI Ultra (20x) and ready to build, and on my very first login to Antigravity, it told me my account was frozen. I have not used my Ultra Antigravity a single time. Not one message. I’m not su…</summary>
+    <summary type="text">[antigravity · forum · community] I bought and activated a Google AI Pro subscription on December 8, 2026, and installed Antigravity directly from the official Google website. Immediately after sending my very first message (“hello”), my account was dis…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-612a5109b4c1</id>
-    <title>[Bug] Gemini 4 Carbon systematic dropped tool_calls and empty chat text before ask_question in /plan mode</title>
-    <link href="https://discuss.ai.google.dev/t/bug-gemini-4-carbon-systematic-dropped-tool-calls-and-empty-chat-text-before-ask-question-in-plan-mode/217107" rel="alternate" />
-    <updated>2026-12-23T01:03:12.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-3c58cb26e20b</id>
+    <title>Unmodified Antigravity CLI over ACP on a dedicated VM hosted by a third party: allowed?</title>
+    <link href="https://discuss.ai.google.dev/t/unmodified-antigravity-cli-over-acp-on-a-dedicated-vm-hosted-by-a-third-party-allowed/217239" rel="alternate" />
+    <updated>2026-12-23T08:49:44.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Gemini 4 Carbon with high effort systematic dropped tool_calls (ask_question / update_focus) after multi-paragraph prose at &gt;200K–350K context + empty chat text before ask_question in /plan mode. Environment: Extension:…</summary>
+    <summary type="text">[antigravity · forum · community] The Additional Terms allow “running the unmodified Antigravity harness through its supported interfaces”, for example with a third-party interface over ACP. Does that also cover this case? A paid product gives each cust…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#aiblog-71e961dcc15b</id>
