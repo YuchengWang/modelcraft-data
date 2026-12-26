@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-26T16:10:48.175Z",
+  "generated_at": "2026-12-26T20:18:14.632Z",
   "total_count": 55,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
       "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…",
       "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-      "published_at": "2026-12-26T16:10:48.699Z",
+      "published_at": "2026-12-26T20:18:15.256Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
       "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform o…",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "published_at": "2026-12-26T16:10:48.699Z",
+      "published_at": "2026-12-26T20:18:15.256Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "published_at": "2026-12-26T16:10:48.699Z",
+      "published_at": "2026-12-26T20:18:15.256Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
       "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…",
       "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "published_at": "2026-12-26T16:10:48.699Z",
+      "published_at": "2026-12-26T20:18:15.256Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +65,7 @@
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
-      "published_at": "2026-12-26T16:10:48.699Z",
+      "published_at": "2026-12-26T20:18:15.256Z",
       "source": "Google Developers Blog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.358",
       "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-26T16:10:48.269Z",
+      "published_at": "2026-12-26T20:18:14.701Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -91,7 +91,7 @@
       "title": "OpenAI Codex Releases: 0.181.0-alpha.23",
       "summary": "Release 0.181.0-alpha.23",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-26T16:10:48.268Z",
+      "published_at": "2026-12-26T20:18:14.700Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.43.1 official release",
       "summary": "Official Antigravity changelog entry for v2.43.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.1",
-      "published_at": "2026-12-26T16:10:48.267Z",
+      "published_at": "2026-12-26T20:18:14.699Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +117,7 @@
       "title": "Antigravity App v2.43.0 official release",
       "summary": "Official Antigravity changelog entry for v2.43.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.0",
-      "published_at": "2026-12-26T16:10:48.267Z",
+      "published_at": "2026-12-26T20:18:14.699Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -130,7 +130,7 @@
       "title": "Antigravity App v2.42.0 official release",
       "summary": "Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.42.0",
-      "published_at": "2026-12-26T16:10:48.267Z",
+      "published_at": "2026-12-26T20:18:14.699Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -143,7 +143,7 @@
       "title": "Antigravity App v2.41.3 official release",
       "summary": "Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.3",
-      "published_at": "2026-12-26T16:10:48.267Z",
+      "published_at": "2026-12-26T20:18:14.699Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -156,85 +156,85 @@
       "title": "@google/gemini-cli v0.74.1 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20261218.gd2cc59adf.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1",
-      "published_at": "2026-12-26T16:10:48.257Z",
+      "published_at": "2026-12-26T20:18:14.691Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-20f02ef7de2f",
+      "id": "forum-agy-f59d373b4ca5",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug] Empty / newline-only final response (\"\\n\") on gemini-4-neon-xhigh in Antigravity App 2.43.1",
-      "summary": "Environment Product : Google Antigravity App (Windows desktop) Version : 2.43.1.0 Model : gemini-4-neon-xhigh (Gemini 4 Neon, XHigh thinking) OS : Windows Description I have repeatedly encountered a bug (over a dozen ti…",
-      "url": "https://discuss.ai.google.dev/t/bug-empty-newline-only-final-response-n-on-gemini-4-neon-xhigh-in-antigravity-app-2-43-1/218218",
-      "published_at": "2026-12-26T15:35:57.000Z",
+      "title": "[Error #3501] Personal account incorrectly flagged as SUBSCRIPTION_REQUIRED (error 1001)",
+      "summary": "Hello team, I am receiving HTTP 403 ( PERMISSION_DENIED / SUBSCRIPTION_REQUIRED , error #3501 , error_number: 1001 ) when trying to use Google Antigravity on my personal Google account. Previously, I had a promotional G…",
+      "url": "https://discuss.ai.google.dev/t/error-3501-personal-account-incorrectly-flagged-as-subscription-required-error-1001/218270",
+      "published_at": "2026-12-26T20:15:33.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-ba96176be504",
+      "id": "forum-agy-d796974403ec",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Import context from antigravity to gemini app",
-      "summary": "Feature Request: Live Context Sync between Gemini Chat and Antigravity Please add native bidirectional context sync between gemini.google.com and local Antigravity workspaces. Right now, architecture planning and brains…",
-      "url": "https://discuss.ai.google.dev/t/import-context-from-antigravity-to-gemini-app/218215",
-      "published_at": "2026-12-26T15:19:46.000Z",
+      "title": "Google AI Ultra 3P pilot feedback: quota pools, data terms, and harness restrictions",
+      "summary": "I’m a paying Google AI Ultra subscriber testing the Dec 9 to Jan 9 third-party coding agent pilot in Hermes Agent alongside OpenAI Codex OAuth, xAI Grok OAuth, and ZDR-enforced APIs. I’m writing this before I decide whe…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-ultra-3p-pilot-feedback-quota-pools-data-terms-and-harness-restrictions/218268",
+      "published_at": "2026-12-26T20:02:09.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-2aee4a04ea63",
+      "id": "forum-agy-195872219025",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "No Teams Plan Reset?",
-      "summary": "Hello Antigravity Support Team, My Gemini usage quota in Google Antigravity did not reset during the Dec 24 holiday reset. I restarted the app and manually refreshed the Usage panel, but the quota is still not updated.…",
-      "url": "https://discuss.ai.google.dev/t/no-teams-plan-reset/218214",
-      "published_at": "2026-12-26T15:09:19.000Z",
+      "title": "Showcase: Built PixelOps (AI Studio -> Antigravity) — Zero-Login 16-Bit Blue-Team & OSINT World",
+      "summary": "Hi Google AI Studio & Antigravity team, I’m Cristian, a solo builder behind PixelOps ( https://pixelops.app ). I prototyped the initial app in Google AI Studio and then scaled it heavily with Antigravity into a zero-log…",
+      "url": "https://discuss.ai.google.dev/t/showcase-built-pixelops-ai-studio-antigravity-zero-login-16-bit-blue-team-osint-world/218257",
+      "published_at": "2026-12-26T19:10:53.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-2df964e56d33",
+      "id": "forum-agy-b23b770b1160",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity sign-in fails on Windows 10 (Algeria)",
-      "summary": "Antigravity sign-in fails on Windows 10 (Algeria). The Google consent page returns “Error 400: malformed request”, then the app shows “Google sign-in was canceled or access was denied”. I already changed browser and tri…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-sign-in-fails-on-windows-10-algeria/218213",
-      "published_at": "2026-12-26T15:04:38.000Z",
+      "title": "Holiday reset gave me 1% on the 5 hour limit, weekly untouched (AI Pro)",
+      "summary": "AI Pro here. After the Dec 24 holiday reset my weekly Gemini quota didn’t move at all, still 43%, then 40% today. Used it down to 13% weekly with the 5 hour limit at 0, clicked the Santa hat, got the reset message, rest…",
+      "url": "https://discuss.ai.google.dev/t/holiday-reset-gave-me-1-on-the-5-hour-limit-weekly-untouched-ai-pro/218255",
+      "published_at": "2026-12-26T18:45:35.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-c4312c4f38dd",
+      "id": "forum-agy-f9f305386ad6",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Urgent: Google Antigravity Account Restricted Despite No Policy Violations – Multiple Appeals Unanswered, Requesting Manual Review and Reinstatement",
-      "summary": "Dear Google Antigravity Support Team, I am writing once again to formally appeal the restriction placed on my Google Antigravity account ( zheng162437@gmail.com ). As of December 26, 2026, I have submitted multiple appe…",
-      "url": "https://discuss.ai.google.dev/t/urgent-google-antigravity-account-restricted-despite-no-policy-violations-multiple-appeals-unanswered-requesting-manual-review-and-reinstatement/218202",
-      "published_at": "2026-12-26T14:35:58.000Z",
+      "title": "[Windows Bug] Browser subagent upload_file fails with \"Access denied\" due to drive-letter case mismatch (c:\\ vs C:\\)",
+      "summary": "Environment OS: Windows 11 (NTFS) Product: Google Antigravity App (v2.43.1) Component: Browser Subagent ( chrome_devtools / upload_file ) Problem Description On Windows, calling upload_file from the Browser Subagent alw…",
+      "url": "https://discuss.ai.google.dev/t/windows-bug-browser-subagent-upload-file-fails-with-access-denied-due-to-drive-letter-case-mismatch-c-vs-c/218242",
+      "published_at": "2026-12-26T17:49:34.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-9d320d020a30",
+      "id": "forum-agy-5dad63545111",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Bug] Google AI Pro: Holiday Gemini quota reset (Dec 24) not applied after Santa hat disappeared",
-      "summary": "Hi team, I’m on Google AI Pro and it looks like the December 24 holiday Gemini quota reset was not applied to my account. Details: Plan: Google AI Pro (AI Credits balance: 0) Date checked: December 26, 2026 (~15:25 CET)…",
-      "url": "https://discuss.ai.google.dev/t/bug-google-ai-pro-holiday-gemini-quota-reset-dec-24-not-applied-after-santa-hat-disappeared/218201",
-      "published_at": "2026-12-26T14:30:56.000Z",
+      "title": "[Feature Request] Add a Personal Activity & Usage Dashboard (Daily Conversations, Tasks, and Code Stats)",
+      "summary": "Summary It would be very helpful to have a built-in Personal Activity & Usage Dashboard (similar to a GitHub contribution graph / activity overview) in Antigravity (and across Gemini) so users can review their historica…",
+      "url": "https://discuss.ai.google.dev/t/feature-request-add-a-personal-activity-usage-dashboard-daily-conversations-tasks-and-code-stats/218226",
+      "published_at": "2026-12-26T16:53:17.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
