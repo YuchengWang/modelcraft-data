@@ -1,21 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T02:44:27.811Z",
+  "generated_at": "2026-12-28T11:06:24.187Z",
   "total_count": 55,
   "items": [
-    {
-      "id": "devblog-92845e6906c4",
-      "provider": "google",
-      "product": "gemini-api",
-      "category": "blog",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
-      "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…",
-      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-      "published_at": "2026-12-28T02:44:28.616Z",
-      "source": "Google Developers Blog"
-    },
     {
       "id": "devblog-44c2a97e0d11",
       "provider": "google",
@@ -26,7 +13,7 @@
       "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
       "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform o…",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "published_at": "2026-12-28T02:44:28.616Z",
+      "published_at": "2026-12-28T11:06:24.722Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +26,7 @@
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "published_at": "2026-12-28T02:44:28.616Z",
+      "published_at": "2026-12-28T11:06:24.722Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +39,7 @@
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
       "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…",
       "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "published_at": "2026-12-28T02:44:28.616Z",
+      "published_at": "2026-12-28T11:06:24.722Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,7 +52,20 @@
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
-      "published_at": "2026-12-28T02:44:28.616Z",
+      "published_at": "2026-12-28T11:06:24.722Z",
+      "source": "Google Developers Blog"
+    },
+    {
+      "id": "devblog-92845e6906c4",
+      "provider": "google",
+      "product": "gemini-api",
+      "category": "blog",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "published_at": "2026-12-28T11:06:24.721Z",
       "source": "Google Developers Blog"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Anthropic Claude Code Releases: v2.1.358",
       "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2026-12-28T02:44:27.924Z",
+      "published_at": "2026-12-28T11:06:24.303Z",
       "source": "Anthropic Claude Code Releases"
     },
     {
@@ -88,10 +88,10 @@
       "category": "release",
       "severity": "normal",
       "trust_level": "official",
-      "title": "OpenAI Codex Releases: 0.181.0-alpha.32",
-      "summary": "Release 0.181.0-alpha.32",
+      "title": "OpenAI Codex Releases: 0.181.0-alpha.33",
+      "summary": "Release 0.181.0-alpha.33",
       "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2026-12-28T02:44:27.923Z",
+      "published_at": "2026-12-28T11:06:24.302Z",
       "source": "OpenAI Codex Releases"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.43.1 official release",
       "summary": "Official Antigravity changelog entry for v2.43.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.1",
-      "published_at": "2026-12-28T02:44:27.922Z",
+      "published_at": "2026-12-28T11:06:24.300Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +117,7 @@
       "title": "Antigravity App v2.43.0 official release",
       "summary": "Official Antigravity changelog entry for v2.43.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.0",
-      "published_at": "2026-12-28T02:44:27.922Z",
+      "published_at": "2026-12-28T11:06:24.300Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -130,7 +130,7 @@
       "title": "Antigravity App v2.42.0 official release",
       "summary": "Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.42.0",
-      "published_at": "2026-12-28T02:44:27.922Z",
+      "published_at": "2026-12-28T11:06:24.300Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -143,7 +143,7 @@
       "title": "Antigravity App v2.41.3 official release",
       "summary": "Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.3",
-      "published_at": "2026-12-28T02:44:27.922Z",
+      "published_at": "2026-12-28T11:06:24.300Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -156,85 +156,85 @@
       "title": "@google/gemini-cli v0.74.1 (npm latest)",
       "summary": "Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20261218.gd2cc59adf.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1",
-      "published_at": "2026-12-28T02:44:27.914Z",
+      "published_at": "2026-12-28T11:06:24.288Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-b080358863e5",
+      "id": "forum-agy-036df121e7aa",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity CLI account verification loop despite successful iOS login and Starter Quota",
-      "summary": "I’m experiencing a persistent account verification issue with the Antigravity CLI despite successfully signing into the official iOS application. Account information: Personal Google account (not Workspace). Account cou…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-cli-account-verification-loop-despite-successful-ios-login-and-starter-quota/218734",
-      "published_at": "2026-12-28T02:37:50.000Z",
+      "title": "[Help] Antigravity Account Suspended (First Offense) – Appeal Pending for Over 1 Month, Requesting Manual Review",
+      "summary": "Hi Google Antigravity Team / Moderators, I am writing to politely request a status update or manual review regarding my Google Antigravity account suspension. Here is a brief summary of my situation: Issue: My access to…",
+      "url": "https://discuss.ai.google.dev/t/help-antigravity-account-suspended-first-offense-appeal-pending-for-over-1-month-requesting-manual-review/219017",
+      "published_at": "2026-12-28T10:51:33.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-756ea30f3877",
+      "id": "forum-agy-bdf578c78252",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Title: Paid Google AI Pro account suspended on Antigravity right after 2 weeks of unexplained offline Gemini quota drains",
-      "summary": "Plan: Google AI Pro (active paid subscription) Suspension date: December 28, 2026 Client: Antigravity Desktop v2.43.1 OS: Windows 10 22H2 (Build 19045.6332) Error message: [paste exact English error message from the sus…",
-      "url": "https://discuss.ai.google.dev/t/title-paid-google-ai-pro-account-suspended-on-antigravity-right-after-2-weeks-of-unexplained-offline-gemini-quota-drains/218730",
-      "published_at": "2026-12-28T02:20:48.000Z",
+      "title": "Unacceptable False-Positive ToS Suspension While Using Official Web Remote (antigravity.google.com/remote) — Demand Immediate Human Review",
+      "summary": "Account: pb.. @gmail.com Surface Used: Strictly the official web interface Antigravity Appeal Status: Submitted via Antigravity I am writing to formally protest an completely unwarranted, zero-warning suspension of my G…",
+      "url": "https://discuss.ai.google.dev/t/unacceptable-false-positive-tos-suspension-while-using-official-web-remote-antigravity-google-com-remote-demand-immediate-human-review/219009",
+      "published_at": "2026-12-28T10:30:11.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-c0084e9e2a4c",
+      "id": "forum-agy-163a895d73ea",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Google Antigravity’s Geographical Availability missing French overseas ISO codes (PF, GP, MQ, YT, MF) — Issue #579488071",
-      "summary": "Hi everyone, Developers based in several French overseas territories and collectivities are currently blocked from using Gemini API , Google AI Studio , and Google Antigravity due to missing ISO 3166-1 alpha-2 country c…",
-      "url": "https://discuss.ai.google.dev/t/google-antigravity-s-geographical-availability-missing-french-overseas-iso-codes-pf-gp-mq-yt-mf-issue-579488071/218729",
-      "published_at": "2026-12-28T02:19:11.000Z",
+      "title": "Google AI Ultra account stuck on Antigravity verification: forced US-only short code \"96831\" with no alternative option",
+      "summary": "Hi Antigravity team, I’m stuck on an account verification gate on my personal Google account (Google AI Ultra 20x via Google Family Group) across the Windows desktop app, Windows web ( antigravity.google.com/remote ), a…",
+      "url": "https://discuss.ai.google.dev/t/google-ai-ultra-account-stuck-on-antigravity-verification-forced-us-only-short-code-96831-with-no-alternative-option/219005",
+      "published_at": "2026-12-28T10:07:56.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-cc2bd64a3c03",
+      "id": "forum-agy-8d3a784b3181",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Hello, my account was disabled shortly after I accessed it from a different network while traveling",
-      "summary": "Hello, my account antigravity was disabled shortly after I accessed it from a different network while traveling. I use the product only for personal development and did not share access with anyone. I suspect the locati…",
-      "url": "https://discuss.ai.google.dev/t/hello-my-account-was-disabled-shortly-after-i-accessed-it-from-a-different-network-while-traveling/218727",
-      "published_at": "2026-12-28T02:12:22.000Z",
+      "title": "Appeal: Google Antigravity access suspended (suspected network fluctuation false positive)",
+      "summary": "Hi Google Antigravity Team, I am writing to request a review of my Antigravity access for k.. @gmail.com . which appears to have been suspended due to a false positive. I use Antigravity strictly for legitimate personal…",
+      "url": "https://discuss.ai.google.dev/t/appeal-google-antigravity-access-suspended-suspected-network-fluctuation-false-positive/218989",
+      "published_at": "2026-12-28T09:35:26.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-16fc7be59c3c",
+      "id": "forum-agy-2870902d8a94",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Feature Request] Version History, Conflict Detection, and Optional Git Sync for Persistent Remote ~/.gemini/GEMINI.md",
-      "summary": "Summary Please add lightweight version history (diff & rollback) with concurrent-edit conflict detection — and/or optional private GitHub repository (dotfiles) / account-level sync — for persistent global rule files ( ~…",
-      "url": "https://discuss.ai.google.dev/t/feature-request-version-history-conflict-detection-and-optional-git-sync-for-persistent-remote-gemini-gemini-md/218726",
-      "published_at": "2026-12-28T02:12:04.000Z",
+      "title": "Links in SSH conversations do not open in the default browser on macOS",
+      "summary": "In Antigravity on macOS, links in a conversation connected via SSH do not open a browser tab when clicked. Using the link’s “Open in External Browser” action also did not open a tab. To reproduce, connect to a remote wo…",
+      "url": "https://discuss.ai.google.dev/t/links-in-ssh-conversations-do-not-open-in-the-default-browser-on-macos/218987",
+      "published_at": "2026-12-28T09:31:39.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-8042a7f12a12",
+      "id": "forum-agy-3a42ab64e0da",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "[Appeal Follow-up] Antigravity service still disabled for ToS violation after submitting appeal",
-      "summary": "Hi Google Antigravity team, I am writing to follow up on my account suspension appeal. My account is currently showing the following error when trying to use Google Antigravity: “This service has been disabled in this a…",
-      "url": "https://discuss.ai.google.dev/t/appeal-follow-up-antigravity-service-still-disabled-for-tos-violation-after-submitting-appeal/218722",
-      "published_at": "2026-12-28T02:07:47.000Z",
+      "title": "Antigravity disabled for ToS violation even though I have never used it — seeking support",
+      "summary": "Hello Google Antigravity team and community, I have an active Google AI Ultra subscription. When I opened Google Antigravity for the first time and tried to start a conversation, I immediately received the following err…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-disabled-for-tos-violation-even-though-i-have-never-used-it-seeking-support/218986",
+      "published_at": "2026-12-28T09:31:16.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
@@ -472,19 +472,6 @@
       "source": "Google AI Studio Changelog"
     },
     {
-      "id": "gem-ent-3341e2083335",
-      "provider": "google",
-      "product": "ecosystem",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "December 14, 2026",
-      "summary": "v1 Feature Gemini Enterprise: Extend session time for mobile app sign-ins with third-party identity providers When users sign in to the Gemini Enterprise mobile app using a third-party identity provider with Workforce I…",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_14_2026",
-      "published_at": "2026-12-14T08:00:00.000Z",
-      "source": "Gemini Enterprise Release Notes"
-    },
-    {
       "id": "vertex-4f5bf5b48245",
       "provider": "google",
       "product": "vertex-ai",
@@ -496,6 +483,19 @@
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#December_14_2026",
       "published_at": "2026-12-14T08:00:00.000Z",
       "source": "Vertex AI Release Notes"
+    },
+    {
+      "id": "gem-ent-3341e2083335",
+      "provider": "google",
+      "product": "ecosystem",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "December 14, 2026",
+      "summary": "v1 Feature Gemini Enterprise: Extend session time for mobile app sign-ins with third-party identity providers When users sign in to the Gemini Enterprise mobile app using a third-party identity provider with Workforce I…",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_14_2026",
+      "published_at": "2026-12-14T08:00:00.000Z",
+      "source": "Gemini Enterprise Release Notes"
     },
     {
       "id": "vertex-cc79ca4ec1ef",
