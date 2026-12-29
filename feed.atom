@@ -5,15 +5,23 @@
   <subtitle>Independent community tracker for model specs, chronicle diffs, quotas, and official releases.</subtitle>
   <link href="https://modelcraft.dev/feed.atom" rel="self" type="application/atom+xml" />
   <link href="https://modelcraft.dev" rel="alternate" type="text/html" />
-  <updated>2026-12-28T21:40:09.499Z</updated>
+  <updated>2026-12-29T04:10:17.555Z</updated>
   <author>
     <name>ModelCraft Community (Independent, not affiliated with Google)</name>
   </author>
   <entry>
+    <id>https://modelcraft.dev/updates#devblog-92845e6906c4</id>
+    <title>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</title>
+    <link href="https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/" rel="alternate" />
+    <updated>2026-12-29T04:10:18.423Z</updated>
+    <category term="blog" />
+    <summary type="text">[google · blog · official] This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…</summary>
+  </entry>
+  <entry>
     <id>https://modelcraft.dev/updates#devblog-44c2a97e0d11</id>
     <title>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</title>
     <link href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/" rel="alternate" />
-    <updated>2026-12-28T21:40:10.303Z</updated>
+    <updated>2026-12-29T04:10:18.423Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Reconciling 100+ data sources across Google&apos;s data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform o…</summary>
   </entry>
@@ -21,7 +29,7 @@
     <id>https://modelcraft.dev/updates#devblog-b0a6136f3719</id>
     <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
     <link href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/" rel="alternate" />
-    <updated>2026-12-28T21:40:10.303Z</updated>
+    <updated>2026-12-29T04:10:18.423Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] We expand Google Antigravity&apos;s robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.</summary>
   </entry>
@@ -29,7 +37,7 @@
     <id>https://modelcraft.dev/updates#devblog-887cb5480b04</id>
     <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
     <link href="https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/" rel="alternate" />
-    <updated>2026-12-28T21:40:10.303Z</updated>
+    <updated>2026-12-29T04:10:18.423Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…</summary>
   </entry>
@@ -37,23 +45,15 @@
     <id>https://modelcraft.dev/updates#devblog-fc949c15edcd</id>
     <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
     <link href="https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/" rel="alternate" />
-    <updated>2026-12-28T21:40:10.303Z</updated>
+    <updated>2026-12-29T04:10:18.423Z</updated>
     <category term="blog" />
     <summary type="text">[google · blog · official] When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform&apos;s…</summary>
-  </entry>
-  <entry>
-    <id>https://modelcraft.dev/updates#devblog-92845e6906c4</id>
-    <title>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</title>
-    <link href="https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/" rel="alternate" />
-    <updated>2026-12-28T21:40:10.302Z</updated>
-    <category term="blog" />
-    <summary type="text">[google · blog · official] This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#claude-code-releases-705d18fb3c9f</id>
     <title>Anthropic Claude Code Releases: v2.1.358</title>
     <link href="https://github.com/anthropics/claude-code/releases.atom" rel="alternate" />
-    <updated>2026-12-28T21:40:09.589Z</updated>
+    <updated>2026-12-29T04:10:17.782Z</updated>
     <category term="release" />
     <summary type="text">[anthropic · release · official] What&apos;s changed Windows: Improved auto mode to check an rm in Git Bash whose target isn&apos;t written out, such as cd out &amp;&amp; rm -rf * , instead of asking or refusing</summary>
   </entry>
@@ -61,7 +61,7 @@
     <id>https://modelcraft.dev/updates#codex-cli-releases-6b522d124dcf</id>
     <title>OpenAI Codex Releases: 0.181.0-alpha.34</title>
     <link href="https://github.com/openai/codex/releases.atom" rel="alternate" />
-    <updated>2026-12-28T21:40:09.589Z</updated>
+    <updated>2026-12-29T04:10:17.781Z</updated>
     <category term="release" />
     <summary type="text">[openai · release · official] Release 0.181.0-alpha.34</summary>
   </entry>
@@ -69,7 +69,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-af94e2aae045</id>
     <title>Antigravity App v2.43.1 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.43.1" rel="alternate" />
-    <updated>2026-12-28T21:40:09.587Z</updated>
+    <updated>2026-12-29T04:10:17.779Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.43.1. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -77,7 +77,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-59ee7d22badb</id>
     <title>Antigravity App v2.43.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.43.0" rel="alternate" />
-    <updated>2026-12-28T21:40:09.587Z</updated>
+    <updated>2026-12-29T04:10:17.779Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.43.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -85,7 +85,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-08fee5b29541</id>
     <title>Antigravity App v2.42.0 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.42.0" rel="alternate" />
-    <updated>2026-12-28T21:40:09.587Z</updated>
+    <updated>2026-12-29T04:10:17.779Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -93,7 +93,7 @@
     <id>https://modelcraft.dev/updates#agy-changelog-546d7cd8828f</id>
     <title>Antigravity App v2.41.3 official release</title>
     <link href="https://antigravity.google/docs/changelog#rel-hub-2.41.3" rel="alternate" />
-    <updated>2026-12-28T21:40:09.587Z</updated>
+    <updated>2026-12-29T04:10:17.779Z</updated>
     <category term="release" />
     <summary type="text">[antigravity · release · official] Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.</summary>
   </entry>
@@ -101,57 +101,57 @@
     <id>https://modelcraft.dev/updates#npm-cli-c2658a216221</id>
     <title>@google/gemini-cli v0.74.1 (npm latest)</title>
     <link href="https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1" rel="alternate" />
-    <updated>2026-12-28T21:40:09.579Z</updated>
+    <updated>2026-12-29T04:10:17.770Z</updated>
     <category term="release" />
     <summary type="text">[google · release · official] Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20261218.gd2cc59adf.</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-aab90b258ad5</id>
-    <title>Antigravity access suspended on Dec 25 - appeal submitted, no response after 72 hours</title>
-    <link href="https://discuss.ai.google.dev/t/antigravity-access-suspended-on-dec-25-appeal-submitted-no-response-after-72-hours/219258" rel="alternate" />
-    <updated>2026-12-28T21:39:08.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-5e0ac49a824d</id>
+    <title>Appeal for Google Antigravity Service Restriction (Error ID: 10f90ae1-9057-4842-9712-9cea03314b09-1144)</title>
+    <link href="https://discuss.ai.google.dev/t/appeal-for-google-antigravity-service-restriction-error-id-10f90ae1-9057-4842-9712-9cea03314b09-1144/219314" rel="alternate" />
+    <updated>2026-12-29T04:00:11.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hello, My Antigravity access was suspended on December 25, 2026, for an alleged Terms of Service violation. I submitted an appeal through the app on the same day, and I also emailed Antigravity support. It has been more…</summary>
+    <summary type="text">[antigravity · forum · community] Hello Google Antigravity Team, My account ( ji.....@gmail.com ) was recently restricted from accessing Google Antigravity with the message “This service has been disabled in this account for violation of Terms of Servic…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-fff9199f107c</id>
-    <title>Holiday Gemini quota reset did not applyyy</title>
-    <link href="https://discuss.ai.google.dev/t/holiday-gemini-quota-reset-did-not-applyyy/219256" rel="alternate" />
-    <updated>2026-12-28T21:03:31.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-789406aa2468</id>
+    <title>Google ai pro - credits</title>
+    <link href="https://discuss.ai.google.dev/t/google-ai-pro-credits/219306" rel="alternate" />
+    <updated>2026-12-29T03:15:38.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hi team, I clicked the Christmas hat holiday reset in Google Antigravity, but my Gemini Models weekly quota did not reset to 100%. Account &amp; environment details: Plan: Google AI Pro OS: Windows 11 (Desktop app) Active m…</summary>
+    <summary type="text">[antigravity · forum · community] Subject: [Bug] Google AI Pro – Backend Entitlement / Quota Desync after Dec 24 Holiday Reset (Error ID: 9a4e2e96-913c-4e51-8129-8a0cd5f8600a-269-2008) – Requesting Manual Resync Hello Antigravity &amp; Google Support Team,…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-d4d9fda3f617</id>
-    <title>Santa hat&quot; bonus</title>
-    <link href="https://discuss.ai.google.dev/t/santa-hat-bonus/219255" rel="alternate" />
-    <updated>2026-12-28T20:52:56.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-99e1e5f16c00</id>
+    <title>Account disabled immediately after subscribing (Error ID: 513230c3-014c-4f10-a7eb-f14f32798099-1)</title>
+    <link href="https://discuss.ai.google.dev/t/account-disabled-immediately-after-subscribing-error-id-513230c3-014c-4f10-a7eb-f14f32798099-1/219298" rel="alternate" />
+    <updated>2026-12-29T03:05:51.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hi team, I clicked the holiday reset (“Santa hat” bonus) in Antigravity today. I received the confirmation message, and the hat icon disappeared, but my usage quota remained unchanged at 0% across both the desktop app a…</summary>
+    <summary type="text">[antigravity · forum · community] Hi team, I just completed my subscription, and immediately after that, Google Antigravity showed the following error: &gt; This service has been disabled in this account for violation of Terms of Service. Please submit an…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-da8a39543085</id>
-    <title>Regression in Desktop App 2.43.1: Attaching .m4a audio &gt; ~25 min fails on Turn 1 with &quot;no messages fit within the context token budget&quot; (.mp3 of same length/size passes)</title>
-    <link href="https://discuss.ai.google.dev/t/regression-in-desktop-app-2-43-1-attaching-m4a-audio-25-min-fails-on-turn-1-with-no-messages-fit-within-the-context-token-budget-mp3-of-same-length-size-passes/219245" rel="alternate" />
-    <updated>2026-12-28T20:07:33.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-1c8b8bd6c8d7</id>
+    <title>Request for Full Refund of Google AI Ultra – Minimal Usage and Disappointing Experience</title>
+    <link href="https://discuss.ai.google.dev/t/request-for-full-refund-of-google-ai-ultra-minimal-usage-and-disappointing-experience/219294" rel="alternate" />
+    <updated>2026-12-29T03:02:13.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Environment App: Antigravity Desktop App 2.43.1 (macOS, arm64 ) Model: Gemini Neon (XHigh) ( gemini-4-neon-xhigh , 512K context cap) Regression window: Worked on Dec 14, 2026 (including an 86-minute, 16.8 MiB .m4a ); br…</summary>
+    <summary type="text">[antigravity · forum · community] Hi Google team @Gemini_AIS_Support @Payal_Sharma2 , I am requesting a full refund of SGD 289.98 for my Google AI Ultra (30 TB) subscription due to a deeply disappointing experience with Google’s AI services. I subscribe…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-f54120d6ac11</id>
-    <title>Request for quota reset due to an early reset</title>
-    <link href="https://discuss.ai.google.dev/t/request-for-quota-reset-due-to-an-early-reset/219244" rel="alternate" />
-    <updated>2026-12-28T20:05:07.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-30275a1d9c3a</id>
+    <title>Residual Jio association after trial cancellation blocks paid Google AI Pro subscription</title>
+    <link href="https://discuss.ai.google.dev/t/residual-jio-association-after-trial-cancellation-blocks-paid-google-ai-pro-subscription/219293" rel="alternate" />
+    <updated>2026-12-29T02:43:53.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hello Support Team, I am reaching out regarding the weekly quota on my account ( ethann.augere23@gmail.com ). Last week, my quota reset earlier than expected, which prevented me from having the time to fully use my prev…</summary>
+    <summary type="text">[antigravity · forum · community] Hello, My Google AI Pro trial provided through Jio was cancelled by Google on 7-8 December 2026. I accept that cancellation and I am not asking to restore the trial. However, a residual Jio plan association remains on m…</summary>
   </entry>
   <entry>
-    <id>https://modelcraft.dev/updates#forum-agy-9168295ce792</id>
-    <title>Christmas Holiday Quota Reset Bug – Santa Hat Claimed but Gemini Models Limit Still at 0% (Google AI Pro)</title>
-    <link href="https://discuss.ai.google.dev/t/christmas-holiday-quota-reset-bug-santa-hat-claimed-but-gemini-models-limit-still-at-0-google-ai-pro/219243" rel="alternate" />
-    <updated>2026-12-28T20:01:37.000Z</updated>
+    <id>https://modelcraft.dev/updates#forum-agy-4989c8def45a</id>
+    <title>[False Positive Suspension] Identical loop twice: abnormal quota drop -&gt; suspension on next session -&gt; instant re-suspension after appeal (Google AI Pro)</title>
+    <link href="https://discuss.ai.google.dev/t/false-positive-suspension-identical-loop-twice-abnormal-quota-drop-suspension-on-next-session-instant-re-suspension-after-appeal-google-ai-pro/219289" rel="alternate" />
+    <updated>2026-12-29T02:25:40.000Z</updated>
     <category term="forum" />
-    <summary type="text">[antigravity · forum · community] Hi Antigravity Team,I claimed the Christmas holiday quota reset (clicked the Santa hat icon / “holiday reset, on us” banner) on my Google Antigravity desktop app. The icon disappeared after claiming, but my Gemini Model…</summary>
+    <summary type="text">[antigravity · forum · community] Hi Google Antigravity team, I am a paying Google AI Pro subscriber experiencing an identical, repeatable false-positive suspension loop on the official Windows 11 desktop client (Antigravity v2.43.1). I have already sub…</summary>
   </entry>
   <entry>
     <id>https://modelcraft.dev/updates#aistudio-cl-c2eff017757c</id>
