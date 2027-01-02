@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T23:59:42.166Z",
+  "generated_at": "2027-01-02T05:54:45.765Z",
   "total_count": 55,
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
       "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up…",
       "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-      "published_at": "2027-01-01T23:59:47.279Z",
+      "published_at": "2027-01-02T05:54:46.441Z",
       "source": "Google Developers Blog"
     },
     {
@@ -26,7 +26,7 @@
       "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
       "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform o…",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "published_at": "2027-01-01T23:59:47.279Z",
+      "published_at": "2027-01-02T05:54:46.441Z",
       "source": "Google Developers Blog"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "published_at": "2027-01-01T23:59:47.279Z",
+      "published_at": "2027-01-02T05:54:46.441Z",
       "source": "Google Developers Blog"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
       "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A se…",
       "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "published_at": "2027-01-01T23:59:47.279Z",
+      "published_at": "2027-01-02T05:54:46.441Z",
       "source": "Google Developers Blog"
     },
     {
@@ -65,21 +65,8 @@
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's…",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
-      "published_at": "2027-01-01T23:59:47.279Z",
+      "published_at": "2027-01-02T05:54:46.441Z",
       "source": "Google Developers Blog"
-    },
-    {
-      "id": "codex-cli-releases-6b522d124dcf",
-      "provider": "openai",
-      "product": "codex-cli",
-      "category": "release",
-      "severity": "normal",
-      "trust_level": "official",
-      "title": "OpenAI Codex Releases: 0.181.0-alpha.34",
-      "summary": "Release 0.181.0-alpha.34",
-      "url": "https://github.com/openai/codex/releases.atom",
-      "published_at": "2027-01-01T23:59:42.242Z",
-      "source": "OpenAI Codex Releases"
     },
     {
       "id": "claude-code-releases-705d18fb3c9f",
@@ -91,8 +78,21 @@
       "title": "Anthropic Claude Code Releases: v2.1.358",
       "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
-      "published_at": "2027-01-01T23:59:42.242Z",
+      "published_at": "2027-01-02T05:54:45.918Z",
       "source": "Anthropic Claude Code Releases"
+    },
+    {
+      "id": "codex-cli-releases-6b522d124dcf",
+      "provider": "openai",
+      "product": "codex-cli",
+      "category": "release",
+      "severity": "normal",
+      "trust_level": "official",
+      "title": "OpenAI Codex Releases: 0.181.0-alpha.34",
+      "summary": "Release 0.181.0-alpha.34",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "published_at": "2027-01-02T05:54:45.918Z",
+      "source": "OpenAI Codex Releases"
     },
     {
       "id": "agy-changelog-af94e2aae045",
@@ -104,7 +104,7 @@
       "title": "Antigravity App v2.43.1 official release",
       "summary": "Official Antigravity changelog entry for v2.43.1. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.1",
-      "published_at": "2027-01-01T23:59:42.240Z",
+      "published_at": "2027-01-02T05:54:45.916Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -117,7 +117,7 @@
       "title": "Antigravity App v2.43.0 official release",
       "summary": "Official Antigravity changelog entry for v2.43.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.0",
-      "published_at": "2027-01-01T23:59:42.240Z",
+      "published_at": "2027-01-02T05:54:45.916Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -130,7 +130,7 @@
       "title": "Antigravity App v2.42.0 official release",
       "summary": "Official Antigravity changelog entry for v2.42.0. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.42.0",
-      "published_at": "2027-01-01T23:59:42.240Z",
+      "published_at": "2027-01-02T05:54:45.916Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -143,7 +143,7 @@
       "title": "Antigravity App v2.41.3 official release",
       "summary": "Official Antigravity changelog entry for v2.41.3. See full release notes at antigravity.google/docs/changelog.",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.3",
-      "published_at": "2027-01-01T23:59:42.240Z",
+      "published_at": "2027-01-02T05:54:45.916Z",
       "source": "Google Antigravity Changelog"
     },
     {
@@ -154,88 +154,101 @@
       "severity": "normal",
       "trust_level": "official",
       "title": "@google/gemini-cli v0.74.1 (npm latest)",
-      "summary": "Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20270101.g4b0312ccb.",
+      "summary": "Current npm dist-tags: latest=0.74.1, preview=0.75.0-preview.1, nightly=0.76.0-nightly.20270102.g4b0312ccb.",
       "url": "https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1",
-      "published_at": "2027-01-01T23:59:42.232Z",
+      "published_at": "2027-01-02T05:54:45.907Z",
       "source": "npm Registry"
     },
     {
-      "id": "forum-agy-4f9777387f5b",
+      "id": "forum-agy-063848125143",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Antigravity repeated ban again but on second time no tos violation",
-      "summary": "Timeline End of November I get banned for using a third-party tool which is a violation of ToS. The ban is warranted as the ToS clearly states that using third party unapproved client is not ok. I fill in the form get u…",
-      "url": "https://discuss.ai.google.dev/t/antigravity-repeated-ban-again-but-on-second-time-no-tos-violation/220422",
-      "published_at": "2027-01-01T23:00:28.000Z",
+      "title": "Antigravity 2.43.1 on macOS keeps asking for account verification after successful Google sign-in",
+      "summary": "Hello Google Antigravity Support Team, I am unable to access Google Antigravity on my Mac because I am stuck in an account verification loop. I have successfully signed in with my Google account and completed the verifi…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-2-43-1-on-macos-keeps-asking-for-account-verification-after-successful-google-sign-in/220473",
+      "published_at": "2027-01-02T05:34:20.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-33876cee4913",
+      "id": "forum-agy-bbd771bbcc2f",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Desktop Remote Control stuck disconnected (Windows v2.43.1) until unified auth refreshed via agy CLI",
-      "summary": "Title: Desktop Remote Control stuck disconnected (Windows v2.43.1) until unified auth refreshed via agy CLI Env: Windows 11 x64 (no WSL) | Antigravity Desktop v2.43.1 | agy CLI v1.6.7 | Personal account ( lastLoginIsGcp…",
-      "url": "https://discuss.ai.google.dev/t/desktop-remote-control-stuck-disconnected-windows-v2-43-1-until-unified-auth-refreshed-via-agy-cli/220411",
-      "published_at": "2027-01-01T22:08:17.000Z",
+      "title": "[Showcase] Zero-to-Steam Godot 4.8 Template Built for a Gemini ↔ Antigravity IDE Workflow",
+      "summary": "Repo: GitHub - sanjsanj/godot-gemini-antigravity · GitHub (MIT License) I open-sourced the starter template I use to build and ship Godot 4.8 games and utility apps on Steam using a Gemini ↔ Antigravity IDE workflow. It…",
+      "url": "https://discuss.ai.google.dev/t/showcase-zero-to-steam-godot-4-8-template-built-for-a-gemini-antigravity-ide-workflow/220466",
+      "published_at": "2027-01-02T05:07:04.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-91bef544881f",
+      "id": "forum-agy-f3b23b274a1a",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Individual quota reached error despite ~1,000 active AI credits and overages enabled",
-      "summary": "Hi team, I am hitting a quota block in Google Antigravity even though I have nearly 1,000 active AI credits available on my account and have enabled AI credit overages. Could someone please check my account entitlement?…",
-      "url": "https://discuss.ai.google.dev/t/individual-quota-reached-error-despite-1-000-active-ai-credits-and-overages-enabled/220407",
-      "published_at": "2027-01-01T21:45:45.000Z",
+      "title": "Follow-up on Google Antigravity Suspension Appeal – Stuck Region Change (Submitted Dec 28)",
+      "summary": "Hi team, I am a Google AI Pro subscriber currently studying in the United States, and I am posting to follow up on my Google Antigravity account suspension appeal. I submitted the official appeal form while signed in to…",
+      "url": "https://discuss.ai.google.dev/t/follow-up-on-google-antigravity-suspension-appeal-stuck-region-change-submitted-dec-28/220465",
+      "published_at": "2027-01-02T04:57:03.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-b9bd2321a497",
+      "id": "forum-agy-af0368f082bd",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Section 6: paid desktop app wrapping the unmodified Antigravity CLI with the user's own Google AI plan. Permitted?",
-      "summary": "I build a paid desktop application for small and medium-sized businesses, with a companion mobile app. I want to follow the Antigravity Additional Terms from the start, and I would appreciate an answer from Google staff…",
-      "url": "https://discuss.ai.google.dev/t/section-6-paid-desktop-app-wrapping-the-unmodified-antigravity-cli-with-the-users-own-google-ai-plan-permitted/220405",
-      "published_at": "2027-01-01T21:36:24.000Z",
+      "title": "Antigravity Five Hour Limits Drops from 100% to 25% in 2 Minuets",
+      "summary": "Before 30 December, 2026 the Antigravity models works perfectly but After it is really discussed. It is consuming too much tokens for a Small task and it ran 4 sub agents in 2 Minuets and it Consume 75% of Five Hour Quo…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-five-hour-limits-drops-from-100-to-25-in-2-minuets/220464",
+      "published_at": "2027-01-02T04:55:15.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-2034b41ff287",
+      "id": "forum-agy-a1ba9a9c2324",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Cannot login to antigravity - impossible to resolve verification blocker",
-      "summary": "I had been successfully using Antigravity for several months using my personal gmail account that is part of a Google One family plan. However, i recently used CCleaner 7 to clear out my internet cache and other junk, a…",
-      "url": "https://discuss.ai.google.dev/t/cannot-login-to-antigravity-impossible-to-resolve-verification-blocker/220404",
-      "published_at": "2027-01-01T21:24:16.000Z",
+      "title": "[Bug] Antigravity Desktop + Web stuck on \"Account verification is required\" / \"Verify your account to continue\" — personal account, US region, age verified (Error ID 29bc096b-1244…",
+      "summary": "Antigravity Desktop 2.43.1 on Windows 11, personal Gmail account (not Workspace). Account country on the Google Terms of Service page = United States . Age verification = Verified . The Google “verify your account” page…",
+      "url": "https://discuss.ai.google.dev/t/bug-antigravity-desktop-web-stuck-on-account-verification-is-required-verify-your-account-to-continue-personal-account-us-region-age-verified-error-id-29bc096b-1244-4495-9a13-2043c946cd70-1/220460",
+      "published_at": "2027-01-02T04:35:07.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
     },
     {
-      "id": "forum-agy-1fdb6966728a",
+      "id": "forum-agy-1d24912c0152",
       "provider": "antigravity",
       "product": "agy",
       "category": "forum",
       "severity": "info",
       "trust_level": "community",
-      "title": "Claude and GPT limits drop from 100% to 0% in 2 seconds on paid plan",
-      "summary": "Hey everyone, I’m on a paid Google Antigravity plan ([your plan name]). Gemini works totally fine until I hit 0%, so no issues there. The problem is with Claude and GPT. Both show 100% remaining on my daily and weekly l…",
-      "url": "https://discuss.ai.google.dev/t/claude-and-gpt-limits-drop-from-100-to-0-in-2-seconds-on-paid-plan/220401",
-      "published_at": "2027-01-01T21:11:26.000Z",
+      "title": "Antigravity CLI v1.6.7 is out: safer cleanup & tool approvals",
+      "summary": "Antigravity CLI v1.6.7 just rolled out with safer conversation cleanup, clearer tool approvals, cleaner /swarm quota behavior, and 48 stability fixes across Vim mode, shortcuts, and Windows shell commands. What’s new an…",
+      "url": "https://discuss.ai.google.dev/t/antigravity-cli-v1-6-7-is-out-safer-cleanup-tool-approvals/220459",
+      "published_at": "2027-01-02T04:28:30.000Z",
       "source": "Google AI Developers Forum (Antigravity)"
+    },
+    {
+      "id": "gh-cli-04f446e29c3b",
+      "provider": "google",
+      "product": "gemini-cli",
+      "category": "release",
+      "severity": "info",
+      "trust_level": "official",
+      "title": "gemini-cli Release v0.76.0-nightly.20270102.g4b0312ccb",
+      "summary": "Full Changelog : v0.76.0-nightly.20270101.g4b0312ccb...v0.76.0-nightly.20270102.g4b0312ccb",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb",
+      "published_at": "2027-01-02T01:34:34.000Z",
+      "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
       "id": "gh-cli-7ec7438fb572",
@@ -353,19 +366,6 @@
       "url": "https://aistudio.google.com/docs/changelog",
       "published_at": "2026-12-18T00:00:00.000Z",
       "source": "Google AI Studio Changelog"
-    },
-    {
-      "id": "gh-cli-68df8e740b4d",
-      "provider": "google",
-      "product": "gemini-cli",
-      "category": "release",
-      "severity": "info",
-      "trust_level": "official",
-      "title": "gemini-cli Release v0.75.0-preview.1",
-      "summary": "What's Changed fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in #30907 Full Changelog : v0.75.0-preview…",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
-      "published_at": "2026-12-17T20:53:56.000Z",
-      "source": "GitHub Releases (google-gemini/gemini-cli)"
     },
     {
       "id": "gem-ent-ec54c4e1bea7",
